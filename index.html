@@ -1,0 +1,2590 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="color-scheme" content="light">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src data: blob:; style-src 'unsafe-inline'; script-src 'unsafe-inline'; connect-src 'self' https://evaluation-scorecard-school.congcong-wu-3460.chatgpt.site; base-uri 'none'; form-action 'none'; object-src 'none'">
+<title>德育积分卡26112501 · 积分卡管理</title>
+<style>
+:root{--brand:#078565;--deep:#006e55;--tint:#e8f7f1;--ink:#182d2a;--body:#354a46;--mute:#667975;--border:#e0e8e6;--line:#d3dfdc;--red:#c83939;--radius:8px;--drawer:clamp(410px,33vw,490px);font-family:"PingFang SC","Microsoft YaHei UI","Microsoft YaHei","Noto Sans SC",system-ui,sans-serif;color:var(--ink);background:#f6f8fa;font-size:14px;font-synthesis:none}
+*{box-sizing:border-box}
+body,h1,h2,h3,p,figure,ul{margin:0}
+body{min-width:300px;line-height:1.55}
+[hidden]{display:none!important}
+button,input,select{font:inherit;color:inherit}
+button,select,summary,input[type=radio],label:has(input[type=radio]){cursor:pointer}
+button{background:transparent;border:0;border-radius:var(--radius);padding:0;display:inline-flex;align-items:center;justify-content:center;gap:7px;white-space:nowrap;line-height:1.25;transition:background .14s,color .14s,border-color .14s}
+button:disabled{opacity:.5;cursor:not-allowed}
+:focus-visible{outline:3px solid #1aa58160;outline-offset:3px}
+a{color:var(--deep);text-underline-offset:3px}
+svg.i{height:18px;width:18px;flex:none;fill:none;stroke:currentColor;stroke-width:1.75;stroke-linecap:round;stroke-linejoin:round;vertical-align:middle}
+.row,.between{display:flex;align-items:center;gap:10px}.between{justify-content:space-between}.wrap{flex-wrap:wrap}
+.btn{min-height:36px;padding:7px 17px;background:white;border:1px solid var(--line);font-weight:500;color:var(--body);border-radius:6px}
+.btn:hover:not(:disabled){background:#f4faf7;color:var(--deep);border-color:#91bfb4}
+.primary{background:var(--brand);color:white;border-color:var(--brand)}
+.primary:hover:not(:disabled){color:white;background:var(--deep);border-color:var(--deep)}
+.soft{color:var(--deep);background:#effaf5;border-color:#aadacb}
+.iconbtn{color:var(--mute);width:34px;height:34px;flex:none;border-radius:6px}
+.iconbtn:hover,.link:hover{color:var(--deep);background:var(--tint)}
+.link{color:var(--brand);border-radius:5px;padding:5px 6px;font-size:13px}
+.link svg.i{width:16px;height:16px}
+.muted,small{color:var(--mute);font-size:12px}
+.tag{display:inline-flex;align-items:center;gap:5px;font-size:12px;font-weight:500;color:var(--deep);background:var(--tint);padding:3px 9px;border-radius:5px;white-space:nowrap}
+.board{position:relative;min-width:0;min-height:0;overflow:hidden;display:flex;align-items:center;justify-content:center;background:#eff5f3;background-image:radial-gradient(circle at 1px 1px,#cadaD5 0.8px,transparent 1.2px);background-size:18px 18px;isolation:isolate}
+.fit{position:absolute;inset:clamp(24px,4.2vw,72px);display:flex;align-items:center;justify-content:center}
+.picture{position:relative;flex:none;box-shadow:0 17px 32px -11px #18413840,0 3px 10px #18383012;background:white;line-height:0}
+.picture img,.miniArt img{width:100%;height:100%;display:block;user-select:none;pointer-events:none;-webkit-user-drag:none}
+.picture img{position:absolute;inset:0}
+.mark{position:absolute;padding:0;background:#fff;border-radius:0;box-shadow:0 0 0 1px #162d2610;z-index:1}
+.mark svg{width:100%;height:100%;display:block;pointer-events:none}
+.mark.editable{cursor:grab;touch-action:none;outline:2px solid #078565;outline-offset:0;user-select:none;overflow:visible;container-type:size;-webkit-touch-callout:none}
+.mark.editable:focus-visible{outline:2px solid #007959;box-shadow:0 0 0 5px #34c79960}
+.mark.editable:active{cursor:grabbing}
+.mark.editable .grip{--outer:10px;--inner:min(7px,14cqmin);--reach:calc(var(--outer) + var(--inner));position:absolute;display:block;touch-action:none}
+.grip::before{content:"";position:absolute;box-sizing:border-box;pointer-events:none;background:white;border:2px solid #007d60;box-shadow:0 1px 3px #0c443b30;border-radius:3px;transform:translate(-50%,-50%);width:11px;height:11px}
+.grip[data-grip="n"],.grip[data-grip="s"]{left:0;right:0;height:var(--reach);cursor:ns-resize}
+.grip[data-grip="w"],.grip[data-grip="e"]{top:0;bottom:0;width:var(--reach);cursor:ew-resize}
+.grip[data-grip="n"]::before,.grip[data-grip="s"]::before{left:50%;height:8px;width:clamp(8px,20cqmin,20px)}
+.grip[data-grip="e"]::before,.grip[data-grip="w"]::before{top:50%;width:8px;height:clamp(8px,20cqmin,20px)}
+.mark.editable .grip.corner-handle{--inner:min(12px,20cqmin);width:var(--reach);height:var(--reach);z-index:1}
+.grip[data-grip*="n"]{top:calc(-1 * var(--outer))}
+.grip[data-grip*="s"]{bottom:calc(-1 * var(--outer))}
+.grip[data-grip*="w"]{left:calc(-1 * var(--outer))}
+.grip[data-grip*="e"]{right:calc(-1 * var(--outer))}
+.grip[data-grip*="n"]::before{top:var(--outer)}
+.grip[data-grip*="s"]::before{top:var(--inner)}
+.grip[data-grip*="w"]::before{left:var(--outer)}
+.grip[data-grip*="e"]::before{left:var(--inner)}
+.grip[data-grip="nw"],.grip[data-grip="se"]{cursor:nwse-resize}
+.grip[data-grip="sw"],.grip[data-grip="ne"]{cursor:nesw-resize}
+.grip:hover::before,.grip.dragging::before{background:#0a886a;border-color:white;box-shadow:0 0 0 1px #08785b}
+#dragCode[data-action=scale],#dragCode[data-action=scale] .grip{cursor:var(--grip-cursor)}
+#dragCode[data-action=move],#dragCode[data-action=move] .grip{cursor:grabbing}
+#editPic .mark{transition:none}
+#editPic .mark[data-action=scale]{outline-color:#009d76}
+#sizeReadout{position:absolute;z-index:3;padding:5px 10px;border-radius:6px;font-size:13px;color:white;background:#0a473def;box-shadow:0 2px 8px #14292224;pointer-events:none;line-height:1.4;font-weight:600;font-variant-numeric:tabular-nums;transform:translate(-50%,-100%);white-space:nowrap}
+@media(pointer:coarse){.mark.editable .grip{--outer:13px;--inner:min(10px,14cqmin)}.mark.editable .corner-handle{--inner:min(14px,20cqmin)}.grip::before{width:13px;height:13px}}
+@container(max-width:34px){.grip::before{width:8px;height:8px}.grip:not(.corner-handle)::before{display:none}}
+.drawer{display:flex;flex-direction:column;min-height:0;background:#fff;box-shadow:-6px 0 21px #163b3206;border-left:1px solid #dce5e3}
+.dhead{height:64px;flex-shrink:0;padding:0 24px;border-bottom:1px solid var(--border)}
+.dhead h2{font-size:17px;font-weight:650}
+.dhead .iconbtn{margin-right:-7px}
+.form-body{padding:22px 25px;overflow:auto;flex:1;min-height:0;scrollbar-width:thin;scrollbar-color:#c7d5d2 transparent}
+fieldset{border:0;padding:0;margin:0;min-width:0}
+legend,.label,.field-label{font-weight:500;font-size:14px;padding:0;color:#233632}
+legend{margin-bottom:9px}
+.req:before{content:"*";color:#cf4141;margin-right:5px;font-family:Arial,sans-serif}
+.form-body>*+*{margin-top:21px}
+.segment{display:inline-flex;gap:0;border-radius:6px;overflow:visible}
+.segment label{position:relative;}
+.segment label input{position:absolute;width:1px;height:1px;opacity:0}
+.segment label span{border:1px solid var(--line);color:#475954;display:inline-flex;align-items:center;justify-content:center;gap:7px;min-width:82px;padding:6px 14px;height:34px;font-size:13px;background:white}
+.segment label:first-child span{border-radius:6px 0 0 6px}
+.segment label:last-child span{border-radius:0 6px 6px 0;border-left-width:0}
+.segment input:checked+span{color:white;background:var(--brand);border-color:var(--brand)}
+.segment input:focus-visible+span{outline:3px solid #1aa58160;outline-offset:2px}
+.segment span:before{content:"";width:15px;height:10px;display:inline-block;border:1.5px solid currentColor;border-radius:2px;box-sizing:border-box}
+.segment label+label span:before{width:10px;height:15px}
+.uploads{display:grid}
+.uploads .label{display:flex;align-items:center;justify-content:space-between;font-size:14px;margin-bottom:9px}
+.uploads .label .muted{font-size:11px;font-weight:400}
+.thumb{position:relative;width:100%;border-radius:7px;display:flex;align-items:center;justify-content:center;aspect-ratio:1.72;background:#f5f8f7;border:1px solid var(--border);overflow:hidden;padding:6px;min-height:86px;max-height:144px;transition:border .15s}
+
+.thumb img{width:100%;height:100%;object-fit:contain;position:absolute;inset:0}
+.thumb.none{border:1px dashed #bdccc8}
+.thumb:hover,.dropzone.hot .thumb{background:var(--tint);border-color:var(--brand)}
+.thumb .up{flex-direction:column;gap:4px;color:var(--mute);font-size:13px;display:flex;align-items:center}.up svg.i{width:22px;height:22px}
+.file-actions{padding:5px 0 0;justify-content:center;gap:10px}
+.file-actions button{font-size:12px;padding:3px 1px;color:var(--mute);display:flex;align-items:center;gap:4px}
+.file-actions button:hover{color:var(--brand)}
+.file-actions .del:hover{color:var(--red)}
+.file-actions i{height:10px;border-left:1px solid var(--border)}
+.upload-note{margin-top:7px;color:var(--mute);font-size:12px}
+.alert{margin-top:8px;background:#fff7e7;color:#905b10;border-radius:5px;padding:8px 10px;display:flex;gap:6px;line-height:1.6;align-items:flex-start;font-size:12px}
+.alert svg.i{height:15px;width:15px;margin-top:2px}
+.line{border-top:1px solid #e7edeb;padding-top:19px}
+.radios{display:flex;gap:24px;align-items:center;min-height:32px}
+.radios label{display:flex;align-items:center;gap:7px;color:#354a46;font-size:14px}
+input[type=radio]{accent-color:var(--brand);margin:0;width:16px;height:16px}
+#adjust{font-size:13px;padding:6px 12px;min-height:34px}
+#adjust .i{width:16px;height:16px}
+#confirmArea{scroll-margin:25px}
+#adjust:disabled{color:#899994;background:#f5f7f6;border-color:#dce4e1;opacity:1}
+.err{color:var(--red);font-size:13px;margin-top:6px;line-height:1.45}
+.err:empty{display:none}
+.has-error #adjust,.bad{border-color:var(--red)!important}
+.numbers{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.numbers>div{min-width:0}
+.numbox{display:flex;align-items:center;margin-top:9px;border:1px solid var(--line);border-radius:6px;gap:7px;overflow:hidden;padding-right:11px;color:var(--mute)}
+.numbox:focus-within{border-color:var(--brand);box-shadow:0 0 0 3px #09835d14}
+.numbox input{border:0;outline:0;width:100%;min-width:0;background:white;height:36px;padding:0 0 0 11px;color:var(--ink);font-variant-numeric:tabular-nums}
+.foot{border-top:1px solid var(--border);padding:16px 25px;flex:none;justify-content:flex-end}
+.foot>.btn{min-width:80px}
+dialog{color:var(--ink);padding:0;max-width:calc(100vw - 36px);max-height:calc(100dvh - 42px);background:white;border:0;border-radius:14px;box-shadow:0 22px 80px #0a2f2944;overscroll-behavior:contain}
+dialog::backdrop{background:#0c26236b}
+dialog[open]{display:flex;flex-direction:column}
+dialog .dhead{height:60px}
+dialog h2{margin:0}
+#editor,#viewer{width:min(1320px,94vw,max(800px,calc(167dvh - 408px)))}
+#editor{height:min(1140px,94dvh)}
+#viewer{height:min(1140px,94dvh)}
+.modalbody{padding:20px 24px 16px;overflow:auto;display:flex;flex-direction:column;min-height:0;flex:1}
+.modalbody .board{flex:1;min-height:174px;border-radius:8px;border:1px solid var(--border)}
+.modalbody .fit{inset:clamp(16px,2vw,32px)}
+.modalbody .picture{box-shadow:0 5px 17px #173f3620}
+#viewer .board{flex:1;min-height:180px}
+#viewer .fit{inset:36px}
+#editor .foot,#viewer .foot{justify-content:space-between}
+#editor .foot .btn{min-width:78px}
+#viewer .foot{flex-wrap:wrap}
+#toast{position:fixed;bottom:26px;left:50%;transform:translateX(-50%);max-width:90vw;background:#183933;color:white;border-radius:8px;box-shadow:0 6px 27px #20433a33;z-index:10;padding:10px 18px;font-size:14px;pointer-events:none}
+@media(min-width:920px) and (max-height:825px){.form-body{padding:15px 22px}.form-body>*+*{margin-top:15px}.dhead{height:53px}.foot{padding:12px 22px}.line{padding-top:13px}legend{margin-bottom:7px}.thumb{max-height:111px}}
+@media(max-width:1040px){:root{--drawer:390px}.form-body{padding-inline:20px}.form-body>*+*{margin-top:16px}}
+@media(max-width:880px){
+.drawer{width:100%;border:0;border-top:1px solid var(--border)}.form-body{overflow:visible;padding:17px 18px 22px}.drawer .dhead{height:54px;padding:0 18px}.drawer .foot{position:sticky;bottom:0;z-index:2;background:white;padding:11px 18px calc(11px + env(safe-area-inset-bottom))}.drawer .foot .btn{flex:1;min-height:40px}.upload-note{margin-top:5px}
+
+dialog{max-width:calc(100vw - 20px);max-height:calc(100dvh - 20px)}#editor,#viewer{width:calc(100vw - 20px);height:calc(100dvh - 20px)}dialog .dhead{padding:0 16px;height:55px}.modalbody{padding:13px}.modalbody .fit,#viewer .fit{inset:14px}.foot{padding:13px 15px}#editDimensions{display:none}.radios{min-height:36px}.btn{min-height:38px}.file-actions button{min-height:30px}
+}
+@media(max-width:490px){.uploads .label .muted{font-size:10px}.form-body{padding-inline:15px}.uploads{gap:10px}.file-actions{gap:7px}dialog .dhead h2{font-size:15px}#editor .foot .btn{min-width:58px;padding-inline:12px}#editor .foot .link{gap:4px}.foot .row{gap:7px}.numbers{gap:10px}.thumb{min-height:76px}.thumb img{width:100%;height:100%}.dhead{gap:4px}}
+@media(max-width:370px){.uploads .label .muted{display:none}.numbers{grid-template-columns:1fr}.radios{gap:14px}#adjust{padding-inline:8px}.file-actions{gap:6px}.btn{padding-inline:11px}}
+/* 积分卡管理 · 详情 */
+#detailPage{--accent:#1db78a;--hover:#15a77b;--gutter:20px;display:grid;grid-template-columns:208px minmax(0,1fr);gap:10px;min-height:100vh;min-height:100dvh;background:#f6f8fa;color:#1f1f1f;font:14px/1.57 "Microsoft YaHei","PingFang SC","Noto Sans SC",system-ui,sans-serif}
+.sidebar{background:#fff;min-width:0}
+.sidebar nav{position:sticky;top:0;padding:4px 0;max-height:100dvh;overflow:auto;scrollbar-width:thin}
+.nav-entry,.nav-sub{height:40px;margin:0 4px;display:flex;align-items:center;border-radius:8px;gap:10px;white-space:nowrap}
+.nav-entry{padding:0 18px 0 24px}
+.nav-entry+.nav-entry{margin-top:8px}
+.nav-entry .nav-icon{width:18px;height:18px;stroke-width:1.6}
+.nav-entry .nav-arrow{width:12px;height:12px;margin-left:auto;stroke-width:3}
+.nav-entry:first-child{background:#f1f1f1}
+.nav-entry.nav-group{color:var(--accent);width:calc(100% - 8px);justify-content:flex-start}
+.nav-group[aria-expanded=true] .nav-arrow{transform:rotate(180deg)}
+.nav-group:hover{background:#f6faf9}
+#assetNav{margin:4px 0;background:#fafafa;padding:4px 0;display:grid;gap:4px}
+.nav-sub{padding-left:48px}
+button.nav-sub{justify-content:flex-start;color:#0eb889;background:#e1f7ef}
+button.nav-sub:hover{background:#d2f2e7}
+.detail-surface{min-width:0;background:#fff}
+.detail-title{height:44px;padding:0 12px;gap:12px;border-bottom:1px solid #d9d9d9}
+.detail-title h1{font-size:14px;line-height:22px;font-weight:700;outline:none}
+#drawerTitle:focus{outline:none}
+#backCards{width:28px;height:32px;margin:0 -6px;color:var(--accent)}
+#backCards:hover{background:#e6f8f2}
+#backCards .i{width:16px;height:16px;stroke-width:1.9}
+.detail-inner{padding:var(--gutter)}
+.package{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px 0;align-content:start;min-height:114px;padding:18px;border-radius:8px;background:#f0f0f0;line-height:22px}
+.package>div{display:flex;flex-wrap:wrap;align-items:baseline;min-width:0;padding-right:8px}
+.package>div:last-child{padding-right:0}
+.package span{white-space:nowrap}
+.package span::after,.query-label::after{content:"："}
+.package strong{font-weight:400;overflow-wrap:anywhere}
+.query{display:grid;grid-template-columns:minmax(0,250px) minmax(0,264px) minmax(0,264px) minmax(320px,400px) auto;gap:14px 16px;justify-content:start;align-items:center;margin:var(--gutter) 0}
+.query>label,.daterange{display:flex;align-items:center;min-width:0;white-space:nowrap}
+.query-label{flex:none}
+.query>label>input,.date-inputs{min-width:0;width:0;flex:1;display:flex;align-items:center;height:32px;padding:0 11px;border:1px solid #d9d9d9;border-radius:4px;outline:none;background:#fff;color:inherit;transition:border-color .15s,box-shadow .15s}
+.query input::placeholder,.date-inputs{color:#bfbfbf}
+.query>label>input:hover,.date-inputs:hover{border-color:#64d4b1}
+.query>label>input:focus,.date-inputs:focus-within{border-color:var(--accent);box-shadow:0 0 0 2px #1db78a18}
+.date-inputs{gap:8px}
+.date-bound{display:flex;flex:1 1 0;align-items:center;min-width:0;position:relative;height:100%;cursor:pointer}
+.date-bound input{color:#222;opacity:0;position:absolute;inset:0;width:100%;height:100%;background:none;padding:0;margin:0;border:0;outline:none;font-size:13px;cursor:pointer}
+.date-bound input:focus,.date-bound input.has-value{opacity:1}
+.date-bound input:focus+span,.date-bound input.has-value+span{visibility:hidden}
+.date-bound input::-webkit-calendar-picker-indicator{position:absolute;inset:0;opacity:0;margin:0;padding:0;width:100%;height:100%;cursor:pointer}
+.date-inputs .i{width:15px;height:15px}
+.date-inputs .calendar-icon{display:flex;cursor:pointer}
+.query-actions{gap:12px}
+#detailPage .btn{height:32px;min-height:32px;border-radius:4px;color:#222;border:1px solid #d9d9d9;background:white;padding:4px 15px;font-size:14px;font-weight:400;gap:8px;box-shadow:0 2px 0 #00000004}
+#detailPage .btn:hover:not(:disabled){color:var(--accent);border-color:var(--accent)}
+#detailPage .btn.primary{color:white;border-color:var(--accent);background:var(--accent);box-shadow:0 2px 0 #17aa781c}
+#detailPage .primary:hover:not(:disabled){background:var(--hover);border-color:var(--hover);color:white}
+#detailPage .btn .i{width:14px;height:14px;stroke-width:2}
+.btn-text{letter-spacing:.32em;margin-right:-.32em}
+#detailPage .link{color:#0b9973}
+.list-tools{display:flex;justify-content:flex-end;margin-bottom:var(--gutter)}
+.card-scroll{max-width:100%;overflow:auto;border-radius:8px 8px 0 0;scrollbar-width:thin}
+.card-table{width:100%;min-width:940px;border-collapse:collapse;font-size:14px;text-align:left;white-space:nowrap;table-layout:fixed}
+.card-table th,.card-table td{padding:10px 16px;height:48px;border-bottom:1px solid #f0f0f0}
+.card-table th{background:#fafafa;font-weight:700}
+.card-table th:nth-child(-n+8){width:10%}
+.card-table td{font-variant-numeric:tabular-nums;overflow:hidden;text-overflow:ellipsis}
+.card-table tbody tr:hover{background:#fafafa}
+.card-table .active-state{color:#129c74}
+#blankState{min-height:230px;text-align:center;padding:24px 0 60px;color:#bfbfbf;border-bottom:1px solid #f0f0f0}
+#blankState svg{display:block;margin:0 auto;width:180px;height:120px}
+#paging{display:flex;justify-content:flex-end;align-items:center;gap:12px;padding-top:18px;font-size:13px;color:#595959;flex-wrap:wrap}
+#detailPage #paging .btn{font-size:13px;min-height:30px;height:30px;padding:5px 11px}
+#paging .btn:disabled{background:#fafafa}
+#matchCount{margin-right:auto}
+#cardList .detail-title{padding-inline:var(--gutter)}
+#cardList .card-table{min-width:690px;table-layout:auto}
+#cardList .card-table th{width:auto}
+#cardList .card-table th:first-child{width:28%}
+#cardList .card-table th:last-child{width:15%}
+body:has(#workspace:not([hidden])){overflow:hidden}
+#workspace{position:fixed;inset:0;z-index:2;display:flex;justify-content:flex-end;background:rgba(0,0,0,.42)}
+#workspace .drawer{width:var(--drawer);box-shadow:-9px 0 24px #071f2315}
+@media(max-width:1579px){
+ .query{grid-template-columns:minmax(0,1fr) minmax(0,1fr) minmax(0,1fr) minmax(345px,1.4fr) auto;column-gap:12px}
+ .date-inputs{padding-inline:8px;gap:5px}
+ .card-table th,.card-table td{padding-inline:12px}
+ .card-table th:nth-child(1){width:7%}
+ .card-table th:nth-child(2){width:15%}
+ .card-table th:nth-child(4){width:9%}
+ .card-table th:nth-child(6){width:13%}
+ .card-table th:nth-child(7){width:11%}
+ .card-table th:nth-child(8){width:14%}
+}
+@media(max-width:1349px){
+ #detailPage{grid-template-columns:176px minmax(0,1fr);--gutter:16px}
+ .nav-entry{padding-left:16px;padding-right:12px}.nav-sub{padding-left:40px}
+ .query{grid-template-columns:minmax(0,1fr) minmax(0,1fr) minmax(0,1fr) 328px auto;column-gap:10px}
+ .query>label>input{padding-inline:8px}
+}
+@media(max-width:1269px){
+ .query{grid-template-columns:repeat(3,minmax(0,1fr));gap:12px 16px}
+ .daterange{grid-column:1/3;width:100%;max-width:400px}
+ .package{padding:16px 12px;min-height:0;gap:14px 0}
+}
+@media(max-width:1199px){
+ .package{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+ .package>div{padding-right:0}
+}
+@media(max-width:920px){
+ #detailPage{display:block}
+ .sidebar{display:none}
+ .detail-surface{min-height:100dvh}
+}
+@media(max-width:880px){
+ #workspace{flex-direction:column;justify-content:flex-start;overflow:auto;background:#fff;height:100dvh}
+ #workspace .drawer{width:100%;flex:1 0 auto;box-shadow:none;min-height:fit-content}
+ #workspace .form-body{flex:auto;overflow:visible}
+}
+@media(max-width:680px){
+ #detailPage{--gutter:14px}
+ .package>div{display:grid;gap:1px;font-size:13px}
+ .package span{font-size:12px;color:#6e6e6e}.package span:after{content:none}
+ .query{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+ .query>label,.daterange{display:grid;gap:4px}.query>label>input,.date-inputs{width:100%}
+ .query-label:after{content:none}
+ .query-actions,.daterange{grid-column:1/-1}
+ #queryMore{display:inline-flex!important}
+ .query:not(.expanded)>label:nth-child(n+3),.query:not(.expanded) .daterange{display:none}
+ .query.expanded .daterange{grid-column:1/-1;max-width:100%}
+ .query.expanded>label:nth-child(3){grid-column:1/-1}
+ .list-tools{margin-top:-46px;pointer-events:none}
+ .list-tools button{pointer-events:auto}
+ .query-actions{gap:8px;padding-right:68px;flex-wrap:wrap}
+ #detailPage .query-actions .btn{padding:4px 9px;font-size:13px}
+ #queryMore{font-size:13px;padding:4px 0}
+}
+@media(max-width:380px){
+ .query-actions{padding-right:0}.list-tools{margin-top:0}
+}
+
+/* 积分卡勾选与下载 */
+#cardDetail .list-tools{align-items:center;gap:12px;flex-wrap:wrap}
+#selectedBar{margin-right:auto;gap:6px;color:#47615b;font-size:13px}
+#selectedQty{color:#087d60}
+#cardDetail .card-table{min-width:980px}
+#cardDetail .card-table th{width:auto}
+#cardDetail .card-table :is(td,th):first-child{width:46px;text-align:center;padding-inline:0}
+#cardDetail .card-table th:nth-child(2){width:7%}
+#cardDetail .card-table th:nth-child(3){width:158px}
+#cardDetail .card-table th:nth-child(5){width:8%}
+#cardDetail .card-table :is(th:nth-child(7),th:nth-child(9)){width:13%}
+#cardDetail .card-table th:last-child{width:9%}
+#cardDetail input[type=checkbox]{margin:0;vertical-align:middle;width:16px;height:16px;accent-color:#129c74;cursor:pointer}
+#cardDetail input:disabled{cursor:not-allowed}
+#cardDetail .card-table tbody tr:has(:checked){background:#f0fbf6}
+#detailPage #openPrint:not(:disabled){color:#078565;border-color:#48bd9b}
+#detailPage #openPrint:not(:disabled):hover{background:#ecfaf5}
+/* 对齐系统的新增抽屉。上传区只呈现原图，二维码在独立弹窗内编辑。 */
+:root{--brand:#19b589;--deep:#087b60;--tint:#e8f8f2;--ink:#202725;--body:#313735;--mute:#66736f;--border:#e9eded;--line:#d8dddb;--drawer:clamp(450px,30vw,500px);--radius:5px}
+body{font-family:"Microsoft YaHei","PingFang SC",sans-serif}
+dialog{border-radius:9px}
+dialog::backdrop{background:#10181470}
+#workspace{background:rgba(0,0,0,.43)}
+#workspace .dhead{height:58px}
+#workspace .dhead h2,dialog .dhead h2{font-size:16px}
+#drawerTitle{font-weight:650}
+.drawer .form-body{padding:24px;scrollbar-color:#cfcfcf transparent}
+.drawer .form-body>*+*{margin-top:19px}
+.drawer .segment label span{min-width:59px;height:33px;border-radius:0;font-size:14px;font-weight:400}
+.drawer .segment label:first-child span{border-radius:5px 0 0 5px}
+.drawer .segment label:last-child span{border-radius:0 5px 5px 0}
+.drawer .segment span:before{display:none}
+#uploads{grid-template-columns:minmax(0,320px);gap:19px}
+#uploads.vertical{grid-template-columns:minmax(0,180px)}
+#uploads .thumb{width:100%;aspect-ratio:16/9;min-height:0;max-height:none;background-color:#fafafa;border:1px dashed #d7d7d7;border-radius:7px}
+#uploads.vertical .thumb{aspect-ratio:9/16}
+#uploads .thumb:not(.none){border-style:solid;border-color:#e1e5e3}
+#uploads .thumb:hover,#uploads .hot .thumb{border-color:#22bd92;background:#f6fcfa}
+#uploads .thumb .up{color:#595959;font-size:14px;gap:2px}
+#uploads .thumb .up svg{stroke-width:1.4;color:#262626}
+#uploads .file-actions{padding-top:6px;gap:13px}
+#uploads .file-actions button{font-size:13px;color:#475d57}
+#uploads .file-actions button:hover{color:#049670}
+#uploads .file-actions button.del:hover{color:var(--red)}
+.drawer .upload-note{color:#808886;margin-top:10px;line-height:1.7}
+#confirmArea{border:0;padding:0}
+#adjust:not(:disabled){background:#f5fffa;border-color:#9bdccc;color:#078565}
+.drawer .numbers{grid-template-columns:1fr;gap:19px}
+.drawer .numbox{margin-top:8px;font-size:14px}
+.drawer .numbox input{height:32px}
+.drawer .foot{justify-content:center;background:#fff;gap:12px;padding:15px 24px}
+.drawer .foot>.btn{min-width:66px;min-height:33px;padding:6px 14px;font-weight:400;border-radius:4px}
+#detailPage #openPrint:disabled{opacity:1;color:#b5b5b5;background:#f5f5f5;border-color:#d9d9d9}
+#detailPage #openPrint{min-width:64px}
+#detailPage #selectedQty{font-variant-numeric:tabular-nums}
+#detailPage .list-tools{margin-top:0}
+#cardDetail .card-table tbody .link{white-space:normal}
+#editor .link{color:#058365}
+#editor .foot{gap:6px}
+#editor .foot .row{gap:8px}
+#editor .mark{background:white}
+body:has(dialog[open]){overflow:hidden}
+@media(max-width:880px){
+ #workspace .drawer{max-width:100%}
+ #workspace .drawer .form-body{padding:18px}
+ #workspace .drawer .foot{padding:12px 18px calc(12px + env(safe-area-inset-bottom))}
+}
+@media(max-width:680px){
+ #detailPage .query-actions{padding-right:0}
+ #cardDetail .list-tools{gap:8px}
+ #selectedBar{flex-basis:100%;flex-wrap:wrap}
+ #cardDetail .list-tools #openPrint{font-size:13px}
+ #drawer .numbers{grid-template-columns:1fr 1fr;gap:12px}
+}
+@media(max-width:365px){
+ #drawer .numbers{grid-template-columns:1fr}
+ #workspace .drawer .form-body{padding:14px}
+ #drawer .radios{gap:12px}
+ #editor .foot .link{padding-inline:0}
+}
+/* 积分卡下载子页面 */
+#printDialog{display:flex;flex-direction:column;height:100dvh;min-height:440px;color:#202825;font-variant-numeric:tabular-nums}
+#printDialog>.detail-title{flex:none;border-color:#e7eaeb}
+#closePrint{width:28px;height:32px;margin:0 -6px;color:var(--accent)}
+#closePrint:hover{background:var(--tint)}
+#closePrint .i{width:17px;height:17px;stroke-width:2}
+#downloadContext{font-size:13px;color:#737f7d;border-left:1px solid #dfe3e2;padding-left:12px;line-height:16px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+#printTitle{flex:none}
+#printBody{display:flex;flex-direction:column;min-height:0;flex:1;padding:18px var(--gutter) 15px}
+#printFields{flex:none;margin-bottom:16px}
+.download-options,.pdf-sides,.pdf-sides label,.layouts,.template-heading .link{display:flex;align-items:center}
+.download-options{justify-content:space-between;gap:13px;flex-wrap:wrap}
+.layouts{gap:10px}
+.layouts label{display:block;position:relative}
+.layouts label span{display:flex;align-items:center;justify-content:center;gap:8px;border:1px solid #d9dedc;background:white;color:#282e2c;min-width:102px;padding:0 15px;height:36px;border-radius:5px;white-space:nowrap;transition:background .12s,border-color .12s,color .12s}
+.layouts label:hover input:not(:disabled,:checked)+span{border-color:var(--brand);color:var(--deep)}
+.layouts input{position:absolute;inset:0;opacity:0;width:100%;height:100%;margin:0;z-index:1}
+.layouts input:checked+span{background:var(--accent);color:white;border-color:var(--accent);font-weight:500}
+.layouts input:focus-visible+span{outline:3px solid #1fb78a44;outline-offset:2px}
+.layouts input:disabled{cursor:not-allowed}
+.layouts input:disabled:not(:checked)+span{background:#f5f6f6;color:#abaeae;border-color:#e1e6e4}
+.layouts .i{width:16px;height:16px}
+.grid-icon{display:block;width:14px;height:14px;color:inherit;background:currentColor;mask:repeating-linear-gradient(90deg,black 0 var(--tile),transparent 0 var(--step)),repeating-linear-gradient(black 0 var(--tile),transparent 0 var(--step));mask-composite:intersect;border-radius:1px}
+.grid-four{--tile:6px;--step:8px}
+.grid-nine{--tile:4px;--step:5px}
+.grid-twenty{--tile:2px;--step:3px;height:11px}
+.pdf-sides{gap:18px}
+.pdf-sides>span{color:#505855}
+.pdf-sides label{gap:6px;cursor:pointer;min-height:32px}
+.pdf-sides input{width:16px;height:16px;margin:0;accent-color:#0aaa80;cursor:pointer}
+.print-workarea{flex:1;min-height:0;display:grid;grid-template-columns:minmax(0,1fr);grid-template-rows:minmax(0,1fr);gap:16px}
+.custom .print-workarea{grid-template-columns:clamp(318px,26vw,392px) minmax(0,1fr)}
+#dimError{flex:none;text-align:center;margin-top:10px}
+#sizeConfig,.proof{min-width:0;min-height:0;border:1px solid #e1e6e4;border-radius:7px;background:white;overflow:hidden}
+.size-stack{height:100%;overflow:auto;padding:18px;scrollbar-width:thin;scrollbar-color:#cad4d1 transparent}
+.template-heading{min-height:28px}
+.template-heading h2,.proof-head h3{font-size:15px;font-weight:600;color:#202825;white-space:nowrap}
+.template-heading .link{gap:4px;min-height:28px;font-size:13px}
+.template-heading .link .i{width:15px;height:15px;stroke-width:2}
+.template-heading .link:hover{color:var(--deep)}
+#templateCount{color:#7b8884;font-weight:400;font-size:13px}
+#templateList{margin-top:12px;display:grid;grid-template-columns:minmax(0,1fr);gap:8px;max-height:202px;overflow:auto;scrollbar-width:thin;scrollbar-color:#c9d5d2 transparent;scroll-snap-type:y proximity}
+#templateList:has(.template-row:nth-child(4)){padding-right:2px}
+#templateList:empty{display:none}
+#templateLibrary:has(#templateList:empty) .template-heading{display:block}
+#templateLibrary:has(#templateList:empty) #newTemplate{width:100%;height:42px;border:1px dashed #9fdaca;background:#f8fdfb;border-radius:5px;margin-top:12px;font-size:14px;color:#0b946f}
+#templateLibrary:has(#templateList:empty) #newTemplate:hover{background:#edfaf5;border-color:var(--accent)}
+.template-row{position:relative;display:flex;align-items:center;gap:2px;height:62px;min-width:0;border:1px solid #e1e6e5;border-radius:6px;padding-right:6px;overflow:hidden;scroll-snap-align:start}
+.template-row:hover{border-color:#9bd7c4;background:#fcfefd}
+.template-row.is-selected{border-color:#1bb087;background:#effbf6}
+.template-row button:focus-visible{outline-offset:-3px}
+.use-template{min-width:0;flex:1;align-self:stretch;text-align:left;gap:11px;justify-content:flex-start;padding:9px 0 9px 11px;line-height:1.45}
+.template-shape{display:grid;place-items:center;width:34px;height:36px;border-radius:5px;background:#f3f6f7;color:#81918e;flex:none}
+.template-shape:before{content:"";display:block;width:var(--tw);height:var(--th);border:1.5px solid;border-radius:2px;background:white}
+.is-selected .template-shape{color:#11a77c;background:#d7f4e9}
+.template-copy{display:grid;min-width:0;gap:3px}
+.template-copy strong,.template-copy small{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.template-copy strong{display:block}
+.template-copy strong{font-size:14px;font-weight:500}
+.is-selected .template-copy strong{color:#06805f;font-weight:600}
+.template-copy small{font-size:12px;color:#65716e}
+.template-more{flex:none;width:28px;height:30px;color:#6e7b78}
+.template-more[aria-expanded=true],.template-more:hover{background:#def3ec;color:var(--deep)}
+.template-more .i{width:17px;height:17px}
+#templateDraft .size-label{display:block;margin-top:12px}
+#templateDraft .iconbtn{height:28px;width:28px}
+#templateDraft .iconbtn svg{width:16px}
+.dimension-settings{margin-top:18px;padding-top:16px;border-top:1px solid #ebefed}
+.dimensions{display:grid;align-items:end;grid-template-columns:minmax(0,1fr) 26px minmax(0,1fr);gap:14px 6px;margin-top:12px}
+.dimensions label,.size-label{display:block;min-width:0;font-size:13px;color:#47514f}
+.dimensions .numbox{margin-top:6px;border-radius:4px;gap:4px;font-size:12px;padding-right:9px}
+.dimensions input{height:34px;font-size:14px;padding-left:10px}
+#swapSize{width:26px;height:36px}
+#swapSize .i{width:16px;height:16px}
+#foldGapField{grid-column:1/-1}
+#printDialog:not(.paired) #foldGapField .numbox{background:#fbfcfc}
+#openDimensions{display:block;font-size:12px;margin-top:11px;color:#687774;overflow-wrap:anywhere}
+#openDimensions:empty{display:none}
+.size-actions{margin-top:17px;display:flex;align-items:center;gap:10px}
+#detailPage .size-actions .btn{height:34px;font-size:13px;flex:1;padding-inline:6px}
+#detailPage #updateTemplate:not(:disabled){color:#078565;border-color:#73c9af}
+#detailPage #updateTemplate:not(:disabled):hover{background:#eefaf6}
+#detailPage #restoreSize{color:#506b63}
+#detailPage #restoreSize:hover{color:var(--deep)}
+#templateMenu{position:fixed;z-index:7;width:122px;padding:5px;background:#fff;border-radius:6px;border:1px solid #e3ebe8;box-shadow:0 5px 18px #182e291a,0 1px 4px #182e290e}
+#templateMenu button{display:flex;width:100%;justify-content:flex-start;padding:9px;gap:9px;font-size:13px}
+#templateMenu .i{width:15px;height:15px}
+#templateMenu button:hover,#templateMenu button:focus-visible{background:#f1f8f5}
+#templateMenu #deleteTemplate{color:var(--red)}
+#templateMenu #deleteTemplate:hover{background:#fff3f1}
+#templatePrompt{width:386px}
+#templatePrompt .dhead{height:54px}
+#templatePrompt .prompt-body{padding:20px 24px 24px;overflow:auto}
+#templatePromptForm{display:flex;flex-direction:column;max-height:inherit;min-height:0}
+#templatePrompt #promptHint{overflow-wrap:anywhere}
+#templatePrompt .foot{gap:10px;padding:13px 24px}
+#templatePrompt .btn{min-height:33px;min-width:68px;padding:5px 15px}
+#templatePrompt .btn.danger{background:#dc4242;border-color:#dc4242}
+#templatePrompt .btn.danger:hover{background:#c43535}
+.name-input{display:block;width:100%;height:36px;border:1px solid var(--line);border-radius:4px;padding:0 10px;margin-top:6px;font-size:14px;outline:none;background:white;color:#202825}
+.name-input:focus{border-color:var(--accent,var(--brand));box-shadow:0 0 0 2px #19b58916}
+.name-input[aria-invalid=true]{border-color:var(--red)}
+#templateError,#templateSaveError,#promptError{overflow-wrap:anywhere}
+.proof{display:flex;flex-direction:column;container-type:inline-size}
+.proof-head{padding:10px 16px;min-height:49px;flex:none;gap:4px;flex-wrap:wrap}
+.proof-context{gap:12px;flex-wrap:wrap}
+#proofMeta,#printMetrics{font-size:12px;color:#687873;white-space:nowrap}
+#printMetrics{padding-left:12px;border-left:1px solid #dfe6e4;line-height:15px}
+.proof-pages{gap:3px;color:#52615d;font-size:13px;margin-left:auto}
+.proof-pages .iconbtn{width:28px;height:28px}
+.proof-pages .iconbtn:disabled{opacity:.32;background:transparent}
+.proof-pages .i{width:16px}
+#proofNumber{min-width:55px;text-align:center;white-space:nowrap}
+.proof-stage{flex:1;min-height:0;position:relative;background-color:#f5f7f8;background-image:radial-gradient(#dfe5e6 .85px,transparent .9px);background-size:16px 16px;border-top:1px solid #e7ecea}
+#proofScroll{position:absolute;inset:0;display:flex;align-items:stretch;overflow:auto;overscroll-behavior:contain;padding:16px;scrollbar-width:thin;scrollbar-color:#b8c8c2 transparent}
+#pageMount{flex:none;position:relative;margin:auto;box-shadow:0 2px 12px #142a221a,0 1px 3px #10251d0b;background:#fff}
+#proofPage{display:block;flex:none;max-width:none}
+#proofEmpty{margin:auto;max-width:325px;color:#666f6b;text-align:center;font-size:14px}
+#zoom{position:absolute;right:15px;bottom:14px;gap:0;border:1px solid #d5ded9;border-radius:5px;background:white;box-shadow:0 2px 8px #152b2209}
+#zoom .iconbtn{width:31px;height:29px;color:#49554f}
+#zoom .iconbtn .i{height:15px;width:15px}
+#zoomFit{width:72px;height:20px;font-size:12px;border-radius:0;border-inline:1px solid #e0e5e2}
+#zoomFit:hover{color:var(--deep)}
+#printDialog.custom #proofScroll{padding:28px 32px 55px}
+#printDialog.custom #pageMount{outline:1px solid #b6c3be;box-shadow:0 5px 14px #18372c17}
+#printDialog.custom.paired #proofScroll{padding-top:43px}
+#gapBand,#gapKey i{background:repeating-linear-gradient(125deg,#ffedc9 0 3px,#e9ab4e 3px 4.5px);box-shadow:inset 1px 0 #cc913b,inset -1px 0 #cc913b}
+#gapBand{position:absolute;top:0;bottom:0;left:50%;transform:translateX(-50%);pointer-events:none}
+#gapKey{display:flex;align-items:center;gap:6px;white-space:nowrap;font-size:12px;color:#71521d;position:absolute;top:-35px;left:50%;transform:translateX(-50%);pointer-events:none}
+#gapKey i{width:16px;height:12px;border-block:1px solid #cc913b}
+#proofEmpty.oversize::before{content:'A4';display:grid;place-items:center;width:42px;height:55px;margin:0 auto 12px;color:#bf4543;background:#fff;border:1px dashed #d2736c;border-radius:3px;font-weight:600}
+#foldLine{position:absolute;top:-7px;bottom:-7px;left:50%;border-left:1px dashed #516d63;filter:drop-shadow(1px 0px 0px #fff);pointer-events:none}
+#faceCaption{position:absolute;top:calc(100% + 10px);width:100%;display:flex;align-items:center;justify-content:space-around;white-space:nowrap;color:#5f6f69;font-size:12px;pointer-events:none}
+#printDialog.paired #faceCaption{justify-content:space-between;text-align:center}
+#printDialog.paired #faceCaption span{width:var(--face-share)}
+
+#proofInfo{display:flex;align-items:center;justify-content:center;gap:7px 12px;padding-top:16px;flex:none;flex-wrap:wrap;font-size:14px;color:#111;text-align:center}
+#proofInfo .count-pill{padding:0 10px;line-height:25px;border-radius:4px;background:#e4f6ef;color:#0eb78a;font-size:13px;overflow-wrap:anywhere}
+#printDialog .foot{flex:none;padding:14px var(--gutter);gap:10px;justify-content:space-between;border-color:#e8eaec}
+#printDialog .foot .btn{min-height:32px;min-width:64px;padding:5px 15px;border-radius:4px;font-size:14px;font-weight:400;box-shadow:0 2px 0 #00000005}
+#printDialog #cancelPrint:not(:hover){border-color:#d9d9d9;color:#222}
+#printDialog #cancelPrint{letter-spacing:.3em;padding-right:calc(15px - .3em)}
+#printDialog #makePdf{min-width:81px;box-shadow:0 2px 0 #15aa7826}
+#exportState{font-size:12px;color:#8c8c8c;overflow-wrap:anywhere}
+#exportState:empty{display:none}
+#printDialog .foot>.row{margin-left:auto;gap:16px}
+#exportState.failure{color:var(--red)}
+#exportState.success{color:#04775a}
+
+#printDialog>.foot{border-color:#e8eaec}
+#detailPage #makePdf{height:34px;min-width:83px}
+@container(max-width:475px){
+ .proof-head{padding:8px 12px;min-height:43px}
+ .proof-context{column-gap:7px}
+ .proof-context h3{font-size:14px}
+ #proofMeta,#printMetrics{font-size:11px}
+ #printDialog.custom .proof-head{display:grid;grid-template-columns:1fr auto;gap:1px 8px}
+ #printDialog.custom .proof-context{display:contents}
+ #printDialog.custom .proof-pages{grid-area:1 / 2}
+ #printDialog.custom #proofMeta{grid-area:2 / 1}
+ #printMetrics{grid-area:2 / 2;text-align:right;border:0;padding-left:0}
+ #printDialog.custom #proofScroll{padding:18px 14px 50px}
+ #zoom{bottom:8px;right:8px}
+}
+@container(max-width:340px){
+ #printDialog:not(.custom) #proofMeta{display:none}
+}
+@media(min-height:890px){#templateList{max-height:272px}}
+@media(min-height:960px){#templateList{max-height:342px}}
+@media(min-height:1040px){#templateList{max-height:412px}}
+@media(min-width:761px) and (max-height:810px){
+ #printBody{padding-block:12px}
+ #printFields{margin-bottom:12px}
+ .size-stack{padding:14px}
+ .dimension-settings{margin-top:14px;padding-top:12px}
+ .dimensions{gap:10px 5px;margin-top:9px}
+ #templateList{margin-top:8px;gap:6px;max-height:180px}
+ .template-row{height:56px}
+ .use-template{padding-block:6px}
+ #openDimensions{margin-top:9px}
+ .size-actions{margin-top:12px}
+ #proofInfo{padding-top:12px}
+ #printDialog>.foot{padding-block:11px}
+}
+@media(min-width:761px) and (max-height:740px){
+ .size-stack{padding-block:11px}
+ .dimensions{margin-top:6px;row-gap:8px}
+ .dimension-settings{margin-top:11px;padding-top:9px}
+ #templateList{margin-top:6px}
+}
+@media(min-width:761px) and (max-height:708px){
+ #templateList{max-height:118px}
+}
+@media(max-width:1090px){
+ .layouts{gap:7px}
+ .layouts label span{padding-inline:10px;min-width:0}
+ .pdf-sides{gap:12px}
+ .print-workarea{gap:12px}
+}
+@media(max-width:760px){
+ #printDialog{height:auto;min-height:100dvh}
+ #printBody{padding-block:13px}
+ .download-options{gap:8px}
+ #printFields{margin-bottom:10px}
+ .print-workarea,.custom .print-workarea{display:flex;flex-direction:column}
+ .proof{flex:1 0 auto;min-height:clamp(385px,calc(100dvh - 284px),720px)}
+ #printDialog.custom .proof{min-height:clamp(304px,49dvh,460px)}
+ #printDialog.custom.paired .proof{min-height:clamp(244px,70vw,380px)}
+ #sizeConfig{flex:none}
+ .size-stack{height:auto;padding:13px;overflow:visible}
+ .template-heading h2{font-size:14px}
+ .template-heading{min-height:24px}
+ #templateList{display:flex;gap:8px;margin-top:9px;max-height:none;scroll-snap-type:x mandatory}
+ .template-row{flex:0 0 min(87%,268px);height:58px}
+ .template-row:only-child{flex-basis:100%}
+ .use-template{padding:7px 0 7px 8px;gap:8px}
+ .template-shape{width:28px;height:32px}
+ .template-copy small{font-size:11px}
+ .template-more{width:24px}
+ .dimension-settings{padding-top:10px;margin-top:12px}
+ .dimensions{margin-top:8px;gap:10px 5px}
+ .size-actions{margin-top:10px}
+ #proofInfo{padding-top:11px;font-size:13px;gap:6px 8px}
+ #proofInfo .count-pill{font-size:12px;padding-inline:6px}
+ #printDialog .foot{position:sticky;bottom:0;background:white;z-index:3;padding:10px var(--gutter) calc(10px + env(safe-area-inset-bottom));gap:6px}
+ #printDialog .foot>.row{gap:10px}
+ #exportState{font-size:12px}
+}
+@media(max-width:550px){
+ .layouts{width:100%;display:grid;grid-template-columns:1fr 1fr 1.1fr 1.25fr;gap:5px}
+ .layouts label span{height:34px;font-size:13px;padding-inline:2px}
+ .layouts .grid-icon,.layouts .i{display:none}
+ .pdf-sides{gap:16px}
+ .pdf-sides>span{font-size:13px}
+ #downloadContext{font-size:12px}
+ #printDialog .foot{flex-wrap:wrap}
+ #printDialog .foot>.row{width:100%}
+ #detailPage #printDialog .foot .btn{flex:1;height:37px}
+ #printDialog .foot:has(#exportState:not(:empty)){padding-top:6px}
+ #printBody{padding-inline:12px}
+ #templatePrompt .prompt-body{padding-inline:16px}
+ #detailPage:has(#printDialog:not([hidden]))~#toast{bottom:65px}
+}
+@media(max-width:400px){#printCount{flex-basis:100%}}
+@media(max-width:345px){
+ .layouts label span{font-size:12px}
+ #printBody{padding-inline:9px}
+ .size-stack{padding-inline:10px}
+ .proof-head{padding-inline:9px}
+}
+/* 校内模板 */
+.demo-chooser{position:relative;margin-left:auto;flex:none;display:flex;align-items:center}
+.demo-chooser select{appearance:none;background:#fff;border:1px solid #d9e2df;color:#485651;padding:0 27px 0 10px;font:inherit;font-size:13px;border-radius:5px;cursor:pointer;height:30px}
+.demo-chooser select:disabled{cursor:default;background:#f6f8f7;color:#788783}
+.demo-chooser svg{position:absolute;right:8px;width:15px;fill:none;stroke:currentColor;stroke-width:1.5;pointer-events:none}
+.demo-chooser select:hover,.demo-chooser select:focus-visible{border-color:var(--brand)}
+#syncSchool{margin-right:auto;margin-left:4px;width:26px;height:26px}
+#syncSchool svg{width:15px;height:15px}
+#syncSchool:disabled svg{animation:turning 1s linear infinite}
+@keyframes turning{to{transform:rotate(360deg)}}
+#templateLibrary:has(#templateList:empty) .template-heading{display:flex;flex-wrap:wrap}
+.template-row .template-copy{grid-template-columns:minmax(0,auto) auto;justify-content:start;align-items:center;gap:2px 7px}
+.template-copy small{grid-column:1/-1}
+.template-copy .author{font-size:12px;line-height:18px;color:#637974;white-space:nowrap;justify-self:start}
+.template-copy .author:before{content:"·";margin-right:6px;color:#98aaa6}
+#templateActions:has(#updateTemplate[hidden]) #saveAsTemplate{width:100%}
+#schoolSyncError:not(:empty){margin-top:9px}
+.prd-open{margin-left:auto;border:1px solid #9ddbc9;color:#087d60;background:#f5fdfa;height:30px;flex:none;font-weight:600;font-size:13px;padding:0 11px;gap:5px;border-radius:5px}
+.prd-open .i{width:16px;height:16px;stroke-width:1.7}
+.prd-open:hover{background:#e7f9f2;border-color:var(--brand)}
+#drawer .prd-open{margin-right:14px}
+#printDialog .prd-open{margin-left:0}
+#prdDialog{width:min(1160px,94vw);height:min(850px,90dvh);overflow:hidden;color:#273630;border-radius:9px}
+#prdDialog .dhead{padding:0 24px;border-bottom:1px solid #e5ebe8;height:60px}
+#prdDialog .dhead .row{gap:12px}
+.prd-label{color:#00765b;background:#e1f7ef;line-height:24px;padding:0 8px;font-size:13px;font-weight:600;border-radius:4px}
+body:has(#prdDialog[open]){overflow:hidden}
+.prd-body{flex:1;display:grid;grid-template-columns:210px minmax(0,1fr);min-height:0;grid-template-rows:minmax(0,1fr)}
+#prdNav{padding:22px 12px;background:#f7f9f9;border-right:1px solid #e5ebe8;overflow:auto;display:flex;flex-direction:column;gap:4px}
+#prdNav button{flex:none;font-size:14px;font-weight:400;color:#435650;height:40px;justify-content:flex-start;padding:0 14px}
+#prdNav button:hover{background:#ecf3f0}
+#prdNav button[aria-current]{background:#dcf5ec;color:#007358;font-weight:600}
+#prdText{display:block;min-width:0;overflow:auto;overscroll-behavior:contain;padding:24px 32px 40px;font-size:15px;color:#35443f;line-height:1.86;overflow-wrap:anywhere}
+#prdText:focus-visible{outline-offset:-3px}
+#prdText .prd-lead{background:#eff9f5;border-radius:6px;color:#216451;padding:12px 16px;margin:0 0 22px}
+#prdText h2{color:#192e26;font-size:18px;font-weight:650;margin:0 0 9px;line-height:1.6}
+#prdText h3{font-size:15px;margin:14px 0 2px;color:#087e62}
+#prdText ul,#prdText ol{margin:4px 0 0;padding-left:1.5em}
+#prdText ul{list-style:disc}
+#prdText ol{list-style:decimal}
+#prdText li{margin-bottom:5px}
+#prdText li::marker{color:#147c65}
+#prdText p{margin:4px 0 8px}
+#prdText section+section{margin-top:23px;padding-top:20px;border-top:1px solid #e6eeeb}
+#prdText code{padding:2px 5px;background:#f2f5f4;font:14px/1.6 Consolas,monospace;border-radius:3px;color:#235849;white-space:normal}
+.prd-grid{overflow:auto;margin:12px 0;border:1px solid #dbe5e1;border-radius:6px}
+#prdText table{width:100%;min-width:670px;text-align:left;table-layout:fixed;border-collapse:collapse;font-size:14px;line-height:1.7}
+#prdText th,#prdText td{height:auto;vertical-align:top;background:#fff;white-space:normal;color:inherit;padding:10px 12px;border-bottom:1px solid #e4eae8;text-align:left}
+#prdText th{background:#f1f6f4;font-weight:600;color:#2b433b}
+#prdText tr:last-child td{border-bottom:0}
+#prdPart3 th:nth-child(1),#prdPart3 th:nth-child(2){width:13%}
+#prdPart3 th:nth-child(4){width:15%}
+#prdPart3 th:last-child{width:22%}
+#prdPart3 td:nth-child(4){color:#00785c;font-weight:600}
+@media(max-width:840px){
+ .prd-body{grid-template-columns:minmax(0,1fr);grid-template-rows:auto minmax(0,1fr)}
+ #prdNav{padding:6px 10px;flex-direction:row;border-bottom:1px solid #e5ebe8;scrollbar-width:thin}
+ #prdNav button{height:33px;padding:0 10px}
+ #prdText{padding:18px 16px 28px}
+ #prdDialog{height:94dvh;width:96vw}
+ #prdDialog .dhead{padding:0 14px;height:52px}
+ #prdDialog .dhead h2{font-size:15px}
+}
+@media(max-width:640px){
+ #downloadContext{display:none}
+ #printDialog .detail-title{gap:6px;padding-inline:8px}
+ .demo-chooser select{font-size:12px;padding-left:5px;padding-right:20px}
+ .demo-chooser svg{right:4px}
+ .prd-open{padding:0 8px}
+ #printDialog .prd-open .i{display:none}
+}
+@media(max-width:360px){
+ .prd-label{display:none}
+ #printDialog .detail-title{gap:3px}
+ .demo-chooser select{max-width:118px}
+}
+</style>
+</head>
+
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+<symbol viewBox="0 0 24 24" id="ic-close"><path d="M6 6L18 18M18 6L6 18"/></symbol>
+<symbol id="ic-download" viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 15v5h16v-5"/></symbol>
+<symbol id="ic-back" viewBox="0 0 24 24"><path d="M20 12H4m7-7-7 7 7 7"/></symbol>
+<symbol id="ic-boxcheck" viewBox="0 0 24 24"><rect x="4" y="4.5" width="16" height="16" rx="2"/><path d="M8 3v3m8-3v3M8 11l3 3 5-5M8 17h8"/></symbol>
+<symbol id="ic-seed" viewBox="0 0 24 24"><path d="M12 21V9c0-4 2.8-6 6-6h4c0 4.9-1.8 7-6 7h-4m0 5c0-3.6-2.7-6-6-6H2c0 5 2.3 7 7 7"/></symbol>
+<symbol id="ic-coins" viewBox="0 0 24 24"><ellipse cx="10" cy="5.5" rx="7" ry="3"/><path d="M3 5.5V16c0 1.7 3.1 3 6.5 3M17 5v3M3 11c0 1.5 3 2.9 6.5 2.9"/><ellipse cx="16.5" cy="12" rx="4.5" ry="2"/><path d="M12 12v7c0 2.7 9 2.7 9 0v-7m-9 3.5c0 2.7 9 2.7 9 0"/></symbol>
+<symbol id="ic-bag" viewBox="0 0 24 24"><path d="M3 8l2.5-5h13L21 8v12H3ZM3 8h18M9 11a3 3 0 0 0 6 0"/></symbol>
+<symbol id="ic-rank" viewBox="0 0 24 24"><path d="M2 22V9h6v13m0 0V2h7v20m0 0V12h7v10Zm0 0H2" stroke-width="2"/></symbol>
+<symbol id="ic-screen" viewBox="0 0 24 24"><rect x="4" y="4" width="16" height="16" rx="3"/><path d="M11 16h2"/></symbol>
+<symbol id="ic-ai" viewBox="0 0 24 24"><rect x="2" y="2" width="20" height="20" rx="3" stroke-width="1.9"/><path d="m7 16 5-9 5 9m-8-3h6" stroke-width="1.9"/></symbol>
+<symbol id="ic-school" viewBox="0 0 24 24"><path d="M3 21h18m-16 0V12h3m8 0h3v9M8 21V7l4-3 4 3v14m-6 0v-6h4v6M6 6V3h3"/><circle cx="12" cy="10" r="1.3"/></symbol>
+<symbol id="ic-chevron" viewBox="0 0 24 24"><path d="m5 9 7 7 7-7"/></symbol>
+<symbol id="ic-calendar" viewBox="0 0 24 24"><path d="M3 5h18v16H3zM3 10h18M8 3v4m8-4v4" stroke-width="2"/></symbol>
+<symbol viewBox="0 0 24 24" id="ic-info"><circle cx="12" cy="12" r="9"/><path d="M12 11V16M12 7.6V8"/></symbol>
+<symbol viewBox="0 0 24 24" id="ic-plus"><path d="M12 5V19M5 12H19"/></symbol>
+<symbol viewBox="0 0 24 24" id="ic-reset"><path d="M3 4V10H9M3 10A9 9 0 1 1 5 18"/></symbol>
+<symbol viewBox="0 0 24 24" id="ic-book"><path d="M12 6Q7 3 2 5V19Q7 17 12 20Q17 17 22 19V5Q17 3 12 6V20"/></symbol>
+<symbol viewBox="0 0 24 24" id="ic-move"><path d="M12 2V22M2 12H22M9 5L12 2L15 5M19 9L22 12L19 15M15 19L12 22L9 19M5 15L2 12L5 9"/></symbol>
+</defs></svg>
+<div id="detailPage">
+ <aside class="sidebar"><nav aria-label="评价管理系统">
+  <div class="nav-entry"><svg class="i nav-icon" aria-hidden="true"><use href="#ic-boxcheck"/></svg>评价管理<svg class="i nav-arrow" aria-hidden="true"><use href="#ic-chevron"/></svg></div>
+  <div class="nav-entry"><svg class="i nav-icon" aria-hidden="true"><use href="#ic-seed"/></svg>成长体系<svg class="i nav-arrow" aria-hidden="true"><use href="#ic-chevron"/></svg></div>
+  <button type="button" class="nav-entry nav-group" id="assetToggle" aria-expanded="true" aria-controls="assetNav"><svg class="i nav-icon" aria-hidden="true"><use href="#ic-coins"/></svg>积分资产<svg class="i nav-arrow" aria-hidden="true"><use href="#ic-chevron"/></svg></button>
+  <div id="assetNav">
+   <div class="nav-sub">积分管理</div>
+   <button type="button" class="nav-sub" id="navCards" aria-current="page">积分卡管理</button>
+   <div class="nav-sub">积分统计</div>
+  </div>
+  <div class="nav-entry"><svg class="i nav-icon" aria-hidden="true"><use href="#ic-bag"/></svg>兑换记录</div>
+  <div class="nav-entry"><svg class="i nav-icon" aria-hidden="true"><use href="#ic-rank"/></svg>排行榜</div>
+  <div class="nav-entry"><svg class="i nav-icon" aria-hidden="true"><use href="#ic-screen"/></svg>设备管理<svg class="i nav-arrow" aria-hidden="true"><use href="#ic-chevron"/></svg></div>
+  <div class="nav-entry"><svg class="i nav-icon" aria-hidden="true"><use href="#ic-ai"/></svg>AI评价报告</div>
+  <div class="nav-entry"><svg class="i nav-icon" aria-hidden="true"><use href="#ic-school"/></svg>校园银行</div>
+ </nav></aside>
+ <main class="detail-surface">
+  <section id="cardList" aria-labelledby="cardListTitle" hidden>
+   <div class="detail-title between"><h1 id="cardListTitle" tabindex="-1">积分卡管理</h1></div>
+   <div class="detail-inner">
+    <div class="card-scroll">
+     <table class="card-table" aria-label="积分卡列表">
+      <thead><tr><th>积分卡名称</th><th>使用场景</th><th>关联评价类型</th><th>积分卡数量</th><th>操作</th></tr></thead>
+      <tbody><tr><td>德育积分卡26112501</td><td>评价管理</td><td>德育评价</td><td id="cardListTotal">0</td><td><button class="link" id="openCards" type="button">详情</button></td></tr></tbody>
+     </table>
+    </div>
+   </div>
+  </section>
+  <section id="cardDetail" aria-labelledby="detailTitle">
+   <div class="row detail-title"><button type="button" id="backCards" aria-label="返回积分卡管理"><svg class="i" aria-hidden="true"><use href="#ic-back"/></svg></button><h1 id="detailTitle" tabindex="-1">详情</h1></div>
+   <div class="detail-inner">
+    <div class="package" role="group" aria-label="积分卡信息">
+     <div><span>积分卡名称</span><strong>德育积分卡26112501</strong></div>
+     <div><span>使用场景</span><strong>评价管理</strong></div>
+     <div><span>关联评价类型</span><strong>德育评价</strong></div>
+     <div><span>积分卡数量</span><strong id="cardTotal">0</strong></div>
+     <div><span>已使用数量</span><strong>0</strong></div>
+     <div><span>未使用数量</span><strong id="cardUnused">0</strong></div>
+     <div><span>创建人</span><strong>admin</strong></div>
+     <div><span>创建时间</span><strong>2026-11-25 19:56:45</strong></div>
+    </div>
+    <form id="query" class="query" aria-label="查询积分卡">
+     <label><span class="query-label">积分卡ID</span><input type="search" id="searchId" placeholder="请输入"></label>
+     <label><span class="query-label">积分价值</span><input type="number" id="searchScore" step="any" placeholder="请输入"></label>
+     <label><span class="query-label">最新使用人</span><input type="search" id="searchPerson" placeholder="请输入"></label>
+     <div class="daterange" role="group" aria-label="最新使用时间">
+      <span class="query-label">最新使用时间</span>
+      <div class="date-inputs">
+       <label class="date-bound"><input type="date" id="startDate" aria-label="最新使用开始日期"><span aria-hidden="true">开始日期</span></label>
+       <svg class="i" aria-hidden="true" viewBox="0 0 24 24"><path d="M3 15h18l-6-6"/></svg>
+       <label class="date-bound"><input type="date" id="endDate" aria-label="最新使用结束日期"><span aria-hidden="true">结束日期</span></label>
+       <label class="calendar-icon" for="endDate" aria-label="选择结束日期"><svg class="i" aria-hidden="true"><use href="#ic-calendar"/></svg></label>
+      </div>
+     </div>
+     <div class="row query-actions">
+      <button class="btn primary" type="submit" aria-label="查询"><svg class="i" aria-hidden="true" viewBox="0 0 24 24"><circle cx="10" cy="10" r="7"/><path d="M15 15L21 21"/></svg><span class="btn-text">查询</span></button>
+      <button type="reset" class="btn" aria-label="重置"><svg class="i" aria-hidden="true"><use href="#ic-reset"/></svg>重置</button>
+      <button class="link" type="button" id="queryMore" style="display:none" aria-expanded="false">展开筛选</button>
+     </div>
+    </form>
+    <div class="list-tools">
+     <div class="row" id="selectedBar" hidden><span id="selectedQty" aria-live="polite"></span><button class="link" type="button" id="checkAllMatches"></button><button type="button" class="link" id="clearSelected">清空选择</button></div>
+     <button class="btn primary" id="newBatch" type="button" title="新增二维码积分卡" aria-label="新增" aria-controls="drawer" aria-expanded="false"><span class="btn-text">新增</span></button>
+     <button type="button" id="openPrint" class="btn" aria-controls="printDialog" disabled><span id="downloadText">下载</span></button>
+    </div>
+    <div class="card-scroll">
+     <table class="card-table" aria-label="积分卡明细">
+      <thead><tr><th scope="col"><input type="checkbox" id="checkPage" aria-label="全选当前页" title="全选当前页" disabled></th><th scope="col">序号</th><th scope="col">积分卡ID</th><th scope="col">积分价值</th><th scope="col">状态</th><th scope="col">使用次数</th><th scope="col">最新使用时间</th><th scope="col">最新使用人</th><th scope="col">所在部门/班级</th><th scope="col">操作</th></tr></thead>
+      <tbody id="rows"></tbody>
+     </table>
+    </div>
+    <div id="blankState">
+     <svg viewBox="0 0 180 120" aria-hidden="true">
+     <defs>
+      <linearGradient id="meadow" x2="0" y2="1"><stop stop-color="#d9f3eb"/><stop offset="1" stop-color="#fff"/></linearGradient>
+      <linearGradient id="boxL" x2="1" y2=".4"><stop stop-color="#caeee4"/><stop offset="1" stop-color="#b4e6d9"/></linearGradient>
+      <linearGradient id="boxR" x2="1" y2="0"><stop stop-color="#ade3d4"/><stop offset="1" stop-color="#cdeee5"/></linearGradient>
+      <path id="puff" d="M0 23C-3 12 4 5 13 6c4-8 17-8 21 3 9-2 15 5 13 14Z" fill="url(#meadow)"/>
+      <g id="sapling"><path d="M0 37V23" stroke="#a1e5d0" stroke-width="3"/><path d="M0 0Q-9 8-6 13Q-10 16-10 20Q-10 28 0 28T10 20Q10 15 6 13Q9 8 0 0Z" fill="url(#boxR)"/></g>
+     </defs>
+     <use href="#puff" x="1" y="0"/><use href="#puff" x="133" y="13"/>
+     <path fill="url(#meadow)" d="M4 120C14 62 165 62 176 120Z"/>
+     <use href="#sapling" transform="translate(34 77)"/><use href="#sapling" transform="translate(153 73) scale(.71)"/>
+     <g fill="#a3e4d1"><path d="m105 41 6-13 5 4Zm-1-1-2-9 4-2Zm4 3 9-6v4Z"/></g>
+     <path fill="url(#boxL)" d="m54 54 36-14 36 14-36 15Z"/>
+     <path fill="#a9e2d2" d="m54 54 36 14v37L54 91Z"/>
+     <path fill="url(#boxR)" d="m90 68 36-14v37l-36 14Z"/>
+     <path fill="url(#boxL)" d="m54 54 36 14-10 19-36-14Z"/>
+     <path fill="url(#boxR)" d="m126 54-36 14 9 19 37-14Z"/>
+     <path fill="#8fd6c3" opacity=".19" d="M90 40v28l36-14Z"/>
+    </svg>
+     <div id="emptyCaption">暂无数据</div>
+    </div>
+    <div id="paging" hidden>
+     <span id="matchCount" aria-live="polite"></span>
+     <button type="button" class="btn" id="prevPage">上一页</button><span id="pageNo"></span><button type="button" class="btn" id="nextPage">下一页</button><span>10 条/页</span>
+    </div>
+   </div>
+  </section>
+<section id="printDialog" aria-labelledby="printTitle" hidden>
+ <header class="row detail-title">
+  <button type="button" id="closePrint" aria-label="返回积分卡详情" title="返回积分卡详情"><svg class="i" aria-hidden="true"><use href="#ic-back"/></svg></button>
+  <h1 id="printTitle" tabindex="-1">积分卡下载</h1>
+  <span id="downloadContext"></span>
+  <div class="demo-chooser">
+   <select aria-label="切换模板演示身份" id="demoProfile" title="切换模板演示身份">
+    <option value="lin">演示一校 · 林老师</option><option value="zhou">演示一校 · 周老师</option><option value="chen">演示二校 · 陈老师</option>
+   </select>
+   <svg viewBox="0 0 16 16" aria-hidden="true"><path d="m4 6 4 4 4-4"/></svg>
+  </div>
+ </header>
+ <div id="printBody">
+  <fieldset id="printFields" aria-label="排版与卡面">
+   <div class="download-options">
+    <div role="radiogroup" aria-label="排版方式" class="layouts">
+     <label><input type="radio" id="layout4" name="layout" value="4"><span><i class="grid-icon grid-four" aria-hidden="true"></i>4张排版</span></label>
+     <label><input type="radio" id="layout9" name="layout" value="9" checked><span><i class="grid-icon grid-nine" aria-hidden="true"></i>9张排版</span></label>
+     <label><input type="radio" id="layout20" name="layout" value="20"><span><i class="grid-icon grid-twenty" aria-hidden="true"></i>20张排版</span></label>
+     <label><input type="radio" id="layoutCustom" name="layout" value="custom"><span><svg class="i" aria-hidden="true" viewBox="0 0 24 24"><path d="m3 16 13-13 5 5-13 13zM13 6l3 3m-6 0 2 2m-5 1 3 3"/></svg>自定义尺寸</span></label>
+    </div>
+    <div class="pdf-sides" role="group" aria-label="下载选项">
+     <span>下载选项</span>
+     <label><input type="checkbox" id="sideFront" checked>正面</label>
+     <label><input type="checkbox" id="sideBack">反面</label>
+    </div>
+   </div>
+  </fieldset>
+  <div class="print-workarea">
+   <fieldset id="sizeConfig" aria-label="自定义尺寸设置" hidden>
+    <div class="size-stack">
+     <div id="templateLibrary">
+      <div class="between template-heading">
+       <h2>校内共享模板<span id="templateCount"></span></h2>
+       <button type="button" id="syncSchool" class="iconbtn" title="刷新校内模板" aria-label="刷新校内模板"><svg class="i" aria-hidden="true" viewBox="0 0 24 24"><path d="M20 10a8 8 0 1 0-1.2 6M20 4v6h-6"/></svg></button>
+       <button type="button" class="link" id="newTemplate"><svg class="i" aria-hidden="true"><use href="#ic-plus"/></svg>新建模板</button>
+      </div>
+      <div id="templateList" aria-label="校内共享模板列表"></div>
+     </div>
+     <div id="templateDraft" hidden>
+      <div class="between template-heading">
+       <h2 id="draftTitle">新建模板</h2>
+       <button class="iconbtn" type="button" id="discardTemplate" aria-label="放弃编辑"><svg class="i" aria-hidden="true"><use href="#ic-close"/></svg></button>
+      </div>
+      <label for="templateName" class="size-label">模板名称</label>
+      <input id="templateName" class="name-input" placeholder="请输入模板名称" type="text" autocomplete="off" aria-describedby="templateError">
+     </div>
+     <div id="schoolSyncError" class="err" role="status"></div>
+     <div id="templateError" role="alert" class="err"></div>
+     <div class="dimension-settings">
+      <div class="between template-heading">
+       <h2>尺寸设置</h2>
+       <button class="link" id="restoreSize" type="button" hidden><svg class="i" aria-hidden="true"><use href="#ic-reset"/></svg>还原</button>
+      </div>
+    <div class="dimension-line">
+     <div class="dimensions">
+      <label>单面宽度<span class="numbox"><input id="cardWidth" type="number" min="0" step="any" inputmode="decimal" placeholder="请输入" value="85.6" aria-label="单面宽度" aria-describedby="dimError">mm</span></label>
+      <button type="button" id="swapSize" class="iconbtn" aria-label="交换宽度和高度" title="交换宽度和高度"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 7h17l-4-4M21 17H4l4 4"/></svg></button>
+      <label>单面高度<span class="numbox"><input id="cardHeight" type="number" min="0" step="any" inputmode="decimal" placeholder="请输入" value="54" aria-label="单面高度" aria-describedby="dimError">mm</span></label>
+      <label id="foldGapField" hidden>中间留白<span class="numbox"><input id="foldGap" type="number" min="0" step="any" inputmode="decimal" placeholder="请输入" value="2" aria-label="中间留白" aria-describedby="dimError" disabled>mm</span></label>
+     </div>
+     <span id="openDimensions"></span>
+    </div>
+     <div class="size-actions" id="templateActions" hidden>
+      <button type="button" class="btn" id="saveAsTemplate">另存为新模板</button>
+      <button type="button" class="btn" id="updateTemplate">更新原模板</button>
+     </div>
+     <div class="size-actions" id="draftActions" hidden>
+      <button type="button" class="btn" id="cancelTemplate">返回模板</button>
+      <button type="button" class="btn primary" id="saveTemplate">保存并使用</button>
+     </div>
+     <div id="templateSaveError" role="alert" class="err"></div>
+    </div>
+   </div>
+   </fieldset>
+  <section class="proof" aria-labelledby="proofTitle">
+   <div class="proof-head between">
+    <div class="row proof-context">
+     <h3 id="proofTitle">排版预览</h3><span id="proofMeta"></span>
+     <span id="printMetrics" hidden><span id="a4Result"></span> · <span id="capacity"></span></span>
+    </div>
+    <div class="row proof-pages">
+     <button type="button" id="proofPrev" aria-label="上一页" class="iconbtn"><svg class="i" aria-hidden="true" viewBox="0 0 24 24"><path d="m15 6-6 6 6 6"/></svg></button>
+     <span id="proofNumber" aria-live="polite"></span>
+     <button type="button" id="proofNext" aria-label="下一页" class="iconbtn"><svg class="i" aria-hidden="true" viewBox="0 0 24 24"><path d="m9 6 6 6-6 6"/></svg></button>
+    </div>
+   </div>
+   <div class="proof-stage">
+    <div id="proofScroll" aria-label="预览区域">
+     <div id="pageMount">
+      <canvas id="proofPage" role="img" hidden></canvas>
+      <div id="gapBand" aria-hidden="true" hidden></div>
+      <div id="gapKey" hidden><i aria-hidden="true"></i><span id="gapValue"></span></div>
+      <div id="foldLine" hidden></div>
+      <div id="faceCaption" hidden><span>正面</span><span>反面</span></div>
+     </div>
+     <p id="proofEmpty" hidden></p>
+    </div>
+    <div id="zoom" class="row">
+     <button type="button" id="zoomLess" class="iconbtn" aria-label="缩小预览"><svg class="i" aria-hidden="true" viewBox="0 0 24 24"><path d="M5 12h14"/></svg></button>
+     <button type="button" id="zoomFit" aria-label="适应窗口">适应窗口</button>
+     <button type="button" id="zoomMore" class="iconbtn" aria-label="放大预览"><svg class="i" aria-hidden="true"><use href="#ic-plus"/></svg></button>
+    </div>
+   </div>
+  </section>
+  </div>
+  <div id="dimError" class="err" role="alert"></div>
+  <div id="proofInfo" role="status" aria-atomic="true">
+   <span id="printCount"></span>
+   <span class="count-pill" id="sideCount"></span>
+   <span class="count-pill" id="sheetCount"></span>
+  </div>
+ </div>
+ <footer class="foot between">
+  <span id="exportState" role="status"></span>
+  <div class="row">
+   <button type="button" class="btn" id="cancelPrint">取消</button>
+   <button type="button" class="btn primary" id="makePdf"><span id="exportLabel">下载pdf</span></button>
+  </div>
+ </footer>
+</section>
+ </main>
+</div>
+<div id="workspace" hidden>
+ <form class="drawer" id="drawer" role="dialog" aria-modal="true" aria-labelledby="drawerTitle" novalidate hidden>
+  <div class="between dhead"><h2 id="drawerTitle" tabindex="-1">新增积分卡</h2><button type="button" aria-label="关闭新增积分卡" id="closeDrawer" class="iconbtn"><svg class="i" aria-hidden="true"><use href="#ic-close"/></svg></button></div>
+  <div class="form-body" id="formBody">
+   <fieldset><legend>积分卡版式：</legend>
+    <div class="segment"><label><input type="radio" name="orientation" value="h" checked><span>横版</span></label><label><input type="radio" name="orientation" value="v"><span>竖版</span></label></div>
+   </fieldset>
+   <div>
+    <div class="uploads" id="uploads">
+     <div class="dropzone" id="zone0" data-idx="0">
+ <div class="label"><span class="req">积分卡正面：</span><span class="muted" id="dims0"></span></div>
+ <input type="file" id="file0" accept="image/png,image/jpeg,image/bmp,image/webp,.jpg,.jpeg,.png,.bmp,.webp" aria-label="上传正面图片" hidden>
+ <button type="button" class="thumb" id="thumb0" aria-label="查看正面原图"><img id="img0" draggable="false" alt="积分卡正面"><span class="up" hidden><svg class="i" aria-hidden="true"><use href="#ic-plus"/></svg> 点击上传</span></button>
+ <div class="row file-actions" id="fileTools0"><button type="button" data-file="view" aria-label="查看正面图片">查看</button><i></i><button type="button" data-file="change" aria-label="更换正面图片">更换</button><i></i><button type="button" class="del" data-file="delete" aria-label="删除正面图片">删除</button></div>
+</div>
+<div class="dropzone" id="zone1" data-idx="1">
+ <div class="label"><span class="req">积分卡反面：</span><span class="muted" id="dims1"></span></div>
+ <input type="file" id="file1" accept="image/png,image/jpeg,image/bmp,image/webp,.jpg,.jpeg,.png,.bmp,.webp" aria-label="上传反面图片" hidden>
+ <button type="button" class="thumb" id="thumb1" aria-label="查看反面原图"><img id="img1" draggable="false" alt="积分卡反面"><span class="up" hidden><svg class="i" aria-hidden="true"><use href="#ic-plus"/></svg> 点击上传</span></button>
+ <div class="row file-actions" id="fileTools1"><button type="button" data-file="view" aria-label="查看反面图片">查看</button><i></i><button type="button" data-file="change" aria-label="更换反面图片">更换</button><i></i><button type="button" class="del" data-file="delete" aria-label="删除反面图片">删除</button></div>
+</div>
+    </div>
+    <div class="upload-note">建议图片尺寸为<span id="recommended">320x180</span>，支持图片格式为png/jpg/bmp/webp，<span style="white-space:nowrap">大小不超过2M</span></div>
+    <div class="alert" id="ratioWarn" role="status" hidden><svg class="i" aria-hidden="true"><use href="#ic-info"/></svg> <span>正反面图片比例不一致，可继续制卡。下载时两面分别居中，空余区域留白。</span></div>
+    <div id="fileError" class="err" role="alert"></div>
+   </div>
+   <div class="line" id="confirmArea">
+    <fieldset><legend class="req">二维码放置面：</legend>
+     <div class="between wrap"><div class="radios"><label><input type="radio" name="side" value="0" checked>正面</label><label><input type="radio" name="side" value="1">反面</label></div>
+      <button type="button" id="adjust" disabled class="btn soft" aria-describedby="layoutError"><svg class="i" aria-hidden="true"><use href="#ic-move"/></svg> <span id="adjustName">调整二维码</span></button>
+     </div>
+    </fieldset>
+    <div id="layoutError" role="alert" class="err"></div>
+   </div>
+   <fieldset><legend class="req">默认展示面：</legend>
+    <div class="radios"><label><input type="radio" name="display" value="0" checked>正面</label><label><input type="radio" name="display" value="1">反面</label></div>
+   </fieldset>
+   <div class="numbers">
+    <div><label for="count" class="req field-label">新增数量：</label><div class="numbox"><input id="count" type="number" inputmode="numeric" min="1" step="1" placeholder="请输入" required aria-describedby="countError">张</div><div id="countError" class="err" role="alert"></div></div>
+    <div><label for="score" class="req field-label">积分价值：</label><div class="numbox"><input id="score" type="number" inputmode="decimal" step="any" min="0" placeholder="请输入" required aria-describedby="scoreError">分</div><div id="scoreError" class="err" role="alert"></div></div>
+   </div>
+  </div>
+  <div class="row foot"><button type="button" class="btn" id="cancelDrawer">取消</button><button class="btn primary" id="submit" type="submit">确认</button></div>
+ </form>
+</div>
+<dialog id="editor" aria-labelledby="editorTitle">
+ <div class="dhead between"><div class="row"><h2 id="editorTitle">调整二维码</h2><span class="tag" id="editSide"></span><span class="muted" id="editDimensions"></span></div><button type="button" class="iconbtn" data-close aria-label="关闭二维码调整"><svg class="i" aria-hidden="true"><use href="#ic-close"/></svg></button></div>
+ <div class="modalbody">
+  <div class="board"><div class="fit" id="editFit"><div class="picture" id="editPic"><img alt="正在调整的卡面" draggable="false"><button type="button" class="mark editable" id="dragCode" aria-label="二维码，拖动内部移动位置，拖动边框或四角调整大小" aria-keyshortcuts="ArrowUp ArrowDown ArrowLeft ArrowRight + -" autofocus></button><span id="sizeReadout" aria-hidden="true" hidden></span></div></div></div>
+ </div>
+ <div class="foot row"><button type="button" class="link" id="resetCode"><svg class="i" aria-hidden="true"><use href="#ic-reset"/></svg> 重置</button><div class="row"><button type="button" class="btn" data-close>取消</button><button type="button" class="btn primary" id="apply">应用</button></div></div>
+</dialog>
+<dialog id="viewer" aria-labelledby="viewerTitle">
+ <div class="dhead between"><div class="row"><h2 id="viewerTitle">卡面预览</h2><span class="tag" id="viewerSide"></span></div><button type="button" class="iconbtn" data-close aria-label="关闭预览"><svg class="i" aria-hidden="true"><use href="#ic-close"/></svg></button></div>
+ <div class="board"><div class="fit" id="viewFit"><div class="picture" id="viewPic"><img alt="放大预览的卡面" draggable="false"><div class="mark" aria-hidden="true"></div></div></div></div>
+ <div class="row foot"><span id="viewDetails" class="muted"></span><button type="button" id="viewSwitch" class="btn">查看反面</button></div>
+</dialog>
+<div id="templateMenu" role="group" aria-label="模板操作" hidden>
+ <button id="renameTemplate" type="button"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20h4L21 7l-4-4L4 16v4zm10-14 4 4M12 20h9"/></svg>重命名</button>
+ <button id="deleteTemplate" type="button"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M9 7V4h6v3M6 7l1 14h10l1-14M10 11v6m4-6v6"/></svg>删除</button>
+</div>
+<dialog id="templatePrompt" aria-labelledby="promptTitle" aria-describedby="promptHint">
+ <form id="templatePromptForm" novalidate>
+  <header class="dhead between"><h2 id="promptTitle"></h2><button class="iconbtn" type="button" id="promptClose" aria-label="关闭"><svg class="i" aria-hidden="true"><use href="#ic-close"/></svg></button></header>
+  <div class="prompt-body">
+   <p id="promptHint"></p>
+   <label id="newTemplateNameLabel" class="size-label">模板名称<input type="text" autocomplete="off" id="newTemplateName" class="name-input" placeholder="请输入模板名称" aria-describedby="promptError"></label>
+   <div id="promptError" class="err" role="alert"></div>
+  </div>
+  <footer class="foot row"><button type="button" class="btn" id="promptCancel">取消</button><button type="submit" class="btn primary" id="promptSubmit">确定</button></footer>
+ </form>
+</dialog>
+<dialog id="prdDialog" aria-labelledby="prdTitle">
+ <header class="between dhead">
+  <div class="row"><span class="prd-label">PRD</span><h2 id="prdTitle"></h2></div>
+  <button class="iconbtn" type="button" id="closePrd" aria-label="关闭产品开发规则" autofocus><svg class="i" aria-hidden="true"><use href="#ic-close"/></svg></button>
+ </header>
+ <div class="prd-body">
+  <nav aria-label="产品开发规则目录" id="prdNav"></nav>
+  <article id="prdText" tabindex="0" aria-label="产品开发规则正文"></article>
+ </div>
+</dialog>
+<div id="toast" role="status" hidden></div>
+<script>
+'use strict';
+const $=id=>document.getElementById(id),names=['正面','反面'],form=$('drawer');
+const clamp=(n,a,b)=>Math.max(a,Math.min(b,n));
+const minSize=22,maxSize=52; // 演示值，以卡面短边的百分比计。
+// 离线试印。仅将传入的模拟卡 ID 编码为 QR 版本 2、纠错级别 M。
+function cardMatrix(code) {
+ const chars='0123456789ABCDEFGHIJKLMNOPQRSTUVWXYZ $%*+-./:';
+ if(typeof code!=='string'||!code.length||/[^ -~]/.test(code))throw Error('积分卡 ID 须为可打印的 ASCII 字符');
+ const alpha=Array.from(code,c=>chars.indexOf(c)),compact=!alpha.includes(-1);
+ if(code.length>(compact?38:26))throw Error('积分卡 ID 超出二维码容量');
+
+ // 28 个数据码字，优先使用字母数字模式。
+ const bytes=new Uint8Array(44);
+ let bit=0;
+ function put(n,width) {
+  while(width--) {bytes[bit>>3]|=((n>>width)&1)<<(7-(bit&7));bit++}
+ }
+ put(compact?2:4,4);put(code.length,compact?9:8);
+ if(compact) {
+  for(let i=0;i<alpha.length;i+=2){
+   if(i+1<alpha.length)put(45*alpha[i]+alpha[i+1],11);
+   else put(alpha[i],6);
+  }
+ } else for(let i=0;i<code.length;i++)put(code.charCodeAt(i),8);
+ for(let i=Math.ceil((bit+4)/8),p=0;i<28;i++)bytes[i]=p++%2?0x11:0xec;
+
+ // 单个 Reed-Solomon 块，16 个纠错码字。首项系数 1 省略。
+ const poly=[59,13,104,189,68,209,30,8,163,65,41,229,98,50,36,59];
+ function mul(a,b) {
+  let c=0;
+  for(;b;b>>=1){if(b&1)c^=a;a=(a<<1)^((a&128)?0x11d:0)}
+  return c;
+ }
+ for(let i=0;i<28;i++){
+  const lead=bytes[i]^bytes[28];
+  for(let j=0;j<16;j++)bytes[28+j]=(bytes[29+j]||0)^mul(lead,poly[j]);
+ }
+
+ // 定位图案、校正图案、时序与格式信息。
+ const base=Array.from({length:25},()=>Array(25).fill(-1));
+ for(const [cx,cy] of [[3,3],[21,3],[3,21],[18,18]]){
+  const r=cx===18?2:4;
+  for(let y=Math.max(0,cy-r);y<=Math.min(24,cy+r);y++)
+   for(let x=Math.max(0,cx-r);x<=Math.min(24,cx+r);x++){
+    const d=Math.max(Math.abs(cx-x),Math.abs(cy-y));
+    base[y][x]=+(r===4 ? d<2||d===3 : d!==1);
+   }
+ }
+ for(let i=8;i<=16;i++)base[6][i]=base[i][6]=1-i%2;
+ function format(m,v){
+  for(let i=0;i<15;i++){
+   const b=(v>>i)&1;
+   m[i<6?i:i<8?i+1:i+10][8]=b;
+   m[8][i<8?24-i:i===8?7:14-i]=b;
+  }
+  m[17][8]=1;
+ }
+ format(base,0);
+ bit=0;
+ const data=[];
+ for(let x=24,up=true;x>0;x-=2,up=!up){
+  if(x===6)x--;
+  for(let k=0;k<25;k++){
+   const y=up?24-k:k;
+   for(let a=x;a>=x-1;a--)if(base[y][a]===-1){
+    base[y][a]=(bytes[bit>>3]>>(7-(bit&7)))&1;
+    bit++;data.push([a,y]);
+   }
+  }
+ }
+
+ // 比较 8 个掩码，减少连续色块和与定位图案相似的条纹。
+ const masks=[(x,y)=>(x+y)%2,(x,y)=>y%2,x=>x%3,(x,y)=>(x+y)%3,
+  (x,y)=>(Math.floor(y/2)+Math.floor(x/3))%2,(x,y)=>x*y%2+x*y%3,
+  (x,y)=>(x*y%2+x*y%3)%2,(x,y)=>((x+y)%2+x*y%3)%2];
+ const formats=[0x5412,0x5125,0x5e7c,0x5b4b,0x45f9,0x40ce,0x4f97,0x4aa0];
+ let best,lowest=Infinity;
+ for(let i=0;i<8;i++){
+  const m=base.map(row=>row.slice());
+  for(const [x,y] of data)if(!masks[i](x,y))m[y][x]^=1;
+  format(m,formats[i]);
+  let score=0,dark=0;
+  for(let y=0;y<25;y++)for(let x=0;x<25;x++){
+   const v=m[y][x];dark+=v;
+   if(x&&y&&v===m[y-1][x]&&v===m[y][x-1]&&v===m[y-1][x-1])score+=3;
+  }
+  score+=10*Math.floor(Math.abs(dark*20/625-10));
+  for(let a=0;a<50;a++){
+   let prev=-1,run=0,pattern=0;
+   for(let b=0;b<25;b++){
+    const v=a<25?m[a][b]:m[b][a-25];
+    run=v===prev?run+1:1;prev=v;
+    if(run>=5)score+=run===5?3:1;
+    pattern=(pattern*2+v)&2047;
+    if(b>=10&&(pattern===0x5d0||pattern===0x05d))score+=40;
+   }
+  }
+  if(score<lowest){lowest=score;best=m}
+ }
+ // 四周各留白 4 个模块，结果 33 × 33，1 黑 0 白。
+ return Array.from({length:33},(_,y)=>Array.from({length:33},(_,x)=>best[y-4]?.[x-4]||0));
+}
+
+
+// Operations use millimetres from the upper left. PDF uses points from the lower left.
+async function makeCardPdf({paperW,paperH,pages},getPage,onProgress){
+ const pt=mm=>+(mm*72/25.4).toFixed(5);
+ const parts=[],offsets=[0],pageRefs=[],photos=new Map(),codes=new Map();
+ const encoder=new TextEncoder(),canZip=typeof CompressionStream==='function';
+ const zip=stream=>new Response(stream.pipeThrough(new CompressionStream('deflate'))).blob();
+ let cursor=0,nextId=3;
+ function write(data){
+  if(typeof data==='string')data=encoder.encode(data);
+  parts.push(data);cursor+=data.size??data.byteLength;
+ }
+ function object(dict,body=null,id=nextId++){
+  offsets[id]=cursor;
+  write(id+' 0 obj\n<< '+dict+(body?' /Length '+(body.size??body.byteLength):'')+' >>\n');
+  if(body){write('stream\n');write(body);write('\nendstream\n')}
+  write('endobj\n');return id;
+ }
+ // Read bounded strips to avoid allocating a second full-size RGBA copy of a photo.
+ async function photo(face){
+  if(photos.has(face))return photos.get(face);
+  const img=new Image(),canvas=document.createElement('canvas');
+  img.src=face.src;await img.decode();
+  const w=img.naturalWidth,h=img.naturalHeight;
+  canvas.width=w;canvas.height=canZip?Math.min(h,Math.max(1,Math.floor(524288/w))):h;
+  const ctx=canvas.getContext('2d',{alpha:false,willReadFrequently:canZip});
+  if(!ctx)throw new Error('无法读取卡面图片，请尝试较小的图片');
+  function paint(y,rows){
+   ctx.fillStyle='#fff';ctx.fillRect(0,0,w,rows);
+   ctx.drawImage(img,0,y,w,rows,0,0,w,rows);
+  }
+  let body;
+  try{
+   if(canZip){
+    let y=0;
+    body=await zip(new ReadableStream({pull(controller){
+     const rows=Math.min(canvas.height,h-y);paint(y,rows);
+     const rgba=ctx.getImageData(0,0,w,rows).data,rgb=new Uint8Array(w*rows*3);
+     for(let i=0,j=0;i<rgba.length;i+=4){
+      rgb[j++]=rgba[i];rgb[j++]=rgba[i+1];rgb[j++]=rgba[i+2];
+     }
+     controller.enqueue(rgb);y+=rows;if(y===h)controller.close();
+    }}));
+   }else{
+    paint(0,h);
+    body=await new Promise(resolve=>canvas.toBlob(resolve,'image/jpeg',0.98));
+    if(body?.type!=='image/jpeg')throw new Error('无法转换卡面图片，请更换图片后重试');
+   }
+  }finally{canvas.width=canvas.height=0}
+  const id=object('/Type /XObject /Subtype /Image /Width '+w+' /Height '+h+
+   ' /ColorSpace /DeviceRGB /BitsPerComponent 8 /Filter /'+(canZip?'FlateDecode':'DCTDecode'),body);
+  photos.set(face,id);return id;
+ }
+ // Store an opaque module grid with a white quiet zone. PDF scanlines are byte aligned.
+ function qr(matrix){
+  const n=matrix.length,stride=Math.ceil(n/8),bits=new Uint8Array(n*stride).fill(255);
+  for(let y=0;y<n;y++)for(let x=0;x<n;x++){
+   if(matrix[y][x])bits[y*stride+(x>>3)]&=~(128>>(x&7));
+  }
+  const key=String.fromCharCode(n,...bits);
+  if(!codes.has(key))codes.set(key,object('/Type /XObject /Subtype /Image /Width '+n+' /Height '+n+
+   ' /ColorSpace /DeviceGray /BitsPerComponent 1 /Interpolate false',bits));
+  return codes.get(key);
+ }
+ write('%PDF-1.7\n%');write(new Uint8Array([226,227,207,211,10]));
+ object('/Type /Catalog /Pages 2 0 R /ViewerPreferences << /PrintScaling /None /Duplex /Simplex >>',null,1);
+ let lastYield=performance.now();
+ for(let i=0;i<pages;i++){
+  const used=new Set(),ops=[];
+  for(const op of getPage(i)){
+   if(op.kind==='line'){
+    const stroke=op.gray+' G '+pt(op.weight)+' w '+pt(op.x)+' '+pt(paperH-op.y)+' m '+
+     pt(op.x2)+' '+pt(paperH-op.y2)+' l S';
+    ops.push(op.dashed?'q ['+pt(1.2)+' '+pt(1.2)+'] 0 d '+stroke+' Q':stroke);
+   }else{
+    const id=op.kind==='qr'?qr(op.matrix):await photo(op.face);
+    used.add(id);
+    const transform=op.turn
+     ?[0,-op.w,op.h,0,op.x,paperH-op.y]
+     :[op.w,0,0,op.h,op.x,paperH-op.y-op.h];
+    ops.push('q '+transform.map(pt).join(' ')+' cm /I'+id+' Do Q');
+   }
+  }
+  const bytes=encoder.encode(ops.join('\n')),pack=canZip&&bytes.length>1024;
+  const content=object(pack?'/Filter /FlateDecode':'',pack?await zip(new Blob([bytes]).stream()):bytes);
+  const resources=Array.from(used,id=>'/I'+id+' '+id+' 0 R').join(' ');
+  const id=object('/Type /Page /Parent 2 0 R /MediaBox [0 0 '+pt(paperW)+' '+pt(paperH)+
+   '] /Resources << /XObject << '+resources+' >> >> /Contents '+content+' 0 R');
+  pageRefs.push(id+' 0 R');
+  onProgress?.(i+1,pages);
+  if(performance.now()-lastYield>40){await new Promise(done=>setTimeout(done,0));lastYield=performance.now()}
+ }
+ object('/Type /Pages /Count '+pages+' /Kids ['+pageRefs.join(' ')+']',null,2);
+ const start=cursor;
+ write('xref\n0 '+nextId+'\n0000000000 65535 f \n'+offsets.slice(1).map(n=>String(n).padStart(10,'0')+' 00000 n \n').join(''));
+ write('trailer\n<< /Size '+nextId+' /Root 1 0 R >>\nstartxref\n'+start+'\n%%EOF\n');
+ return new Blob(parts,{type:'application/pdf'});
+}
+
+
+// One geometry model for the screen proof and the PDF. All distances are mm.
+const printRules={margin:10,gap:3};
+function placeFace(face,w,h,withCode){
+ const scale=Math.min(w/face.w,h/face.h),iw=face.w*scale,ih=face.h*scale;
+ const fit={face,w:iw,h:ih,x:(w-iw)/2,y:(h-ih)/2};
+ if(withCode){
+  const l=face.layout,size=Math.min(iw,ih)*l.size/100;
+  fit.qr={w:size,h:size,x:fit.x+l.x*iw-size/2,y:fit.y+l.y*ih-size/2};
+ }
+ return fit;
+}
+// All distances are in millimetres. w and h refer to one finished face.
+const a4Options=[[210,297],[297,210]];
+function widestArea(h){
+ const pad=2*printRules.margin;
+ return Math.max(0,...a4Options.filter(([,ph])=>h<=ph-pad+1e-9).map(([pw])=>pw-pad));
+}
+function layoutPrint(selection,sides,mode,w,h,foldGap=0){
+ const custom=mode==='custom',both=sides.length===2,count=selection.count;
+ const {margin,gap}=printRules;
+ // This space separates full-width faces, independently of the gutter between cards.
+ if(!custom||!both)foldGap=0;
+ let grid;
+ if(custom){
+  const unitW=w*sides.length+foldGap;
+  function sheet(paperW,paperH){
+   const cols=Math.floor((paperW-2*margin+gap+1e-9)/(unitW+gap));
+   const rows=Math.floor((paperH-2*margin+gap+1e-9)/(h+gap));
+   const capacity=cols*rows;
+   return {paperW,paperH,cols,rows,capacity,pages:Math.ceil(count/capacity)};
+  }
+  grid=a4Options.map(([pw,ph])=>sheet(pw,ph)).filter(p=>p.capacity>0)
+    .sort((a,b)=>a.pages-b.pages||b.capacity-a.capacity||a.paperW-b.paperW)[0];
+  if(!grid)return null;
+  grid.cols=Math.min(grid.cols,count);
+  grid.rows=Math.min(grid.rows,Math.ceil(count/grid.cols));
+  grid.left=(grid.paperW-grid.cols*unitW-(grid.cols-1)*gap)/2;
+  grid.top=(grid.paperH-grid.rows*h-(grid.rows-1)*gap)/2;
+  grid.dx=unitW+gap;grid.dy=h+gap;
+ }else{
+  // Fixed sheets use a constant slot even when the last page is only partly filled.
+  const capacity=Number(mode),cols=capacity===20?5:Math.sqrt(capacity),rows=capacity/cols;
+  const dx=190/cols,dy=266/rows;
+  grid={paperW:210,paperH:297,cols,rows,capacity,pages:Math.ceil(count/capacity),dx,dy,left:10,top:19};
+ }
+ const layouts=new Map();
+ for(const range of selection.ranges){
+  const batch=range.batch;
+  if(!layouts.has(batch)){
+   const landscape=batch.orientation==='h';
+   // The 9-up paired preset is based on the measured 47.8 x 27 mm sample.
+   const turn=!custom&&landscape&&(both||mode==='20');
+   const sideGap=custom?foldGap:(both?1.6:0);
+   let fw=w,fh=h;
+   if(!custom){
+    const slotW=(grid.dx-6-sideGap)/sides.length,slotH=grid.dy-6;
+    const maxW=turn?slotH:slotW,maxH=turn?slotW:slotH;
+    const ratio=landscape?16/9:9/16;
+    fw=Math.min(maxW,maxH*ratio);fh=fw/ratio;
+    if(mode==='9'&&both){fw=landscape?47.8:27;fh=landscape?27:47.8}
+   }
+   const faceW=turn?fh:fw,faceH=turn?fw:fh;
+   const fits=sides.map(i=>placeFace(batch.faces[i],fw,fh,batch.side===i));
+   layouts.set(batch,{fits,fw,fh,turn,faceW,faceH,sideGap,unitW:faceW*sides.length+sideGap,unitH:faceH});
+  }
+ }
+ return Object.assign(grid,{selection,layouts,custom,mode,sides,both,w,h,foldGap});
+}
+function sampleAt(selection,index){
+ let lo=0,hi=selection.ranges.length-1;
+ while(lo<=hi){
+  const mid=(lo+hi)>>1,s=selection.ranges[mid];
+  if(index<s.offset)hi=mid-1;
+  else if(index>=s.offset+s.count)lo=mid+1;
+  else return {batch:s.batch,code:ticketCode(s.batch,s.first+index-s.offset)};
+ }
+ throw new Error('没有找到所选积分卡');
+}
+function drawGroup(plan,batch,code,x,y,ops,outline){
+ const info=plan.layouts.get(batch);
+ const {fits,turn,fh,sideGap,faceW,unitW,unitH}=info;
+ const line=(x,y,x2,y2,weight=.12,gray=.63)=>ops.push({kind:'line',x,y,x2,y2,weight,gray});
+ for(let i=0;i<fits.length;i++){
+  const f=fits[i],tx=x+i*(faceW+sideGap);
+  const pos=r=>({x:tx+(turn?fh-r.y-r.h:r.x),y:y+(turn?r.x:r.y),w:r.w,h:r.h,turn});
+  ops.push({kind:'image',face:f.face,...pos(f)});
+  if(f.qr)ops.push({kind:'qr',matrix:cardMatrix(code),...pos(f.qr)});
+  if(outline&&!plan.custom){
+   const right=tx+faceW,bottom=y+unitH;
+   line(tx,y,right,y);line(tx,bottom,right,bottom);line(tx,y,tx,bottom);line(right,y,right,bottom);
+  }
+ }
+ if(outline&&plan.custom){
+  const right=x+unitW,bottom=y+unitH;
+  line(x,y,right,y);line(x,bottom,right,bottom);line(x,y,x,bottom);line(right,y,right,bottom);
+  if(plan.both){
+   // The fold stays at the exact midpoint, even if the two images have different proportions.
+   const foldX=x+unitW/2;
+   line(foldX,y-1.2,foldX,y,.21,.23);
+   line(foldX,bottom,foldX,bottom+1.2,.21,.23);
+   if(plan.foldGap>0){
+    ops.push({kind:'line',x:foldX,y,x2:foldX,y2:bottom,weight:Math.min(.1,plan.foldGap/2),gray:.74,dashed:true});
+   }
+  }
+ }
+}
+function sheetOps(plan,index){
+ const {capacity,cols,left,top,dx,dy,selection,layouts,custom}=plan;
+ const start=index*capacity,stop=Math.min(selection.count,start+capacity),ops=[];
+ for(let i=start;i<stop;i++){
+  const {batch,code}=sampleAt(selection,i),group=layouts.get(batch);
+  const x=left+((i-start)%cols)*dx+(custom?0:(dx-group.unitW)/2);
+  const y=top+Math.floor((i-start)/cols)*dy+(custom?0:(dy-group.unitH)/2);
+  drawGroup(plan,batch,code,x,y,ops,true);
+ }
+ return ops;
+}
+function proofModel(p,index){
+ if(!p.custom)return {width:p.paperW,height:p.paperH,ops:sheetOps(p,index)};
+ const {batch,code}=sampleAt(p.selection,index),group=p.layouts.get(batch),ops=[];
+ drawGroup(p,batch,code,0,0,ops,false);
+ return {width:group.unitW,height:group.unitH,ops};
+}
+function markSvg(code){
+ const matrix=cardMatrix(code),n=matrix.length;
+ let path='';
+ matrix.forEach((row,y)=>row.forEach((v,x)=>{if(v)path+='M'+x+' '+y+'h1v1h-1Z'}));
+ return '<svg viewBox="0 0 '+n+' '+n+'" aria-hidden="true" shape-rendering="crispEdges"><rect width="100%" height="100%" fill="white"/><path d="'+path+'"/></svg>';
+}
+
+const qrSvg=markSvg('QR-PREVIEW');
+document.querySelectorAll('.mark').forEach(el=>el.innerHTML=qrSvg);
+
+
+// All layouts are measured against the actual image, independently of screen scale.
+const faces=[null,null],version=[0,0],busy=[false,false];
+let chosen=0,viewSide=0,viewRaw=false,draft=null,anchor=null,held=null,editing=-1,toastTimer;
+const text=(id,s)=>$(id).textContent=s;
+function toast(s){clearTimeout(toastTimer);text('toast',s);$('toast').hidden=false;toastTimer=setTimeout(()=>$('toast').hidden=true,3100)}
+const fmt=f=>f.w+' × '+f.h;
+const base=f=>{const short=Math.min(f.w,f.h);return {x:1-.2*short/f.w,y:1-.2*short/f.h,size:32}};
+function face(src,w,h){const f={src,w,h,ok:false};f.layout=base(f);return f}
+function keepInside(f,l){
+ const edge=Math.min(f.w,f.h)*l.size/100;
+ const halfX=edge/(2*f.w),halfY=edge/(2*f.h);
+ return {x:clamp(l.x,halfX,1-halfX),y:clamp(l.y,halfY,1-halfY),size:l.size};
+}
+function renderPic(id,f,l){
+ const pic=$(id),img=pic.querySelector('img'),qr=pic.querySelector('.mark');
+ pic.hidden=!f;
+ if(!f){img.removeAttribute('src');qr.hidden=true;return}
+ if(img.getAttribute('src')!==f.src)img.src=f.src;
+ const area=pic.parentElement;
+ const scale=Math.min(area.clientWidth/f.w,area.clientHeight/f.h);
+ pic.style.width=f.w*scale+'px';pic.style.height=f.h*scale+'px';
+ qr.hidden=!l;
+ if(!l)return;
+ const edge=Math.min(f.w,f.h)*l.size/100;
+ qr.style.width=100*edge/f.w+'%';qr.style.height=100*edge/f.h+'%';
+ qr.style.top=100*(l.y-edge/(2*f.h))+'%';qr.style.left=100*(l.x-edge/(2*f.w))+'%';
+}
+function canAdjust(){
+ return faces.every(Boolean)&&!busy.some(Boolean);
+}
+function renderForm(){
+ const f=faces[chosen];
+ const vertical=form.elements.orientation.value==='v';
+ $('uploads').classList.toggle('vertical',vertical);
+ text('recommended',vertical?'180x320':'320x180');
+ faces.forEach((item,i)=>{
+  const thumb=$('thumb'+i),img=$('img'+i);
+  text('dims'+i,busy[i]?'读取中…':item?item.w+'×'+item.h:'');
+  $('fileTools'+i).hidden=!item;img.hidden=!item;
+  if(item){if(img.getAttribute('src')!==item.src)img.src=item.src}else img.removeAttribute('src');
+  thumb.classList.toggle('none',!item);
+  thumb.querySelector('.up').hidden=!!item;
+  thumb.setAttribute('aria-label',item?'查看'+names[i]+'原图':'上传积分卡'+names[i]);
+ });
+ $('ratioWarn').hidden=!(faces[0]&&faces[1]&&faces[0].w*faces[1].h!==faces[1].w*faces[0].h);
+ const confirmed=Boolean(f&&f.ok);
+ text('adjustName',confirmed?'重新调整二维码':'调整二维码');
+ $('adjust').disabled=!canAdjust();
+ $('submit').disabled=busy.some(Boolean);
+}
+function clearLayoutError(){text('layoutError','');$('confirmArea').classList.remove('has-error')}
+function clearFileError(){text('fileError','');for(let i=0;i<2;i++)$('thumb'+i).classList.remove('bad')}
+function focusError(el){el.focus({preventScroll:true});el.scrollIntoView({block:'center',behavior:'instant'})}
+function fileError(i,s){
+ clearFileError();text('fileError',s);$('thumb'+i).classList.add('bad');focusError($('thumb'+i));
+}
+function clearNumber(id){text(id+'Error','');$(id).parentElement.classList.remove('bad');$(id).removeAttribute('aria-invalid')}
+function clearErrors(){clearLayoutError();clearFileError();clearNumber('count');clearNumber('score')}
+function replaceFace(i,f){
+ ++version[i];busy[i]=false;faces[i]=f;
+ if(chosen===i||!f)clearLayoutError();
+ clearFileError();
+}
+let displayedBatch=null;
+$('viewer').addEventListener('close',()=>{displayedBatch=null});
+function openView(i,raw=false,batch=null,code=''){
+ if(code)$('viewPic').querySelector('.mark').innerHTML=markSvg(code);
+ displayedBatch=batch;
+ if(!(batch?batch.faces:faces)[i])return;
+ viewSide=i;viewRaw=raw;
+ $('viewer').showModal();showView();
+}
+function showView(){
+ const pair=displayedBatch?displayedBatch.faces:faces;
+ const qrSide=displayedBatch?displayedBatch.side:chosen;
+ const f=pair[viewSide];if(!f)return;
+ text('viewerTitle',viewRaw?'原图预览':'卡面预览');text('viewerSide',names[viewSide]);
+ text('viewDetails',fmt(f)+' 像素'+(viewRaw?' · 上传原图':viewSide===qrSide?' · 二维码仅供示意':' · 本面未放置二维码'));
+ $('viewSwitch').hidden=!pair[1-viewSide];text('viewSwitch','查看'+names[1-viewSide]);
+ renderPic('viewPic',f,!viewRaw&&viewSide===qrSide?f.layout:null);
+}
+$('viewSwitch').onclick=()=>{viewSide=1-viewSide;showView()};
+form.addEventListener('change',e=>{
+ if(e.target.name==='side'){chosen=+e.target.value;clearLayoutError();renderForm()}
+ if(e.target.name==='orientation')renderForm();
+});
+// Verify file content and decode locally. Only a successful replacement resets a side.
+function supported(bytes){
+ const eq=(pos,str)=>Array.from(str).every((ch,i)=>bytes[pos+i]===ch.charCodeAt(0));
+ return bytes[0]===0xff&&bytes[1]===0xd8&&bytes[2]===0xff||
+ bytes[0]===137&&eq(1,'PNG')&&bytes[4]===13&&bytes[5]===10&&bytes[6]===26&&bytes[7]===10||
+ eq(0,'BM')||eq(0,'RIFF')&&eq(8,'WEBP');
+}
+function readData(file){
+ return new Promise((ok,fail)=>{const r=new FileReader();r.onload=()=>ok(r.result);r.onerror=r.onabort=()=>fail(new Error());r.readAsDataURL(file)});
+}
+async function chooseFile(i,file){
+ if(!file)return;
+ const ticket=++version[i];busy[i]=true;clearFileError();renderForm();
+ try{
+  if(file.size>2*1024*1024)throw new Error('图片不能超过 2 MB。');
+  if(!/\.(png|jpe?g|bmp|webp)$/i.test(file.name)||!supported(new Uint8Array(await file.slice(0,12).arrayBuffer())))
+   throw new Error('请上传 PNG、JPG、BMP 或 WebP 图片。');
+  const src=await readData(file),image=new Image();image.src=src;await image.decode();
+  if(!image.naturalWidth||!image.naturalHeight)throw new Error();
+  if(ticket!==version[i])return;
+  const replaced=!!faces[i];
+  replaceFace(i,face(src,image.naturalWidth,image.naturalHeight));
+  if(replaced)toast('已更换'+names[i]+'图片，该面二维码布局已重置');
+ }catch(e){
+  if(ticket===version[i])fileError(i,names[i]+'上传失败。'+(e.message.startsWith('图片不能')||e.message.startsWith('请上传')?e.message:'图片无法读取，请换一张重试。'));
+ }finally{
+  if(ticket===version[i])busy[i]=false;
+  renderForm();
+ }
+}
+for(let i=0;i<2;i++){
+ const zone=$('zone'+i),input=$('file'+i);
+ input.onchange=()=>{const file=input.files[0];input.value='';chooseFile(i,file)};
+ $('thumb'+i).onclick=()=>faces[i]?openView(i,true):input.click();
+ zone.querySelectorAll('[data-file]').forEach(btn=>btn.onclick=()=>{
+  if(btn.dataset.file==='view')openView(i,true);
+  else if(btn.dataset.file==='change')input.click();
+  else{replaceFace(i,null);renderForm();toast('已删除'+names[i]+'图片')}
+ });
+ zone.ondragover=e=>{e.preventDefault();zone.classList.add('hot')};
+ zone.ondragleave=e=>{if(!zone.contains(e.relatedTarget))zone.classList.remove('hot')};
+ zone.ondrop=e=>{e.preventDefault();zone.classList.remove('hot');if(e.dataTransfer.files.length!==1){fileError(i,'每个卡面请放入一张图片。');return}chooseFile(i,e.dataTransfer.files[0])};
+}
+for(const type of ['dragover','drop'])window.addEventListener(type,e=>e.preventDefault());
+const editor=$('editor'),handle=$('dragCode');
+const grips={n:[0,-1],e:[1,0],s:[0,1],w:[-1,0],nw:[-1,-1],ne:[1,-1],se:[1,1],sw:[-1,1]};
+for(const name of Object.keys(grips)){
+ const grip=document.createElement('span');
+ grip.className='grip'+(name.length===2?' corner-handle':'');
+ grip.dataset.grip=name;
+ grip.setAttribute('aria-hidden','true');
+ handle.append(grip);
+}
+function updateReadout(){
+ const el=$('sizeReadout');
+ el.hidden=!(draft&&held&&held.grip);
+ if(el.hidden)return;
+ el.textContent=draft.size+'%';
+ const w=held.w,h=held.h,half=Math.min(w,h)*draft.size/200;
+ const centerY=draft.y*h;
+ const above=centerY-half-13;
+ el.style.left=clamp(draft.x*w,Math.min(w/2,26),Math.max(w/2,w-26))+'px';
+ el.style.top=(above>=25?above:centerY+half+42)+'px';
+}
+function openEdit(){
+ if(!canAdjust())return;
+ editing=chosen;
+ const f=faces[editing];draft={...f.layout};anchor={x:draft.x,y:draft.y};
+ text('editSide',names[editing]);text('editDimensions',fmt(f)+' 像素');
+ editor.showModal();paintDraft();handle.focus({preventScroll:true});
+}
+function paintDraft(){
+ if(!draft)return;
+ const f=faces[editing];renderPic('editPic',f,draft);
+ updateReadout();
+}
+function resizeCode(n){
+ if(!draft||held)return;
+ draft=keepInside(faces[editing],{...anchor,size:clamp(n,minSize,maxSize)});paintDraft();
+}
+function moveCode(x,y){
+ if(!draft)return;
+ const next=keepInside(faces[editing],{x,y,size:draft.size});
+ if(next.x===draft.x&&next.y===draft.y)return;
+ draft=next;anchor={x:next.x,y:next.y};paintDraft();
+}
+$('adjust').onclick=openEdit;
+$('resetCode').onclick=()=>{if(held)return;draft=base(faces[editing]);anchor={x:draft.x,y:draft.y};paintDraft()};
+// Scale from the original press, never from a previously clamped frame.
+function scaleFromGrip(g,dx,dy){
+ const [sx,sy]=grips[g.grip];
+ const xDelta=dx*sx,yDelta=dy*sy;
+ const delta=sx&&sy?(xDelta*yDelta<0?xDelta+yDelta:Math.abs(xDelta)>=Math.abs(yDelta)?xDelta:yDelta):xDelta+yDelta;
+ const short=Math.min(g.w,g.h);
+ const size=clamp(Math.round(g.size+100*delta/short),minSize,maxSize);
+ const half=(size-g.size)*short/200;
+ return {x:g.x+sx*half/g.w,y:g.y+sy*half/g.h,size};
+}
+handle.onpointerdown=e=>{
+ if(!draft||held||e.button!==0)return;
+ const gripEl=e.target.closest('[data-grip]');
+ const grip=gripEl?gripEl.dataset.grip:'';
+ const rect=$('editPic').getBoundingClientRect();
+ if(!rect.width||!rect.height)return;
+ e.preventDefault();
+ handle.focus({preventScroll:true});
+ held={id:e.pointerId,startX:e.clientX,startY:e.clientY,x:draft.x,y:draft.y,size:draft.size,w:rect.width,h:rect.height,grip,gripEl};
+ if(gripEl){
+  handle.style.setProperty('--grip-cursor',getComputedStyle(gripEl).cursor);
+  gripEl.classList.add('dragging');
+ }
+ handle.dataset.action=grip?'scale':'move';
+ handle.setPointerCapture(e.pointerId);
+ updateReadout();
+};
+function trackPointer(e){
+ if(!held||e.pointerId!==held.id||!draft)return;
+ const dx=e.clientX-held.startX,dy=e.clientY-held.startY;
+ if(!held.grip){moveCode(held.x+dx/held.w,held.y+dy/held.h);return}
+ const requested=scaleFromGrip(held,dx,dy);
+ if(requested.size===draft.size)return;
+ draft=keepInside(faces[editing],requested);
+ anchor={x:draft.x,y:draft.y};
+ paintDraft();
+}
+function finishPointer(e){
+ if(!held||(e&&e.pointerId!==held.id))return;
+ if(e&&e.type==='pointerup')trackPointer(e);
+ const g=held;held=null;
+ if(g.gripEl)g.gripEl.classList.remove('dragging');
+ delete handle.dataset.action;handle.style.removeProperty('--grip-cursor');
+ if(handle.hasPointerCapture(g.id))handle.releasePointerCapture(g.id);
+ updateReadout();
+}
+handle.onpointermove=trackPointer;
+handle.onpointerup=handle.onpointercancel=handle.onlostpointercapture=finishPointer;
+window.addEventListener('blur',()=>finishPointer());
+handle.onkeydown=e=>{
+ if(held||!draft)return;
+ if(['+','=','-'].includes(e.key)&&!e.ctrlKey&&!e.metaKey&&!e.altKey){
+  e.preventDefault();resizeCode(draft.size+(e.key==='-'?-1:1));return;
+ }
+ const delta={ArrowLeft:[-1,0],ArrowRight:[1,0],ArrowUp:[0,-1],ArrowDown:[0,1]}[e.key];
+ if(!draft||!delta)return;
+ e.preventDefault();const r=$('editPic').getBoundingClientRect(),step=e.shiftKey?10:1;
+ moveCode(draft.x+step*delta[0]/r.width,draft.y+step*delta[1]/r.height);
+};
+$('apply').onclick=()=>{
+ if(!draft||draft.size<minSize||draft.size>maxSize)return;
+ const f=faces[editing];f.layout=keepInside(f,draft);f.ok=true;
+ clearLayoutError();editor.close();renderForm();toast(names[editing]+'二维码布局已确认');
+};
+editor.addEventListener('close',()=>{finishPointer();anchor=null;draft=null;editing=-1;});
+document.querySelectorAll('[data-close]').forEach(b=>b.onclick=()=>b.closest('dialog').close());
+const observer=new ResizeObserver(()=>{
+ if(editor.open&&draft)paintDraft();
+ if($('viewer').open)showView();
+});
+['editFit','viewFit'].forEach(id=>observer.observe($(id)));
+function validNumber(id){
+ const input=$(id),v=input.valueAsNumber;
+ if(input.value&&Number.isFinite(v)&&v>0&&(id!=='count'||Number.isSafeInteger(v)))return true;
+ text(id+'Error',id==='count'?'请输入正整数。':'请输入大于 0 的分值。');input.setAttribute('aria-invalid','true');input.parentElement.classList.add('bad');return false;
+}
+['count','score'].forEach(id=>$(id).oninput=()=>clearNumber(id));
+form.onsubmit=e=>{
+ e.preventDefault();if(busy.some(Boolean))return;clearErrors();
+ const missing=faces.findIndex(face=>!face);
+ if(missing!==-1){fileError(missing,'请先上传积分卡'+names[missing]+'图片。');return}
+ const f=faces[chosen];
+ if(!f.ok||f.layout.size<minSize||f.layout.size>maxSize){
+  text('layoutError','请点击「调整二维码」，核对'+names[chosen]+'二维码的位置和大小后点击「应用」。');
+  $('confirmArea').classList.add('has-error');focusError($('adjust'));return;
+ }
+ const num=validNumber('count'),score=validNumber('score');
+ if(!num||!score){focusError($(num?'score':'count'));return}
+ createBatch();
+};
+
+// One immutable template per simulated batch. Render only the visible page.
+// Built-in artwork is local. Each batch shares two faces; each card gets its own ID and QR.
+function defaultCardBatches(){
+ const gradient=(id,a,b)=>`<linearGradient id="${id}" x1="0%" y1="0%" x2="34%" y2="100%"><stop stop-color="${a}"/><stop offset="1" stop-color="${b}"/></linearGradient>`;
+ function words(x,y,size,str,color,weight=600,center=false,space=0){
+  return `<text x="${x}" y="${y}" text-anchor="${center?'middle':'start'}" font-size="${size}" font-weight="${weight}" fill="${color}" letter-spacing="${space}">${str}</text>`;
+ }
+ const sparkle=(x,y,r,color)=>`<path transform="translate(${x} ${y}) scale(${r/20})" fill="${color}" d="M0-22Q2-2 18 0Q2 2 0 22Q-2 2-18 0Q-2-2 0-22"/>`;
+ const tag=(x,y,ink)=>`<g transform="translate(${x} ${y})" fill="${ink}"><path d="M0 5Q13 2 24 11V43Q14 34 0 37ZM52 5Q39 2 28 11V43Q38 34 52 37Z"/><path d="M26-10l4 6-4 7-4-7Z"/></g>`+words(x+74,y+38,36,'德育积分卡',ink,600,false,5);
+ const points=(x,y,n,bg,ink)=>`<rect x="${x}" y="${y}" width="204" height="92" rx="46" fill="${bg}"/>`+words(x+102,y+64,50,n+' 分',ink,700,true);
+ function plane(x,y,s){
+  return `<g transform="translate(${x} ${y}) scale(${s})"><path d="M-126 -5L139 -70L-19 14L-40 66Z" fill="#fcfffa"/><path d="M-40 66L-48 8L139 -70Z" fill="#93cfc6"/><path d="M-40 66L-18 16L139 -70Z" fill="#409e96"/><path d="M-18 16L139 -70L46 58Z" fill="#fffdf1"/></g>`;
+ }
+ function hills(){
+  return `<path fill="#bbe6bc" d="M0 587Q204 512 424 640C648 761 911 514 1284 577V810H0Z"/>
+  <path fill="#7bceab" d="M0 679Q237 573 468 640C812 740 987 502 1284 626V810H0Z"/>
+  <path fill="#32ac97" d="M0 715C247 600 444 701 694 723C976 753 1101 604 1284 657V810H0Z"/>
+  <path fill="#137e76" d="M0 693Q219 654 446 751T958 765Q1142 721 1284 757V810H0Z"/>
+  <path d="M0 759Q194 680 467 810M816 810Q1050 683 1284 711" fill="none" stroke="#dcf7c4" stroke-width="3" opacity=".72"/>`;
+ }
+ function green(reverse){
+  const sky=`<defs>${gradient('sky','#bceada','#fcf8ce')}</defs><rect width="1284" height="810" fill="url(#sky)"/>
+  <circle cx="1150" cy="98" r="184" fill="#ffdf80"/>
+  <path fill="#fffef0" opacity=".88" d="M760 156q0-43 46-43a69 69 0 0 1 134 8q49-6 54 35ZM1100 198q6-33 39-32a56 56 0 0 1 104-4q41-7 48 36Z"/>
+  ${hills()}${tag(86,67,'#13675e')}`;
+  if(reverse)return sky+`<path d="M-30 523C127 347 314 604 142 634S174 405 424 496S744 470 834 394" fill="none" stroke="#429c8c" stroke-width="6" stroke-dasharray="12 17" stroke-linecap="round"/>`+
+   plane(948,360,1.64)+words(88,272,68,'谢谢你的帮助', '#104e48',700)+words(92,356,36,'因为有你，今天更美好。','#247869',500)+sparkle(675,236,30,'#f1ae38')+sparkle(1093,499,21,'#fff');
+  return sky+words(82,351,128,'友爱互助','#10574f',800,false,7)+points(90,419,5,'#086c5d','#feffe9')+
+   `<path d="M298 650C418 506 659 700 594 535Q560 472 711 454" stroke="#52a493" stroke-width="6" stroke-dasharray="10 16" stroke-linecap="round" fill="none"/>
+   <rect x="862" y="249" width="320" height="320" rx="30" fill="#fff"/>`+plane(752,434,.75)+sparkle(686,237,26,'#f4ac31')+sparkle(377,117,16,'#fff');
+ }
+ function night(reverse){
+  let stars='';
+  for(let i=0;i<62;i++){
+   const x=(i*347+78)%1450,y=(i*137+37)%800;
+   if(x<715&&y<580)continue;
+   stars+=`<circle cx="${x}" cy="${y}" r="${i%4+1}" fill="#fffbdf" opacity=".75"/>`;
+  }
+  const sky=`<defs>${gradient('night','#152959','#5b60ac')}${gradient('gold','#fff6ad','#f5a728')}</defs>
+   <rect width="1440" height="810" fill="url(#night)"/>${stars}
+   <circle cx="1110" cy="370" r="303" fill="#8899ed" fill-opacity=".09"/>
+   <circle cx="1110" cy="370" r="232" fill="#acbcff" fill-opacity=".11"/>
+   <path fill="#464c96" d="M0 740L222 649L376 714L667 578L859 713L1125 582L1440 677V810H0Z"/>
+   <path fill="#292f71" d="M0 673L227 725L457 645L781 777L1287 628L1440 674V810H0Z"/>
+   <path fill="#192657" d="M0 700Q272 797 656 748T1440 754V810H0Z"/>
+   ${tag(94,75,'#d2defe')}${sparkle(718,221,20,'#ffc85d')}${sparkle(807,474,33,'#ffec9f')}${sparkle(1324,140,32,'#ffdd70')}`;
+  if(reverse)return sky+words(96,314,75,'每一次坚持，','#f8f5ff',700)+words(96,424,75,'都值得一颗星。','#ffd87f',700)+
+   `<path d="M105 508H303" stroke="#e3c780" stroke-width="7" stroke-linecap="round"/><rect x="947" y="232" width="338" height="338" rx="28" fill="#fff"/>`;
+  return sky+words(91,376,132,'自律之星','#fff1bb',800,false,7)+points(98,449,10,'#ffd877','#243572')+
+   `<g transform="translate(1096 365) rotate(10)">
+   <ellipse cx="0" cy="0" rx="348" ry="99" transform="rotate(-38)" fill="none" stroke="#a7c4ff" stroke-width="4"/>
+   <path d="M0-232L67-68L240-55L103 58L156 224L0 125L-156 224L-103 58L-240-55L-67-68Z" fill="#d28235"/>
+   <path d="M0-250L67-86L240-73L103 40L156 206L0 107L-156 206L-103 40L-240-73L-67-86Z" fill="url(#gold)"/>
+   <path fill="#fff6c2" d="M0-250V0L-67-86ZM-240-73L0 0L-103 40Z"/>
+   <path fill="#e99825" d="M0 0L103 40L156 206ZM0 107L-156 206L0 0Z"/>
+   <path fill="#ffe790" d="M0 0L240-73L67-86Z"/>
+   <circle cx="-235" cy="229" r="22" fill="#ed9d81"/></g>`;
+ }
+ function blossom(x,y,s,angle){
+  return `<g transform="translate(${x} ${y}) rotate(${angle}) scale(${s})">`+
+   Array.from({length:6},(_,i)=>`<ellipse transform="rotate(${i*60})" cx="0" cy="-48" rx="31" ry="52" fill="${i%2?'#ff9f73':'#ef7358'}"/>`).join('')+
+   '<circle r="29" fill="#ffe9a1"/><circle r="13" fill="#b44b35"/></g>';
+ }
+ function peach(reverse){
+  const bg=`<defs>${gradient('warm','#ffe9bd','#fff8eb')}</defs><rect width="810" height="1284" fill="url(#warm)"/>
+   <path d="M0 1102Q185 994 369 1131Q575 1270 810 1039V1284H0Z" fill="#ffb483"/>
+   <path d="M0 1209Q231 1106 435 1196T810 1187V1284H0Z" fill="#ed795a"/>
+   <path d="M47 1216Q217 1052 109 894M780 1019Q621 890 736 687" fill="none" stroke="#43867e" stroke-width="10"/>
+   <path d="M140 1095Q22 1092 32 971Q158 1000 140 1095M133 1119Q147 982 239 989Q249 1073 133 1119M694 873Q687 734 805 745Q802 860 694 873M715 939Q582 898 588 785Q696 803 715 939" fill="#58a594"/>
+   ${blossom(91,878,.92,-10)}${blossom(736,676,1.12,15)}${blossom(733,1064,.65,8)}
+   ${tag(265,79,'#a6432e')}`;
+  if(reverse)return bg+blossom(405,381,1.32,-11)+words(405,648,62,'一句问候','#aa402b',700,true)+words(405,757,62,'温暖一整天','#aa402b',700,true)+sparkle(212,359,27,'#e49038')+sparkle(574,486,22,'#e49038');
+  return bg+words(405,377,116,'文明有礼','#a73b2e',800,true,6)+points(303,466,3,'#c84932','#fffae9')+sparkle(186,465,32,'#e3901f')+sparkle(635,235,19,'#ea9747')+
+   '<rect x="242" y="699" width="326" height="326" rx="29" fill="#fff"/>';
+ }
+ function artwork(w,h,svg,layout){
+  const xml=`<svg xmlns="http://www.w3.org/2000/svg" width="${w}" height="${h}" viewBox="0 0 ${w} ${h}" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif">${svg}</svg>`;
+  const item=face('data:image/svg+xml;charset=utf-8,'+encodeURIComponent(xml),w,h);
+  if(layout){item.layout=layout;item.ok=true}
+  return item;
+ }
+ return [
+  {serial:1,count:8,score:5,orientation:'h',display:0,side:0,faces:[
+   artwork(1284,810,green(false),{x:1022/1284,y:409/810,size:35}),artwork(1284,810,green(true))]},
+  {serial:2,count:6,score:10,orientation:'h',display:0,side:1,faces:[
+   artwork(1440,810,night(false)),artwork(1440,810,night(true),{x:1116/1440,y:401/810,size:37})]},
+  {serial:3,count:6,score:3,orientation:'v',display:0,side:0,faces:[
+   artwork(810,1284,peach(false),{x:.5,y:862/1284,size:36}),artwork(810,1284,peach(true))]}
+ ];
+}
+
+const batches=defaultCardBatches();
+let currentPage=1,queryState={},total=batches.reduce((sum,batch)=>sum+batch.count,0);
+const pageLength=10;
+const ticketCode=(batch,n)=>'QR'+String(batch.serial).padStart(4,'0')+'-'+String(n).padStart(6,'0');
+// Index selections refer to the active query, not the current table page.
+// A reversed selection represents all matches minus a small set of exceptions.
+let matchedRanges=[],matchTotal=0,allMatching=false;
+const exceptions=new Set();
+const isPicked=i=>allMatching!==exceptions.has(i);
+const pickedCount=()=>allMatching?matchTotal-exceptions.size:exceptions.size;
+function resetPicked(){exceptions.clear();allMatching=false}
+function pick(i,value){if(value===allMatching)exceptions.delete(i);else exceptions.add(i)}
+function syncChecks(){
+ const visible=$('rows').querySelectorAll('input[type=checkbox]');
+ let ticked=0;
+ for(const box of visible){
+  box.checked=isPicked(+box.dataset.item);
+  if(box.checked)ticked++;
+ }
+ const header=$('checkPage'),count=pickedCount();
+ header.disabled=!visible.length;
+ header.checked=!!ticked&&ticked===visible.length;
+ header.indeterminate=!!ticked&&!header.checked;
+ $('openPrint').disabled=!count;
+ $('selectedBar').hidden=!count;
+ text('selectedQty','已选 '+count+' 张');
+ $('checkAllMatches').hidden=matchTotal<=pageLength||count===matchTotal;
+ text('checkAllMatches','选择全部 '+matchTotal+' 张');
+}
+function selectionCell(tr,index,code){
+ const cell=document.createElement('td'),box=document.createElement('input');
+ box.type='checkbox';box.dataset.item=index;box.setAttribute('aria-label','选择 '+code);
+ box.onchange=()=>{pick(index,box.checked);syncChecks()};
+ cell.append(box);tr.append(cell);
+}
+$('checkPage').onchange=e=>{
+ for(const box of $('rows').querySelectorAll('input[type=checkbox]'))pick(+box.dataset.item,e.target.checked);
+ syncChecks();
+};
+$('clearSelected').onclick=()=>{resetPicked();syncChecks()};
+$('checkAllMatches').onclick=()=>{exceptions.clear();allMatching=true;syncChecks()};
+// Keep contiguous ranges compact even if a large batch was selected on one click.
+function printSelection(){
+ const intervals=[],out=[];
+ let at=0,size=0,r=0;
+ for(const i of [...exceptions].sort((a,b)=>a-b)){
+  if(allMatching){if(at<i)intervals.push([at,i]);at=i+1}
+  else if(intervals.length&&intervals.at(-1)[1]===i)intervals.at(-1)[1]++;
+  else intervals.push([i,i+1]);
+ }
+ if(allMatching&&at<matchTotal)intervals.push([at,matchTotal]);
+ for(const [start,end] of intervals){
+  let i=start;
+  while(i<end){
+   let range=matchedRanges[r];
+   while(i>=range.offset+(range.last-range.first+1))range=matchedRanges[++r];
+   const first=range.first+(i-range.offset),count=Math.min(end-i,range.last-first+1);
+   out.push({batch:range.batch,first,count,offset:size});size+=count;i+=count;
+  }
+ }
+ return {ranges:out,count:size};
+}
+
+
+// Fixed modes page through sheets. Custom mode pages through individual cards.
+const printDlg=$('printDialog'),proof=$('proofPage'),scrollProof=$('proofScroll');
+const dims=[$('cardWidth'),$('cardHeight')],zoomSteps=[1,1.5,2,3,4];
+const sideChecks=[$('sideFront'),$('sideBack')];
+const foldInput=$('foldGap');
+const displayMM=n=>String(Number(n.toPrecision(12)));
+let selection=null,job=null,proofIndex=0,zoomIndex=0,drawSeq=0,frame=0,exportJob=null;
+const decoded=new Map();
+function showExportState(s,kind=''){text('exportState',s);$('exportState').className=kind}
+function loadSheetPhoto(face){
+ if(!decoded.has(face)){
+  const img=new Image();img.src=face.src;
+  decoded.set(face,img.decode().then(()=>img).catch(e=>{decoded.delete(face);throw e}));
+ }
+ return decoded.get(face);
+}
+function paintMatrix(ctx,m,x,y,size){
+ const n=m.length,edge=i=>Math.round(i*size/n);
+ ctx.fillStyle='white';ctx.fillRect(x,y,size,size);ctx.fillStyle='black';
+ for(let r=0;r<n;r++)for(let c=0;c<n;c++)if(m[r][c])
+  ctx.fillRect(x+edge(c),y+edge(r),edge(c+1)-edge(c),edge(r+1)-edge(r));
+}
+function refreshProof(){
+ const key=++drawSeq;
+ cancelAnimationFrame(frame);
+ if(printDlg.hidden||!job)return;
+ frame=requestAnimationFrame(()=>paintProof(key));
+}
+async function paintProof(key){
+ const p=job;
+ if(!p||printDlg.hidden)return;
+ try{
+  const css=getComputedStyle(scrollProof);
+  const boxW=scrollProof.clientWidth-parseFloat(css.paddingLeft)-parseFloat(css.paddingRight);
+  const boxH=scrollProof.clientHeight-parseFloat(css.paddingTop)-parseFloat(css.paddingBottom);
+  if(boxW<=0||boxH<=0)return;
+  const {width,height,ops}=proofModel(p,proofIndex);
+  const paired=p.custom&&p.both;
+  // Allow room for the gutter in the working view. PDF dimensions come directly from the layout.
+  const viewWidth=paired?Math.max(width,Math.min(widestArea(height),p.w*2.24)):width;
+  const fit=Math.min(boxW/viewWidth,boxH/height)*(p.custom?1:zoomSteps[zoomIndex]);
+  const scale=Math.min(4800/Math.max(width,height),fit*Math.max(2,devicePixelRatio));
+  const images=new Map();
+  for(const op of ops)if(op.kind==='image')images.set(op.face,null);
+  await Promise.all([...images.keys()].map(async f=>images.set(f,await loadSheetPhoto(f))));
+  if(key!==drawSeq||printDlg.hidden||p!==job)return;
+  const cx=(scrollProof.scrollLeft+scrollProof.clientWidth/2)/scrollProof.scrollWidth;
+  const cy=(scrollProof.scrollTop+scrollProof.clientHeight/2)/scrollProof.scrollHeight;
+  const cssW=Math.max(1,Math.floor(width*fit)),cssH=Math.max(1,Math.floor(height*fit));
+  proof.style.width=cssW+'px';proof.style.height=cssH+'px';
+  proof.width=Math.max(1,Math.round(width*scale));proof.height=Math.max(1,Math.round(height*scale));
+  const ctx=proof.getContext('2d',{alpha:false});
+  ctx.fillStyle='white';ctx.fillRect(0,0,proof.width,proof.height);ctx.imageSmoothingQuality='high';
+  for(const op of ops){
+   const x=op.x*scale,y=op.y*scale;
+   if(op.kind==='line'){
+    const g=Math.round(255*op.gray);
+    ctx.strokeStyle='rgb('+g+','+g+','+g+')';ctx.lineWidth=Math.max(.85,op.weight*scale);
+    ctx.beginPath();ctx.moveTo(x,y);ctx.lineTo(op.x2*scale,op.y2*scale);ctx.stroke();continue;
+   }
+   ctx.save();
+   if(op.turn){ctx.translate(x+op.h*scale,y);ctx.rotate(Math.PI/2)}
+   else ctx.translate(x,y);
+   if(op.kind==='image')ctx.drawImage(images.get(op.face),0,0,op.w*scale,op.h*scale);
+   else paintMatrix(ctx,op.matrix,0,0,Math.max(1,Math.round(op.w*scale)));
+   ctx.restore();
+  }
+  proof.setAttribute('aria-label',(p.custom?'第 '+(proofIndex+1)+' 张成品':'A4 第 '+(proofIndex+1)+' 页')+'，'+(p.both?'左侧正面，右侧反面':names[p.sides[0]])+(paired?'，中间留白 '+displayMM(p.foldGap)+' mm':''));
+  $('pageMount').hidden=false;proof.hidden=false;$('proofEmpty').hidden=true;
+  $('foldLine').hidden=!paired;
+  $('gapBand').hidden=$('gapKey').hidden=!paired||p.foldGap===0;
+  if(paired){
+   $('gapBand').style.width=100*p.foldGap/width+'%';
+   $('faceCaption').style.setProperty('--face-share',100*p.w/width+'%');
+   text('gapValue','中间留白 '+displayMM(p.foldGap)+' mm');
+  }
+  $('faceCaption').hidden=!p.custom||(paired?cssW*p.w/width:cssW)<36;
+  Array.from($('faceCaption').children).forEach((el,i)=>el.hidden=!p.sides.includes(i));
+  scrollProof.scrollLeft=zoomIndex?cx*scrollProof.scrollWidth-scrollProof.clientWidth/2:0;
+  scrollProof.scrollTop=zoomIndex?cy*scrollProof.scrollHeight-scrollProof.clientHeight/2:0;
+ }catch(e){
+  if(key!==drawSeq)return;
+  console.error(e);$('pageMount').hidden=true;$('proofEmpty').hidden=false;
+  text('proofEmpty','预览加载失败，请切换卡面或重新打开。');
+ }
+}
+function updateProofTools(){
+ const custom=$('layoutCustom').checked,n=job?(custom?selection.count:job.pages):0;
+ $('zoom').hidden=custom||!job;
+ $('zoomLess').disabled=!job||!zoomIndex;
+ $('zoomMore').disabled=!job||zoomIndex>=zoomSteps.length-1;
+ text('zoomFit',zoomIndex?zoomSteps[zoomIndex]+' 倍':'适应窗口');
+ $('proofPrev').disabled=!job||proofIndex===0;$('proofNext').disabled=!job||proofIndex>=n-1;
+ $('proofPrev').setAttribute('aria-label',custom?'上一张':'上一页');
+ $('proofNext').setAttribute('aria-label',custom?'下一张':'下一页');
+ text('proofNumber',job?(proofIndex+1)+' / '+n+(custom?' 张':' 页'):'—');
+ text('proofTitle',custom?'成品预览':'排版预览');
+ text('proofMeta',job?(custom?sampleAt(selection,proofIndex).code:'A4 · 每页 '+job.capacity+' 张'):'');
+ refreshProof();
+}
+function changeZoom(step){zoomIndex=clamp(step,0,zoomSteps.length-1);updateProofTools()}
+$('zoomLess').onclick=()=>changeZoom(zoomIndex-1);
+$('zoomMore').onclick=()=>changeZoom(zoomIndex+1);
+$('zoomFit').onclick=()=>changeZoom(0);
+$('proofPrev').onclick=()=>{proofIndex--;updateProofTools()};
+$('proofNext').onclick=()=>{proofIndex++;updateProofTools()};
+new ResizeObserver(refreshProof).observe(scrollProof);
+function recalc(){
+ if(printDlg.hidden||exportJob)return;
+ hideTemplateMenu();
+ const sides=[0,1].filter(i=>sideChecks[i].checked),both=sides.length===2;
+ if(both&&$('layout20').checked)$('layout9').checked=true;
+ $('layout20').disabled=both;
+ $('layout20').parentElement.title=both?'同时选择正反面时，20 张排版不可用':'';
+ const mode=printDlg.querySelector('input[name=layout]:checked').value,custom=mode==='custom';
+ if(!custom||!job?.custom)proofIndex=0;
+ zoomIndex=0;
+ printDlg.classList.toggle('custom',custom);
+ $('sizeConfig').hidden=!custom;
+ const editableGap=custom&&both;
+ printDlg.classList.toggle('paired',editableGap);
+ // Single-sided pages ignore the stored gap. A draft may still set it for later use.
+ $('foldGapField').hidden=foldInput.disabled=!(editableGap||(custom&&templateDraft));
+ if(custom&&foldInput.disabled&&!(foldInput.valueAsNumber>=0))foldInput.value=viewBase().gap;
+ const foldGap=editableGap?foldInput.valueAsNumber:0;
+ const [w,h]=dims.map(input=>input.valueAsNumber);
+ const valid=dims.map(el=>{
+  el.disabled=!custom;
+  const ok=!custom||Number.isFinite(el.valueAsNumber)&&el.valueAsNumber>0;
+  el.setAttribute('aria-invalid',String(!ok));el.parentElement.classList.toggle('bad',!ok);
+  return ok;
+ });
+ const gapError=editableGap&&(!Number.isFinite(foldGap)||foldGap<0);
+ let msg='';
+ if(!sides.length)msg='请至少选择正面或反面。';
+ else if(custom&&!valid.every(Boolean))msg='单面宽度和高度均须大于 0。';
+ else if(custom&&(w<.0001||h<.0001))msg='尺寸超出 PDF 绘制精度，请增大尺寸。';
+ else if(gapError)msg='请输入大于或等于 0 的中间留白。';
+ job=msg?null:layoutPrint(selection,sides,mode,w,h,foldGap);
+ const oversize=!job&&!msg;
+ const maxGap=editableGap&&oversize?widestArea(h)-2*w:-1;
+ const gapTooWide=oversize&&maxGap>=-1e-9;
+ if(oversize)msg='当前尺寸已超出 A4 纸可用范围，请调整'+(gapTooWide?'中间留白或':'')+'单面尺寸。';
+ foldInput.setAttribute('aria-invalid',String(gapError||gapTooWide));
+ foldInput.parentElement.classList.toggle('bad',gapError||gapTooWide);
+ text('dimError',msg);
+ const spanWidth=w*sides.length+foldGap;
+ text('openDimensions',custom&&(job||oversize)&&Number.isFinite(spanWidth)?(both?'展开宽 '+displayMM(spanWidth)+' mm · 折后宽 '+displayMM(spanWidth/2)+' mm':'单面尺寸 '+displayMM(w)+' × '+displayMM(h)+' mm'):'');
+ const count=selection.count,sideName=names[sides[0]];
+ text('printCount','共'+count+'张积分卡');
+ $('sideCount').hidden=!sides.length;
+ text('sideCount',both?'正反面共'+count+'组（'+(count*2)+'个卡面）':sides.length?sideName+'共'+count+'个卡面':'');
+ $('sheetCount').hidden=!job;
+ text('sheetCount',job?'预计'+job.pages+'页PDF':'');
+ $('printMetrics').hidden=!custom||!job;
+ text('a4Result',custom&&job?'A4 '+(job.paperW<job.paperH?'竖向':'横向'):'');
+ text('capacity',custom&&job?'每页 '+job.capacity+' 张':'');
+ $('pageMount').hidden=!job;$('proofEmpty').hidden=!!job;
+ $('proofEmpty').classList.toggle('oversize',oversize);
+ text('proofEmpty',oversize?(gapTooWide?'中间留白上限为 '+displayMM(Math.max(0,maxGap))+' mm':'A4 纸无法容纳当前卡面') : !sides.length?'请选择下载内容':gapError?'填写有效留白后显示预览':'填写有效尺寸后显示预览');
+ $('makePdf').disabled=!job;
+ showExportState('');
+ refreshTemplateActions(custom);
+ updateProofTools();
+}
+[...dims,foldInput].forEach(el=>el.addEventListener('input',recalc));
+[...sideChecks,...printDlg.querySelectorAll('input[name=layout]')].forEach(el=>el.addEventListener('change',recalc));
+$('swapSize').onclick=()=>{[dims[0].value,dims[1].value]=[dims[1].value,dims[0].value];recalc()};
+const downloadHash='#card-download',listTitle=document.title;
+let beforeDownloadY=0,returnToList=false;
+function openDownload(push){
+ if(!printDlg.hidden||!pickedCount())return;
+ selection=printSelection();
+ beforeDownloadY=window.scrollY;
+ if(push){
+  try{history.pushState({view:'download'},'',downloadHash)}catch(e){/* Previous view remains available using the back button in the page. */}
+ }
+ $('cardDetail').hidden=$('cardList').hidden=true;
+ text('downloadContext',document.querySelector('.package strong').textContent);
+ document.title='积分卡下载 · '+$('downloadContext').textContent;
+ printDlg.hidden=false;
+ const vertical=selection.ranges[0].batch.orientation==='v';
+ dims[0].value=vertical?'54':'85.6';dims[1].value=vertical?'85.6':'54';
+ foldInput.value=foldInput.defaultValue;
+ $('layout9').checked=true;$('layout20').disabled=false;sideChecks[0].checked=true;sideChecks[1].checked=false;
+ proofIndex=zoomIndex=0;
+ resetTemplatePanel();
+ $('printBody').scrollTop=0;recalc();
+ $('printTitle').focus({preventScroll:true});
+ window.scrollTo(0,0);
+}
+$('openPrint').onclick=()=>openDownload(true);
+function setExporting(on){
+ $('printFields').disabled=$('sizeConfig').disabled=on;$('makePdf').disabled=on||!job;
+ demoSelector.disabled=on||!!templateDraft||saving;
+ if(on)hideTemplateMenu();
+ $('makePdf').setAttribute('aria-busy',String(on));
+ text('exportLabel',on?'正在生成…':'下载pdf');text('cancelPrint',on?'取消生成':'取消');
+}
+function abortExport(){
+ exportJob=null;setExporting(false);showExportState('已取消生成，当前设置已保留。');
+}
+function finishDownloadView(){
+ if(printDlg.hidden)return;
+ ++requestSerial;saving=false;
+ if($('prdDialog').open)$('prdDialog').close();
+ if($('templatePrompt').open)$('templatePrompt').close();
+ hideTemplateMenu();
+ printDlg.hidden=true;document.title=listTitle;
+ ++drawSeq;cancelAnimationFrame(frame);job=selection=exportJob=null;
+ decoded.clear();proof.width=proof.height=1;proof.hidden=true;setExporting(false);
+ const detail=!returnToList;
+ returnToList=false;
+ showCards(detail);
+ if(detail){
+  $('openPrint').focus({preventScroll:true});
+  window.scrollTo(0,beforeDownloadY);
+ }
+}
+function returnFromDownload(toList=false){
+ if(saving)return;
+ if(printDlg.hidden)return;
+ returnToList=toList;
+ if(exportJob)abortExport();
+ if(history.state?.view==='download'&&location.hash===downloadHash)history.back();
+ else finishDownloadView();
+}
+$('cancelPrint').onclick=()=>exportJob?abortExport():returnFromDownload();
+$('closePrint').onclick=()=>returnFromDownload();
+function readDownloadRoute(){
+ if(location.hash===downloadHash&&history.state?.view==='download'&&pickedCount()){
+  openDownload(false);
+ }else{
+  finishDownloadView();
+  if(location.hash===downloadHash){
+   try{history.replaceState(null,'',location.href.split('#')[0])}catch(e){}
+  }
+ }
+}
+window.addEventListener('popstate',readDownloadRoute);
+if(location.hash===downloadHash)readDownloadRoute();
+document.addEventListener('keydown',e=>{
+ if(e.key!=='Escape'||printDlg.hidden||e.isComposing||document.querySelector('dialog[open]'))return;
+ e.preventDefault();
+ if(!$('templateMenu').hidden){hideTemplateMenu(true);return}
+ if(exportJob){abortExport();return}
+ if(templateDraft&&$('layoutCustom').checked){cancelTemplateDraft();return}
+ returnFromDownload();
+});
+async function downloadPrint(){
+ if(!job||exportJob||saving)return;
+ const active={...job};exportJob=active;setExporting(true);showExportState('正在准备卡面…');
+ const check=()=>{if(exportJob!==active)throw new DOMException('取消','AbortError')};
+ try{
+  const blob=await makeCardPdf(active,i=>{check();return sheetOps(active,i)},(done,total)=>{
+   check();showExportState('正在生成第 '+done+' / '+total+' 页');
+  });
+  check();
+  const link=document.createElement('a'),url=URL.createObjectURL(blob);
+  const size=active.custom?active.w+'x'+active.h+'mm':active.mode+'张排版';
+  const side=active.both?'正反面':names[active.sides[0]];
+  link.href=url;link.download='德育积分卡26112501_'+size+'_'+side+'_'+active.selection.count+'张.pdf';
+  document.body.append(link);link.click();link.remove();setTimeout(()=>URL.revokeObjectURL(url),60000);
+  showExportState('PDF 已生成，共 '+active.pages+' 页。','success');
+ }catch(err){
+  if(err.name!=='AbortError'&&exportJob===active){
+   console.error(err);showExportState('PDF 生成失败，请重试或分批下载。','failure');
+  }
+ }finally{if(exportJob===active){exportJob=null;setExporting(false)}}
+}
+$('makePdf').onclick=downloadPrint;
+// Demo only. No school account, card image, personal template or QR payload is uploaded.
+const schoolProfiles={lin:{school:'a',name:'林老师'},zhou:{school:'a',name:'周老师'},chen:{school:'b',name:'陈老师'}};
+const demoSelector=$('demoProfile'),localMode=location.protocol==='file:';
+const schoolApi=(location.hostname==='jess-0411.github.io'?'https://evaluation-scorecard-school.congcong-wu-3460.chatgpt.site':'')+'/api/templates';
+const templateBox=$('templateList'),templateMenu=$('templateMenu'),templatePrompt=$('templatePrompt');
+let templates=[],activeTemplateId=null,templateDraft=null,initialSize=null,menuAnchor=null,managedId=null;
+let promptMode='',viewRecord=null,promptRecord=null,requestSerial=0,saving=false,refreshing=false,syncReady=false;
+function profile(){return schoolProfiles[demoSelector.value]}
+function localSchoolKey(){return 'scorecard.school.v2.'+profile().school}
+function demoCredential(){
+ const k='scorecard.visitor.v2';
+ let id=localStorage.getItem(k);
+ if(!id){id=crypto.randomUUID();localStorage.setItem(k,id)}
+ return id;
+}
+function activeTemplate(){return templates.find(t=>t.id===activeTemplateId)}
+function formSize(){return {width:dims[0].valueAsNumber,height:dims[1].valueAsNumber,gap:foldInput.valueAsNumber}}
+function setSize(s){dims[0].value=s.width;dims[1].value=s.height;foldInput.value=s.gap}
+function validSize(s){
+ return [s.width,s.height].every(n=>Number.isFinite(n)&&n>=.0001)&&Number.isFinite(s.gap)&&s.gap>=0;
+}
+function equalSize(a,b){return a.width===b.width&&a.height===b.height&&a.gap===b.gap}
+function viewBase(){return viewRecord||initialSize}
+function schoolError(message,code){return Object.assign(new Error(message),{code})}
+function localTemplateRequest(method,id,data){
+ const key=localSchoolKey(),who=demoSelector.value;
+ const list=JSON.parse(localStorage.getItem(key)||'[]');
+ if(!Array.isArray(list)||list.some(t=>!t||!validSize(t)||typeof t.name!=='string'||!Object.hasOwn(schoolProfiles,t.by)||schoolProfiles[t.by].school!==profile().school))throw new Error();
+ if(method!=='GET'){
+  const rec=list.find(t=>t.id===id);
+  if(method!=='POST'){
+   if(!rec)throw schoolError('模板已删除，请重新选择。','NOT_FOUND');
+   if(rec.by!==who)throw schoolError('仅创建人可修改此模板。','FORBIDDEN');
+   if(rec.version!==data.version)throw schoolError('模板已更新，当前参数已保留。请重新选择模板或另存。','CONFLICT');
+  }
+  if(data.name&&list.some(t=>t.id!==id&&t.name===data.name))throw schoolError('本校已有同名模板。','DUPLICATE');
+  if(method==='POST'){
+   if(list.length>=100)throw schoolError('本校已达 100 个模板上限。','LIMIT');
+   id=crypto.randomUUID();list.unshift({...data,id,by:who,version:1});
+  }else if(method==='DELETE')list.splice(list.indexOf(rec),1);
+  else Object.assign(rec,data,{version:rec.version+1});
+  localStorage.setItem(key,JSON.stringify(list));
+ }
+ return {id,templates:list.map(t=>({...t,mine:t.by===who,creator:schoolProfiles[t.by].name}))};
+}
+async function templateRequest(method='GET',id='',data){
+ if(localMode){
+  try{
+   const op=()=>localTemplateRequest(method,id,data);
+   return navigator.locks?await navigator.locks.request(localSchoolKey(),op):op();
+  }catch(e){throw e.code&&typeof e.code==='string'?e:schoolError('本机模板不可用，请检查浏览器存储权限。','LOCAL')}
+ }
+ let token;
+ try{token=demoCredential()}catch{throw schoolError('请允许此站点使用浏览器存储后重试。','STORAGE')}
+ const headers={'X-Template-Session':token,'X-Demo-Profile':demoSelector.value};
+ if(data)headers['Content-Type']='application/json';
+ const res=await fetch(schoolApi+(id?'/'+encodeURIComponent(id):''),{method,headers,body:data?JSON.stringify(data):undefined,cache:'no-store',credentials:'omit',signal:AbortSignal.timeout(12000)});
+ const result=await res.json();
+ if(!res.ok)throw schoolError(result.error||'操作失败，请刷新模板后重试。',result.code);
+ if(!Array.isArray(result.templates))throw new Error();
+ return result;
+}
+function syncControls(){
+ $('syncSchool').disabled=refreshing||saving;
+ $('newTemplate').disabled=!syncReady||saving;
+ demoSelector.disabled=saving||!!exportJob||Boolean(templateDraft);
+ $('templateList').inert=saving;
+ $('promptSubmit').disabled=$('promptClose').disabled=$('promptCancel').disabled=saving;
+ $('templateName').disabled=$('newTemplateName').disabled=saving;
+ $('cancelTemplate').disabled=$('discardTemplate').disabled=saving;
+ if(!exportJob){
+  $('sizeConfig').disabled=$('printFields').disabled=saving;
+  $('makePdf').disabled=saving||!job;
+ }
+}
+function showSyncIssue(msg){text('schoolSyncError',msg)}
+function acceptLibrary(rows,ownChange){
+ templates=rows;
+ const active=activeTemplate();
+ if(viewRecord&&viewRecord.id!==ownChange&&(!active||active.version!==viewRecord.version)){
+  activeTemplateId=null;viewRecord=null;
+  showSyncIssue('模板已变更，保留当前参数。可重新选择或新建模板。');
+ }
+ renderTemplateList();
+ if(!printDlg.hidden)refreshTemplateActions(true);
+}
+async function readTemplates(){
+ if(saving||printDlg.hidden)return;
+ const n=++requestSerial;
+ refreshing=true;syncControls();
+ try{
+  const {templates:rows}=await templateRequest();
+  if(n!==requestSerial||printDlg.hidden)return;
+  syncReady=true;showSyncIssue('');
+  if(JSON.stringify(rows)!==JSON.stringify(templates))acceptLibrary(rows);
+ }catch(e){
+  if(n===requestSerial){syncReady=false;showSyncIssue(e.code&&typeof e.code==='string'?e.message:'模板加载失败，请点击刷新。')}
+ }finally{
+  if(n===requestSerial){refreshing=false;syncControls();refreshTemplateActions(true)}
+ }
+}
+async function commitTemplates(method,record,data,errId){
+ if(saving||!syncReady||exportJob)return null;
+ if(record&&!record.mine){text(errId,'仅创建人可修改此模板。');return null}
+ const n=++requestSerial;
+ saving=true;refreshing=false;syncControls();showSyncIssue('');text(errId,'');
+ try{
+  const result=await templateRequest(method,record?.id||'',data);
+  if(n!==requestSerial||printDlg.hidden)return null;
+  acceptLibrary(result.templates,result.id);return result;
+ }catch(e){
+  if(n!==requestSerial)return null;
+  const uncertain=!e.code||typeof e.code!=='string'||e.code==='SERVICE';
+  const stale=['CONFLICT','FORBIDDEN','NOT_FOUND'].includes(e.code);
+  const msg=e.code&&typeof e.code==='string'?e.message:'保存结果未确认，请刷新模板后核对。';
+  if(stale){
+   if(templatePrompt.open)templatePrompt.close();
+   if(activeTemplateId===record?.id){activeTemplateId=null;viewRecord=null}
+   showSyncIssue('模板已变更，保留当前参数。可重新选择或新建模板。');
+   try{const next=await templateRequest();if(n===requestSerial){acceptLibrary(next.templates);recalc()}}catch{syncReady=false;showSyncIssue('请刷新模板后重试。')}
+  }else if(uncertain){
+   if(templatePrompt.open)templatePrompt.close();
+   try{
+    const next=await templateRequest();
+    if(n!==requestSerial)return null;
+    const found=next.templates.find(t=>record?t.id===record.id:t.mine&&t.name===data.name);
+    const matches=method==='DELETE'?!found:found?.mine&&(!record||found.version===record.version+1)&&
+     Object.keys(data).every(k=>k==='version'||data[k]===found[k]);
+    if(matches){
+     const id=record?.id||found.id;
+     acceptLibrary(next.templates,id);return {...next,id};
+    }
+    acceptLibrary(next.templates);
+    showSyncIssue('写入结果未确认，已重新加载列表，请核对后重试。');
+   }catch{
+    if(n===requestSerial)showSyncIssue('网络连接失败，输入已保留。请稍后重试。');
+   }
+  }else text(errId,msg);
+  return null;
+ }finally{
+  if(n===requestSerial){saving=false;syncControls();refreshTemplateActions(true)}
+ }
+}
+function resetTemplatePanel(){
+ ++requestSerial;templates=[];syncReady=saving=refreshing=false;
+ templateDraft=null;activeTemplateId=null;viewRecord=null;initialSize=formSize();
+ clearFieldError('templateName','templateError');
+ text('templateSaveError','');showSyncIssue('');
+ $('templateName').value='';
+ $('sizeConfig').querySelector('.size-stack').scrollTop=0;
+ templateBox.scrollTop=0;renderTemplateList();syncControls();
+}
+function refreshTemplateActions(custom){
+ if(!custom)return;
+ const active=activeTemplate(),draft=Boolean(templateDraft);
+ const dirty=!equalSize(formSize(),viewBase());
+ $('templateLibrary').hidden=draft;$('templateDraft').hidden=!draft;
+ $('draftActions').hidden=!draft;$('templateActions').hidden=draft||!active;
+ $('restoreSize').hidden=!dirty;
+ $('updateTemplate').hidden=!active?.mine;
+ $('updateTemplate').disabled=!dirty||!job||!syncReady||saving;
+ $('saveTemplate').disabled=!job||!syncReady||saving;
+ syncControls();
+}
+$('syncSchool').onclick=()=>readTemplates();
+$('layoutCustom').addEventListener('change',()=>{if(!templateDraft)readTemplates()});
+demoSelector.addEventListener('change',()=>{
+ if(saving||templateDraft)return;
+ setSize(initialSize);resetTemplatePanel();recalc();if($('layoutCustom').checked)readTemplates();
+});
+function syncIfOpen(){
+ if(!printDlg.hidden&&$('layoutCustom').checked&&!saving&&!refreshing&&!templateDraft&&!exportJob&&!menuAnchor&&!document.querySelector('dialog[open]')&&document.visibilityState==='visible')readTemplates();
+}
+window.addEventListener('storage',e=>{if(localMode&&e.key===localSchoolKey())syncIfOpen()});
+window.addEventListener('focus',syncIfOpen);
+document.addEventListener('visibilitychange',syncIfOpen);
+if(!localMode)setInterval(syncIfOpen,30000);
+templatePrompt.addEventListener('cancel',e=>{if(saving)e.preventDefault()});
+function renderTemplateList(){
+ hideTemplateMenu();
+ text('templateCount',templates.length?'（'+templates.length+'）':'');
+ const frag=document.createDocumentFragment();
+ for(const t of templates){
+  const row=document.createElement('div');
+  const selected=t.id===activeTemplateId;
+  row.className='template-row'+(selected?' is-selected':'');
+  row.innerHTML='<button type="button" class="use-template"><span class="template-shape" aria-hidden="true"></span><span class="template-copy"><strong></strong><small></small></span></button><button type="button" class="iconbtn template-more" aria-controls="templateMenu" aria-expanded="false"><svg class="i" aria-hidden="true" viewBox="0 0 24 24" fill="currentColor"><g stroke="currentColor" fill="currentColor"><circle cx="5" cy="12" r="1"/><circle cx="12" cy="12" r="1"/><circle cx="19" cy="12" r="1"/></g></svg></button>';
+  const use=row.firstElementChild,more=row.lastElementChild,shape=use.firstElementChild;
+  const measure=displayMM(t.width)+' × '+displayMM(t.height)+' mm · 留白 '+displayMM(t.gap)+' mm';
+  row.querySelector('strong').textContent=t.name;
+  row.querySelector('small').textContent=measure;
+  const author=document.createElement('span');author.className='author';author.textContent=t.mine?'我':t.creator;
+  row.querySelector('strong').after(author);
+  use.title=t.name+'　'+measure+'　创建人 '+t.creator;
+  more.hidden=!t.mine;
+  use.setAttribute('aria-pressed',String(selected));
+  const scale=19/Math.max(t.width,t.height);
+  shape.style.setProperty('--tw',Math.max(5,Math.round(t.width*scale))+'px');
+  shape.style.setProperty('--th',Math.max(5,Math.round(t.height*scale))+'px');
+  use.onclick=()=>selectTemplate(t.id,true);
+  more.setAttribute('aria-label',t.name+'的更多操作');more.title='更多操作';
+  more.onclick=()=>openTemplateMenu(more,t.id);
+  frag.appendChild(row);
+ }
+ const scroll=templateBox.scrollTop;
+ templateBox.replaceChildren(frag);templateBox.scrollTop=scroll;
+}
+function revealActiveTemplate(){
+ const row=templateBox.querySelector('.is-selected');
+ if(!row||!templateBox.clientHeight)return;
+ const rect=row.getBoundingClientRect(),outer=templateBox.getBoundingClientRect();
+ if(rect.top<outer.top)templateBox.scrollTop+=rect.top-outer.top;
+ else if(rect.bottom>outer.bottom)templateBox.scrollTop+=rect.bottom-outer.bottom;
+ if(rect.left<outer.left||rect.right>outer.right)templateBox.scrollLeft+=rect.left-outer.left;
+}
+new ResizeObserver(revealActiveTemplate).observe(templateBox);
+function focusActiveTemplate(){
+ const button=templateBox.querySelector('.is-selected .use-template')||$('newTemplate');
+ button.focus({preventScroll:true});
+ revealActiveTemplate();
+}
+function selectTemplate(id,focus){
+ activeTemplateId=id;templateDraft=null;text('templateSaveError','');showSyncIssue('');viewRecord=activeTemplate();
+ const active=activeTemplate();
+ if(active)setSize(active);
+ clearFieldError('templateName','templateError');
+ renderTemplateList();recalc();
+ if(focus)focusActiveTemplate();
+}
+function clearFieldError(field,err){
+ $(field).removeAttribute('aria-invalid');text(err,'');
+}
+function invalidName(field,err,msg){
+ text(err,msg);$(field).setAttribute('aria-invalid','true');$(field).focus();return null;
+}
+function templateNameValue(field,err,ignoreId){
+ const raw=$(field).value,name=raw.trim().normalize('NFC');
+ if(/[\x00-\x1f\x7f-\x9f\u061c\u200e\u200f\u202a-\u202e\u2066-\u2069]/u.test(raw)||Array.from(name).length>30)return invalidName(field,err,'名称限 1 至 30 个字符，不能含控制符。');
+ if(!name)return invalidName(field,err,'请输入模板名称。');
+ if(templates.some(t=>t.id!==ignoreId&&t.name===name))return invalidName(field,err,'本校已有同名模板，请更换名称。');
+ clearFieldError(field,err);return name;
+}
+function beginTemplateDraft(copy){
+ if(saving||!syncReady)return;
+ hideTemplateMenu();text('templateSaveError','');showSyncIssue('');
+ templateDraft={before:[dims[0].value,dims[1].value,foldInput.value]};
+ text('draftTitle',copy?'另存为新模板':'新建模板');
+ $('templateName').value='';
+ clearFieldError('templateName','templateError');
+ recalc();
+ $('sizeConfig').querySelector('.size-stack').scrollTop=0;
+ $('templateName').focus();
+}
+function cancelTemplateDraft(){
+ if(!templateDraft||saving)return;text('templateSaveError','');
+ [dims[0].value,dims[1].value,foldInput.value]=templateDraft.before;
+ templateDraft=null;clearFieldError('templateName','templateError');
+ recalc();focusActiveTemplate();
+}
+async function saveSize(update){
+ if(saving||!syncReady)return;
+ if(!job||exportJob)return;
+ const active=activeTemplate();
+ if(update&&!active?.mine)return;
+ const name=update?active.name:templateNameValue('templateName','templateError');
+ if(!name)return;
+ const size=formSize();
+ if(!validSize(size)){
+  text('templateSaveError','中间留白须为大于或等于 0 的数字。');
+  if(!foldInput.disabled)foldInput.focus();return;
+ }
+ if(size.gap>277||[size.width,size.height,size.gap].some(n=>Math.abs(n-Number(n.toFixed(4)))>1e-10)){
+  text('templateSaveError','模板数值最多 4 位小数，留白不超过 277 mm。');return;
+ }
+ const result=await commitTemplates(update?'PATCH':'POST',update?viewRecord:null,update?{version:viewRecord.version,...size}:{name,...size},'templateSaveError');
+ if(!result)return;
+ selectTemplate(result.id,true);
+ toast(update?'已更新校内模板':'已保存为校内模板');
+}
+$('newTemplate').onclick=()=>beginTemplateDraft(false);
+$('saveAsTemplate').onclick=()=>beginTemplateDraft(true);
+$('cancelTemplate').onclick=$('discardTemplate').onclick=cancelTemplateDraft;
+$('templateName').oninput=()=>clearFieldError('templateName','templateError');
+$('templateName').onkeydown=e=>{
+ if(e.key==='Enter'&&!e.isComposing){e.preventDefault();saveSize(false)}
+};
+$('saveTemplate').onclick=()=>saveSize(false);
+$('updateTemplate').onclick=()=>saveSize(true);
+$('restoreSize').onclick=()=>{setSize(viewBase());recalc();dims[0].focus()};
+function hideTemplateMenu(focus=false){
+ if(!menuAnchor)return;
+ templateMenu.hidden=true;
+ menuAnchor.setAttribute('aria-expanded','false');
+ if(focus)menuAnchor.focus({preventScroll:true});
+ menuAnchor=null;
+}
+function openTemplateMenu(el,id){
+ const toggle=menuAnchor===el;
+ hideTemplateMenu();if(toggle)return;
+ menuAnchor=el;managedId=id;
+ el.setAttribute('aria-expanded','true');
+ const r=el.getBoundingClientRect();
+ templateMenu.hidden=false;
+ const w=templateMenu.offsetWidth,h=templateMenu.offsetHeight;
+ templateMenu.style.left=clamp(r.right-w,6,innerWidth-w-6)+'px';
+ templateMenu.style.top=clamp(r.bottom+h+6<=innerHeight?r.bottom+4:r.top-h-4,6,innerHeight-h-6)+'px';
+ $('renameTemplate').focus({preventScroll:true});
+}
+document.addEventListener('pointerdown',e=>{
+ if(menuAnchor&&!templateMenu.contains(e.target)&&!menuAnchor.contains(e.target))hideTemplateMenu();
+});
+document.addEventListener('focusin',e=>{
+ if(menuAnchor&&!templateMenu.contains(e.target)&&!menuAnchor.contains(e.target))hideTemplateMenu();
+});
+window.addEventListener('resize',()=>hideTemplateMenu());
+document.addEventListener('scroll',()=>hideTemplateMenu(),true);
+function manageTemplate(mode){
+ const t=templates.find(x=>x.id===managedId);
+ hideTemplateMenu(true);if(!t?.mine||saving)return;promptRecord=t;
+ promptMode=mode;const del=mode==='delete';
+ text('promptTitle',del?'删除模板':'重命名模板');
+ text('promptHint',del?'删除「'+t.name+'」后，全校都将无法使用该模板。':'修改后，校内成员将看到新名称。');
+ $('newTemplateNameLabel').hidden=del;
+ $('newTemplateName').value=t.name;
+ clearFieldError('newTemplateName','promptError');
+ text('promptSubmit',del?'删除':'保存');
+ $('promptSubmit').classList.toggle('danger',del);
+ templatePrompt.showModal();
+ if(del)$('promptCancel').focus();else $('newTemplateName').select();
+}
+$('renameTemplate').onclick=()=>manageTemplate('rename');
+$('deleteTemplate').onclick=()=>manageTemplate('delete');
+$('newTemplateName').oninput=()=>clearFieldError('newTemplateName','promptError');
+$('promptClose').onclick=$('promptCancel').onclick=()=>templatePrompt.close();
+$('templatePromptForm').onsubmit=async e=>{
+ e.preventDefault();
+ const del=promptMode==='delete';
+ const name=del?'':templateNameValue('newTemplateName','promptError',managedId);
+ if(!del&&!name)return;
+ if(!promptRecord?.mine||promptRecord.id!==managedId)return;
+ const result=await commitTemplates(del?'DELETE':'PATCH',promptRecord,del?{version:promptRecord.version}:{name,version:promptRecord.version},'promptError');
+ if(!result)return;
+ if(managedId===activeTemplateId){
+  if(del)activeTemplateId=null;
+  viewRecord=activeTemplate()||null;
+ }
+ templatePrompt.close();
+ renderTemplateList();recalc();focusActiveTemplate();
+ toast(del?'已删除模板':'已重命名模板');
+};
+function renderRows(){
+ text('cardTotal',total);text('cardUnused',total);text('cardListTotal',total);
+ const ranges=[];
+ let matches=0;
+ if(!queryState.exclude){
+  for(const batch of batches){
+   if(queryState.score!==undefined&&batch.score!==queryState.score)continue;
+   let first=1,last=batch.count;
+   if(queryState.id){
+    const prefix=ticketCode(batch,1).split('-')[0]+'-';
+    if(!prefix.startsWith(queryState.id)){
+     if(!queryState.id.startsWith(prefix))continue;
+     const token=queryState.id.slice(prefix.length);
+     if(!/^\d+$/.test(token))continue;
+     if(token.length<6){
+      const multiple=10**(6-token.length);
+      first=Math.max(1,Number(token)*multiple);
+      last=Math.min(last,(Number(token)+1)*multiple-1);
+     }else{
+      const n=Number(token);
+      if(!Number.isSafeInteger(n)||n<1||n>last||ticketCode(batch,n)!==queryState.id)continue;
+      first=last=n;
+     }
+    }
+   }
+   if(last<first)continue;
+   ranges.push({batch,first,last,offset:matches});matches+=last-first+1;
+  }
+ }
+ matchedRanges=ranges;matchTotal=matches;
+ const pages=Math.max(1,Math.ceil(matches/pageLength));
+ currentPage=Math.max(1,Math.min(currentPage,pages));
+ const rows=$('rows');rows.replaceChildren();
+ const start=(currentPage-1)*pageLength,end=Math.min(start+pageLength,matches);
+ for(const {batch,first,last,offset} of ranges){
+  const from=Math.max(0,start-offset),until=Math.min(last-first+1,end-offset);
+  for(let j=from;j<until;j++){
+   const code=ticketCode(batch,first+j),tr=document.createElement('tr');
+   selectionCell(tr,offset+j,code);
+   for(const value of [offset+j+1,code,batch.score+' 分','启用','0','—','—','—']){
+    const cell=document.createElement('td');cell.textContent=value;
+    if(value==='启用')cell.className='active-state';
+    cell.title=String(value);tr.append(cell);
+   }
+   const cell=document.createElement('td'),show=document.createElement('button');
+   show.type='button';show.className='link';show.textContent='预览';
+   show.title='预览 '+code;show.onclick=()=>openView(batch.display,false,batch,code);
+   cell.append(show);tr.append(cell);rows.append(tr);
+  }
+ }
+ syncChecks();
+ text('matchCount','共 '+matches+' 张');$('blankState').hidden=matches>0;
+ text('emptyCaption',total?'没有符合条件的积分卡':'暂无数据');
+ $('paging').hidden=matches===0;text('pageNo',currentPage+' / '+pages);
+ $('prevPage').disabled=currentPage===1;$('nextPage').disabled=currentPage===pages;
+}
+$('prevPage').onclick=()=>{currentPage--;renderRows()};
+$('nextPage').onclick=()=>{currentPage++;renderRows()};
+$('assetToggle').onclick=()=>{
+ const menu=$('assetNav');
+ menu.hidden=!menu.hidden;
+ $('assetToggle').setAttribute('aria-expanded',String(!menu.hidden));
+};
+function showCards(detail){
+ $('cardDetail').hidden=!detail;
+ $('cardList').hidden=detail;
+ $(detail?'detailTitle':'cardListTitle').focus({preventScroll:true});
+ window.scrollTo(0,0);
+}
+$('backCards').onclick=()=>showCards(false);
+$('navCards').onclick=()=>printDlg.hidden?showCards(false):returnFromDownload(true);
+$('openCards').onclick=()=>showCards(true);
+const dateFields=[$('startDate'),$('endDate')];
+function updateDates(){
+ for(const input of dateFields)input.classList.toggle('has-value',Boolean(input.value));
+ $('endDate').min=$('startDate').value;
+ $('startDate').max=$('endDate').value;
+}
+for(const input of dateFields)input.addEventListener('input',updateDates);
+$('query').onsubmit=e=>{
+ e.preventDefault();
+ resetPicked();
+ queryState={id:$('searchId').value.trim().toUpperCase(),score:$('searchScore').value===''?undefined:$('searchScore').valueAsNumber,
+  exclude:Boolean($('searchPerson').value.trim()||$('startDate').value||$('endDate').value)};
+ currentPage=1;renderRows();
+};
+$('query').onreset=()=>{
+ resetPicked();queryState={};currentPage=1;renderRows();
+ queueMicrotask(updateDates);
+};
+$('queryMore').onclick=()=>{
+ const on=$('query').classList.toggle('expanded');
+ $('queryMore').setAttribute('aria-expanded',String(on));text('queryMore',on?'收起筛选':'展开筛选');
+};
+function createBatch(){
+ const count=$('count').valueAsNumber;
+ if(!Number.isSafeInteger(total+count)){text('countError','数量超出可显示范围。');focusError($('count'));return}
+ batches.unshift({serial:batches.length+1,orientation:form.elements.orientation.value,count,score:$('score').valueAsNumber,display:+form.elements.display.value,side:chosen,
+  faces:faces.map(f=>({...f,layout:{...f.layout}}))});
+ total+=count;
+ $('query').reset();cancel();
+ toast('已新增 '+count+' 张积分卡，刷新后恢复默认数据。');
+}
+function resetDrawer(){
+ form.reset();chosen=0;
+ for(let i=0;i<faces.length;i++)replaceFace(i,null);
+ clearErrors();renderForm();
+}
+function startNew(){
+ if(!$('workspace').hidden)return;
+ resetDrawer();
+ $('workspace').hidden=false;$('drawer').hidden=false;$('detailPage').inert=true;
+ $('newBatch').setAttribute('aria-expanded','true');
+ $('workspace').scrollTop=0;$('formBody').scrollTop=0;
+ $('drawerTitle').focus({preventScroll:true});
+}
+function cancel(){
+ resetDrawer();
+ $('drawer').hidden=true;$('workspace').hidden=true;$('detailPage').inert=false;
+ $('newBatch').setAttribute('aria-expanded','false');
+ $('newBatch').focus({preventScroll:true});
+}
+$('newBatch').onclick=startNew;
+$('workspace').addEventListener('click',e=>{if(e.target===$('workspace')&&!faces.some(Boolean)&&!busy.some(Boolean)&&!$('count').value&&!$('score').value)cancel()});
+$('closeDrawer').onclick=$('cancelDrawer').onclick=cancel;
+document.addEventListener('keydown',e=>{
+ if(e.key==='Escape'&&!$('workspace').hidden&&!document.querySelector('dialog[open]')){e.preventDefault();cancel()}
+});
+
+renderRows();
+// Editorial content is compiled into the offline file. No application data is interpreted as markup.
+(function setupProductRules(){
+ const documents={"list": {"title": "积分卡管理", "intro": "按积分卡名称查看所属卡片总数，并进入对应详情。", "sections": ["<p>学校按评价场景管理多套积分卡，同一套卡可分批新增。列表以卡组为一行，汇总该组所有批次的卡片数量，提供唯一的详情入口。</p>", "<ul><li>校内评价负责人核对卡组名称、使用场景、关联评价类型及卡片数量。</li><li>有查看权限的教师进入目标卡组，核对具体卡片并按操作权限办理新增或下载。</li></ul>", "<h3>In Scope</h3><p>积分资产菜单、卡组列表、数量汇总、详情跳转和当前页 PRD。</p><h3>Out of Scope</h3><p>本页不创建或编辑卡组，不提供批量制卡、选卡或模板维护。校内共享尺寸模板在下载子页维护。</p>", "<table><thead><tr><th>功能模块</th><th>功能点</th><th>需求描述</th><th>优先级（P0 / P1 / P2）</th><th>备注说明</th></tr></thead><tbody><tr><td>导航</td><td>进入列表</td><td>展开「积分资产」并点击「积分卡管理」，显示卡组列表。</td><td>P0</td><td>从详情返回时定位列表标题。</td></tr><tr><td>卡组列表</td><td>展示信息</td><td>按卡组展示积分卡名称、使用场景、关联评价类型、积分卡数量及操作列。</td><td>P0</td><td>名称用于展示，卡组 ID 用于定位。</td></tr><tr><td>数量汇总</td><td>同步总数</td><td>汇总该组已创建的卡片，包含已使用和未使用的卡片，空组显示 0。</td><td>P0</td><td>统计单位为张。</td></tr><tr><td>操作</td><td>查看详情</td><td>点击当前行「详情」，打开该行所属卡组。</td><td>P0</td><td>空组可进入详情。</td></tr><tr><td>操作</td><td>查看规则</td><td>点击右上角「PRD」打开当前页规则，关闭后回到原视图。</td><td>P1</td><td>保留页面状态。</td></tr></tbody></table>", "<ol><li>从详情页点击左上角返回按钮，或从左侧菜单进入「积分卡管理」。</li><li>根据名称、使用场景和关联评价类型定位目标行，点击「详情」。</li><li>在详情页新增一批卡后返回，当前卡组数量增加对应张数。详情页筛选、勾选和下载均不改变该列。</li></ol>", "<ul><li>已有卡组但未创建卡片时保留该行及详情入口。</li><li>【假设】无可查看的卡组时显示「暂无数据」。请求失败时显示加载失败和重试入口，不将失败结果写入数量字段。</li><li>【假设】进入详情时重新校验当前学校和查看权限。卡组不存在或属于其他学校时统一返回 404 并刷新列表，缺少本校查看权限时返回 403。</li></ul>", "<p>卡组数量指所属卡片按唯一卡 ID 去重后的总张数。一张卡的正反面、重复下载和多次使用均只计一张。</p><p>【假设】<code>GET /api/scorecard-groups</code> 由服务端从已验证的会话取得学校及授权范围。每行返回 groupId、name、scene、evaluationType、cardCount，按创建时间和 groupId 降序排列。</p><p>【假设】列表加载完成记录 <code>card_group_view</code> 与可见卡组数。点击详情记录 <code>card_group_open</code> 与目标 groupId。埋点不采集卡图和二维码内容。</p>", "<p>【假设】汇总及详情使用相同的校属和卡组条件。按学校及卡组隔离缓存，新增事务提交后刷新对应汇总。学校切换时清除上一学校的列表、选卡及详情状态。</p><p>原型以单个演示卡组展示页面关系。刷新页面会恢复初始卡片数据。</p>", "<ol><li>进入列表，演示卡组「德育积分卡26112501」初始显示 20 张。点击「详情」后名称与总数一致。</li><li>在详情筛选部分卡片后返回，列表仍显示 20 张。成功新增 3 张后返回，显示 23 张。</li><li>打开并关闭 PRD，当前列表及数量保持不变。</li><li>【假设】为两个学校建立同名卡组，各校仅能查看本校卡组。直接请求其他学校的卡组 ID 不返回名称或数量。</li></ol>"]}, "detail": {"title": "积分卡详情", "intro": "查看卡组信息、筛选卡片、跨页勾选，并进入新增抽屉或下载子页。", "sections": ["<p>同一卡组包含多批不同面值、版式和二维码布局的积分卡。教师需要按卡号或使用记录定位卡片，核对卡面后将指定卡片按列表顺序交给下载页。卡组总量、查询结果和勾选数量分别计算。</p>", "<ul><li>评价负责人核对卡组总量及使用情况，通过「新增」补充卡片。</li><li>教师按积分价值筛选并跨页选择，逐张检查正反面后下载所选卡片。</li><li>【假设】查看、制卡、下载按当前学校单独授权。服务端逐项校验，前端隐藏无权执行的操作。</li></ul>", "<h3>In Scope</h3><p>卡组摘要、条件查询、分页、选择、单卡预览、新增入口、下载子页及返回状态。</p><h3>Out of Scope</h3><p>本页不处理扫码核销、积分入账和模板编辑。尺寸模板在下载子页按学校共享，选卡结果不随模板共享。</p>", "<table><thead><tr><th>功能模块</th><th>功能点</th><th>需求描述</th><th>优先级（P0 / P1 / P2）</th><th>备注说明</th></tr></thead><tbody><tr><td>卡组信息</td><td>查看摘要</td><td>展示名称、场景、关联评价类型、总张数、已使用数、未使用数、创建人和创建时间。</td><td>P0</td><td>不受明细筛选影响。</td></tr><tr><td>查询</td><td>组合筛选</td><td>卡 ID 去首尾空白并转大写后作前缀匹配，积分价值按数值相等匹配。非空条件取交集。</td><td>P0</td><td>支持最新使用人和使用日期。</td></tr><tr><td>明细</td><td>分页展示</td><td>每页 10 张，展示序号、卡 ID、积分价值、状态、使用次数、最新使用时间及人员、部门或班级、操作。</td><td>P0</td><td>序号按查询结果连续编号。</td></tr><tr><td>选择</td><td>跨页勾选</td><td>支持逐张、本页全选、全部匹配、排除单张及清空。表头勾选状态仅根据当前页计算。</td><td>P0</td><td>选择数单独显示。</td></tr><tr><td>预览</td><td>核对卡面</td><td>从该卡默认展示面打开，允许切换正反面。仅在二维码放置面按保存布局叠加该卡二维码。</td><td>P0</td><td>关闭预览保留选择。</td></tr><tr><td>新增</td><td>批量新增</td><td>点击「新增」打开右侧抽屉，成功后新批次置顶，重置筛选与勾选并返回第 1 页。</td><td>P0</td><td>取消不改明细。</td></tr><tr><td>下载</td><td>传递选卡</td><td>选中至少一张后启用「下载」。点击进入下载子页，按当前查询结果顺序传入所选卡片。</td><td>P0</td><td>按钮文案固定为「下载」。</td></tr></tbody></table>", "<ol><li>核对摘要，填写筛选条件，点击「查询」回到第 1 页。点击「重置」清空条件并展示全部卡片。两项操作均清除已选记录。</li><li>勾选当前页部分卡片时表头呈半选。匹配结果超过 10 张且已选数量介于 1 与匹配数减 1 之间时，可选择全部匹配记录。翻页保留已选项。</li><li>点击「预览」核对单卡。点击「下载」进入独立子页，取消下载或从子页返回详情时恢复筛选、页码、勾选及滚动位置。</li><li>【假设】最新使用人按去除首尾空白的姓名子串匹配。按学校时区处理日期，包含起始日和结束日，单边为空则该端不设限。无使用记录的卡不命中使用人或日期条件。</li></ol>", "<ul><li>卡组无卡时显示「暂无数据」，有卡且查询未命中时显示「没有符合条件的积分卡」。空结果隐藏分页，禁用表头勾选及下载。</li><li>开始日期不得晚于结束日期。未使用卡的使用次数为 0，使用人、时间及部门或班级显示「—」。</li><li>【假设】当选卡快照失效、卡片被移除或权限收回时阻止整批导出，提示重新查询并选择。禁止跳过无效卡片后继续导出。</li></ul>", "<p>总张数按卡 ID 去重。已使用数按使用次数大于 0 的卡片计数，未使用数等于总张数减已使用数。匹配数为全部命中记录数。逐张模式按已选 ID 去重计数，全选模式按匹配数减排除数计数。</p><p>【假设】<code>GET /api/scorecard-groups/{groupId}/cards</code> 返回摘要、匹配数、当前页明细与查询快照标识。快照绑定学校、用户、卡组、筛选及排序。按批次创建时间降序、批次 ID 降序、批内序号升序固定顺序。下载传入快照标识、选择模式及包含或排除的卡 ID。</p><p>【假设】查询完成记录 <code>card_search</code> 与匹配数，进入下载页记录 <code>card_download_open</code> 与勾选模式、勾选数。仅记录筛选项类别，不记录姓名、卡号、卡面或码值。</p>", "<p>【假设】卡 ID 是跨页选择和导出的稳定标识，禁止以表格序号作为业务主键。列表、预览及下载均校验校属和卡组归属。切换学校时清空查询快照和所选 ID。</p><p>原型初始 20 张卡全部未使用，使用人或日期筛选结果为空。预览码用于排版验证，正式核销依赖业务系统。</p>", "<ol><li>初始 20 张分 2 页。筛选积分价值 5 时命中 8 张，摘要仍为 20 张。重置后恢复 20 张。</li><li>第 1 页全选后共选 10 张，进入第 2 页再选 1 张，共选 11 张。选择全部后排除 1 张，下载页应接收 19 张。</li><li>从下载页返回，保留 19 张勾选和原页码。清空选择后「下载」禁用。</li><li>预览初始卡 QR0002-000001，先展示正面，切换到反面后显示二维码。</li><li>【假设】跨校请求卡面或提交其他用户的查询快照均被拒绝，不产生导出文件。</li></ol>"]}, "add": {"title": "新增积分卡", "intro": "上传正反面原图，确认选定卡面的二维码布局，再按数量和分值批量制卡。", "sections": ["<p>不同学校提供的卡面图片比例不同，固定二维码位置会遮挡图案或文字。新增时按原图坐标设定二维码，每批共用卡面和布局，每张卡独立编号。实体尺寸在下载时设置。</p>", "<ul><li>教师在已有卡组下选择横版或竖版，上传两张卡面并核对二维码是否遮挡内容。</li><li>同一批卡需要使用相同的积分价值及默认展示面。制卡人员在成功后通过明细预览核对正反面。</li></ul>", "<h3>In Scope</h3><p>新增抽屉、原图上传和查看、二维码位置及大小调整、按面确认、批量新增与结果回填。</p><h3>Out of Scope</h3><p>本页不设置毫米尺寸、中间留白和校内下载模板，不提供图像裁切、实物打印和扫码核销。</p>", "<table><thead><tr><th>功能模块</th><th>功能点</th><th>需求描述</th><th>优先级（P0 / P1 / P2）</th><th>备注说明</th></tr></thead><tbody><tr><td>版式</td><td>横竖切换</td><td>默认横版。横版建议 320 × 180 像素，竖版建议 180 × 320 像素。切换后保留图片及布局。</td><td>P0</td><td>建议尺寸不作为上传限制。</td></tr><tr><td>上传</td><td>正反面必填</td><td>每面一张，支持点击或拖入 PNG、JPG、JPEG、BMP、WebP，单张不超过 2,097,152 字节。</td><td>P0</td><td>校验后缀、文件头和解码结果。</td></tr><tr><td>卡面</td><td>原图管理</td><td>显示原始宽高，等比居中展示原图，支持查看、更换和删除。应用二维码后仍展示原图。</td><td>P0</td><td>正反面比例不一致仅提示。</td></tr><tr><td>放置面</td><td>按面确认</td><td>放置面默认正面。两面均上传完成后启用「调整二维码」。分别记忆两面的布局与应用状态。</td><td>P0</td><td>最终仅选定面叠码。</td></tr><tr><td>调整</td><td>位置和大小</td><td>点击按钮打开大图弹窗。拖动内部平移，拖动任一边或四角等比缩放。触边时自动内移，二维码始终完整。</td><td>P0</td><td>无常驻滑杆。</td></tr><tr><td>展示面</td><td>预览顺序</td><td>默认展示面初始为正面，可独立选择反面。该选项只决定成品预览首面。</td><td>P0</td><td>不改变二维码放置面。</td></tr><tr><td>制卡</td><td>数量和分值</td><td>新增数量为正整数，积分价值为大于零的有限数，允许小数。点击「确认」校验并生成整批卡片。</td><td>P0</td><td>数量按张，积分按分。</td></tr></tbody></table>", "<ol><li>点击详情页「新增」，打开右侧抽屉并重置表单。上传完成后仅展示原图，无独立大图预览区。</li><li>选择放置面，进入「调整二维码」。初次打开使用默认布局，再次打开载入该面上次应用值。方向键移动 1 个显示像素，按住 Shift 移动 10 个，按加减键调整 1 个百分点。</li><li>「重置」只重置弹窗草稿。「取消」、关闭或按 Esc 放弃本次调整。「应用」保存该面草稿并返回，入口改为「重新调整二维码」。使用默认布局也须点击一次「应用」。</li><li>填写展示面、数量与分值，点击「确认」。依次检查图片、当前放置面确认状态、数量与分值，定位首个错误。成功后关闭抽屉，新增批次置顶并同步总数和未使用数。</li></ol>", "<ul><li>图片读取期间禁用调整和提交。无效文件或一次拖入多张时提示错误，保留原图及其确认状态。同一面连续更换时只接受最后一次选择的读取结果。</li><li>更换成功或删除时仅清除该面布局和确认状态。另一面的应用结果保留。再次上传的图片即使尺寸相同，也须重新应用该面布局后才可用于放码。</li><li>正反面宽高交叉乘积不等时提示比例差异，允许继续。抽屉取消或关闭时丢弃全部草稿。仅在未上传、未读取且数量和分值均为空时，点击遮罩关闭。</li><li>数量与新增后总张数均不得超过 9,007,199,254,740,991。此值为原型安全整数上限。【假设】正式环境另按校级剩余额度校验，额度不足时整批拒绝。</li></ul>", "<p>设原图宽高为 W、H，短边 S 取两者较小值。二维码边长 E = S × P ÷ 100。以图片左上角为原点，中心坐标按图宽和图高分别归一化为 x、y。默认 x = 1 − 0.2S/W，y = 1 − 0.2S/H。</p><p>【假设】沿用原型参数，P 默认 32，取 22 至 52 的整数。缩放后将 x 限制在 [E/(2W), 1 − E/(2W)]，y 同理将 W 替换为 H。适配后的预览和 PDF 使用实际图片区域还原坐标。</p><p>【假设】<code>POST /api/scorecard-groups/{groupId}/batches</code> 接收幂等键、版式、正反面资源 ID、放置面、默认展示面、已应用的放置面布局、数量和分值。成功返回批次 ID 与新增张数。</p><p>【假设】应用时记录 <code>card_qr_apply</code> 与面别、尺寸占比。提交完成记录 <code>card_batch_create</code> 与新增张数、结果码。埋点不上传图片、文件名或码值。</p>", "<p>【假设】服务端校验会话中的学校、制卡权限、卡组及图片资源归属，复核图片格式、尺寸和二维码边界。使用定点十进制保存分值。批次、唯一卡号和数量变更在同一事务提交。幂等键按学校和操作者隔离，同键同参返回原结果，同键异参返回 409。</p><p>演示卡面与新增批次仅保留在当前页面。原型中的二维码用于布局核对，业务核销凭证由正式系统签发。</p>", "<ol><li>仅上传正面时调整按钮禁用。上传不同比例的反面后提示差异且可调整。未应用放置面布局时提交失败。</li><li>上传 1000 × 600 像素的正面，默认二维码边长 192 像素，中心在 (880, 480)。拖动至右下角后放大到 52%，二维码边长 312 像素且不越界。</li><li>正面应用后切到反面，反面仍需确认。两面均应用后更换正面，仅正面需要重新确认。调整后取消，重新打开恢复上次应用值。</li><li>放置面选反面，默认展示面选正面，新增 3 张各 2.5 分的卡。详情增加 3 个不同卡号，预览先展示正面，切到反面显示各自二维码。</li><li>【假设】相同幂等键重复提交同一批次只生成一次。引用其他学校的图片或卡组时整批拒绝，卡组数量保持不变。</li></ol>"]}, "download": {"title": "积分卡下载", "intro": "同校教师共用尺寸模板。每次下载单独选择卡片和卡面，临时调整只有主动保存时才写入模板。", "sections": ["<p>学校使用不同规格的实体卡。同一学校内，教师可复用已校准的单面宽度、高度和中间留白。图片按原比例展示，下载环节确定毫米尺寸和 A4 排版。更换卡组不改变学校模板库。</p>", "<ul><li>制卡教师在自定义尺寸下新建常用规格，核对预览并下载 PDF。</li><li>同校教师套用现有规格，按本次需求选择正面、反面或双面。临时修改后可直接下载或另存为新模板。</li><li>【假设】有本校积分卡下载权限的账号均可查看、选用、新建和另存。仅创建人可覆盖、重命名及删除自己的模板。跨校任职按当前所属学校分别授权。</li></ul>", "<h3>In Scope</h3><p>勾选快照、下载子页、固定排版、自定义单面尺寸、校内模板维护、成品预览、自动分页和本地 PDF 下载。</p><h3>Out of Scope</h3><p>不调用系统打印机，不设置打印机驱动，不改变原图、二维码位置或核销逻辑。模板不含卡组、卡号、卡图、二维码、下载面、纸张方向或下载记录。不将旧个人模板自动公开。</p>", "<table><thead><tr><th>功能模块</th><th>功能点</th><th>需求描述</th><th>优先级（P0 / P1 / P2）</th><th>备注说明</th></tr></thead><tbody><tr><td>下载入口</td><td>进入子页</td><td>勾选至少一张积分卡后点击「下载」。以当前查询顺序固定卡片集合，返回详情保留查询、页码和勾选。</td><td>P0</td><td>不弹出打印窗口。</td></tr><tr><td>排版方式</td><td>固定排版</td><td>默认每页 9 张、仅正面。支持 4、9、20 张排版及自定义尺寸。双面禁用 20 张，已选 20 张时改为 9 张。</td><td>P0</td><td>正反面算一组。</td></tr><tr><td>校内模板</td><td>查看与套用</td><td>自定义尺寸下按创建顺序倒序展示本校模板名、创建人、单面尺寸和留白。点击套用，保留已选卡面，重算预览与总页数。</td><td>P0</td><td>只读成员看不到管理菜单和更新按钮。</td></tr><tr><td>校内模板</td><td>新建与另存</td><td>新建时沿用当前参数。另存时复制当前临时参数。校验通过后保存为本校新模板并选中，版本从 1 开始。取消恢复进入编辑前的输入值。</td><td>P0</td><td>名称校内唯一。另存不修改来源。</td></tr><tr><td>校内模板</td><td>临时调整</td><td>套用后可以修改宽、高和留白，交换宽高或还原所选模板值。直接下载只读取当前输入，不写回模板。</td><td>P0</td><td>单面排版忽略留白。新建和另存允许录入留白。</td></tr><tr><td>校内模板</td><td>更新与维护</td><td>【假设】仅创建人可更新原模板、重命名、删除。参数未改变时禁用更新。删除须二次确认，成功后全校不可再选。</td><td>P0</td><td>删除当前模板保留输入值，解除选中。</td></tr><tr><td>预览与导出</td><td>尺寸校验</td><td>显示完整居中卡图、正反面之间的留白区、A4 方向、每页容量、总张数、卡面数及 PDF 页数。超限时保持输入并禁用下载。</td><td>P0</td><td>留白额外占宽，禁止压缩卡面。</td></tr><tr><td>预览与导出</td><td>生成 PDF</td><td>按当前快照生成 A4 文件。生成期间锁定参数和重复下载，取消终止本次生成，失败保留配置。</td><td>P0</td><td>导出不改变卡片使用状态。</td></tr><tr><td>页面说明</td><td>PRD</td><td>右上角打开当前页规则。关闭后保留预览位置、所选模板及未保存参数。</td><td>P1</td><td>支持目录跳转与 Esc 关闭。</td></tr></tbody></table>", "<h3>进入与套用</h3><ol><li>点击详情页「下载」进入子页面。自定义初始值取所选首张卡的版式，横版为 85.6 × 54 mm，竖版交换宽高，留白 2 mm。每次进入均独立初始化。</li><li>切换到「自定义尺寸」加载本校模板。可手动刷新。页面恢复焦点及可见状态下每 30 秒重新读取，编辑草稿、管理弹窗及导出期间暂停自动刷新。套用时只带入宽、高、留白。改选其他模板替换当前参数。临时调整可还原。新建、另存均须主动点击「保存并使用」。</li><li>【假设】模板名去首尾空白并按 NFC 规范化，长度 1 至 30 个 Unicode 码点，禁用控制字符和双向控制符，区分大小写。校内重名阻止保存，每校保留上限 100 个。新建和另存按当前有效排版校验。</li></ol><h3>自定义尺寸与分页</h3><p>W、H 是单面宽高，G 是两面之间的总留白，单位 mm。正面在左、反面在右。单面组宽 U = W，双面组宽 U = 2W + G。组高均为 H，按中线对折后的纸宽为 W + G ÷ 2。每张卡按一组计数，正反面不跨页。</p><p>分别按 A4 竖向 210 × 297 和横向 297 × 210 计算。四边各留 10 mm，组间距 3 mm。设纸宽 P、纸高 Q、选卡数 N。</p><ul><li>列数 C = ⌊(P − 20 + 3) ÷ (U + 3)⌋，行数 R = ⌊(Q − 20 + 3) ÷ (H + 3)⌋。</li><li>每页容量 K = C × R。剔除 K 为 0 的方向。页数 = ⌈N ÷ K⌉。优先页数少，再取容量大，仍相同用竖向。计算前不对尺寸取整。</li><li>按行从左至右填充，整组居中，末页沿用同一网格。自定义按卡预览，留白仅在预览中标示，导出为白底及折线标记。两面分别按原比例完整居中，空白不裁切，二维码按适配后图片坐标等比映射，仅叠加在实际放码面。</li></ul><h3>固定排版与生成</h3><p>固定排版沿用竖向 A4。4、9、20 张分别采用 2 × 2、3 × 3、5 × 4 网格，容量直接取排版数。双面间距 1.6 mm。按页预览，缩放不影响文件。卡面总数 = N × 已勾选面数，双面仍按 N 组分页。</p><p>固定网格左上角为 (10, 19) mm。格宽 D = 190 ÷ 列数，格高 E = 266 ÷ 行数，组合居中。单面可用宽为 (D − 6 − 双面间距) ÷ 面数，高为 E − 6。单面排版间距取 0。横卡在双面或 20 张排版时顺时针旋转 90°，旋转前交换可用宽高，按横卡 16∶9 或竖卡 9∶16 等比内接。9 张排版双面采用固定规格，旋转前横卡 47.8 × 27 mm，竖卡 27 × 47.8 mm。</p><p>点击「下载pdf」冻结本次排版与卡片快照，不受并发改名或删除影响。</p>", "<ul><li>未选卡面时禁用下载。宽、高为有限数且各不小于 0.0001 mm，留白不小于 0。双向容量均为 0 时提示超出 A4，隐藏页数并禁用下载，不回写尺寸。单面可用的模板切到双面后重新计算。</li><li>【假设】模板数值最多 4 位小数，留白上限 277 mm，单面须能放入 190 × 277 mm 或 277 × 190 mm。单面保存的留白不参与本次排版。</li><li>【假设】未登录返回 401，本校无权限返回 403，跨校或已删除返回 404。字段或尺寸错误返回 400，重名、超上限、版本冲突分别返回 409 和业务码 DUPLICATE、LIMIT、CONFLICT。请求体超过 4 KB 返回 413，非 JSON 写入返回 415，存储服务不可用返回 503。</li><li>【假设】模板刷新时发现当前版本已变更，解除选中并保留当前输入。冲突不得自动覆盖。列表失败可重试，允许继续临时排版。写入超过 12 秒或服务异常时先只读回查，核对目标与版本，未确认时保留输入并提示重试，禁止自动重复提交。</li></ul>", "<h3>模板模型与接口【假设】</h3><p>逻辑字段为 id、schoolId、creatorId、name、width、height、gap、version。尺寸对外用毫米，入库用万分之一毫米的整数。校内规范化名称设唯一约束。ID 不复用，删除后允许重建同名模板。</p><ul><li><code>GET /api/templates</code> 按校返回 templates 数组，每项含 id、name、width、height、gap、creator、mine、version。mine 由服务端计算。</li><li><code>POST /api/templates</code> 仅接收 name、width、height、gap。另存走同一接口。校内数量检查与插入在同一原子操作内完成。</li><li><code>PATCH /api/templates/{id}</code> 接收 version 加 name，或 version 加 width、height、gap。更新按学校、模板 ID、创建者、版本同时匹配，每次成功版本加一。</li><li><code>DELETE /api/templates/{id}</code> 接收 version，按相同条件执行删除。创建成功返回 201，更新和删除成功返回 200，均返回 id 和本校最新列表。异常返回 code 和 error。</li></ul><h3>导出与埋点【假设】</h3><p>服务端按学校、账号、卡组及查询快照校验包含或排除的卡片 ID。导出读取本次有效参数、卡面及勾选快照，不按模板 ID 再读参数。快照失效时要求重新勾选。</p><p>套用成功记录 template_apply。每次模板写操作完成记录 template_write，含操作类型、结果、错误码。生成结束记录 card_pdf_export，含排版、面数、张数、页数、耗时及结果。以操作 ID 去重，取消单列。导出成功指文件生成并发起下载。禁止记录图片、码值、模板名和登录凭证。</p>", "<p>【假设】正式服务从登录态校验当前校籍和操作权限，拒绝客户端指定学校或创建人。切校清空旧校缓存与选卡，丢弃迟到响应。模板共享不授予查看其他卡组的权限。创建人离校后本校仍可套用或另存，离校账号失去读写权限。正式系统通过离校交接流程将维护权移交指定在校账号并留审计记录。</p><p>在线原型使用虚构学校。演示一校设林老师、周老师，演示二校设陈老师。演示身份仅作用于模板库，浏览器凭证与所选角色共同标识创建人。不同浏览器可共享本校模板，清除浏览器数据后不再持有原创建人权限。演示站仅用于虚构数据，未接入真实校籍、核销及业务埋点。本地文件用浏览器存储演示同校关系。</p>", "<ol><li>林老师新建「标准卡」85.6 × 54 mm、留白 2 mm。另一浏览器的周老师刷新后可用，切换至陈老师不可见，陈老师可新建同名模板。</li><li>周老师选择仅反面再套用「标准卡」，仍为仅反面。改宽后直接下载，林老师的模板不变。另存后同校可见两个模板。周老师不能覆盖、改名或删除林老师的原件。</li><li>10 张标准卡双面展开宽 173.2 mm，竖向每页 4 组，生成 3 页。仅正面时横向每页 9 张，生成 2 页。</li><li>同样的 10 张卡双面留白调至 105.8 mm，可横排每页 3 组，共 4 页。调至 105.9 mm 提示超出 A4，下载禁用，单面宽高仍为 85.6 × 54 mm。</li><li>同一创建人用同一版本并发更新，只有一次成功，另一请求返回 409。并发同名新建只保留一条。跨校读写目标 ID 不泄露模板内容。</li><li>取消删除不变更数据。删除后同校刷新不可选，已输入的临时参数仍可下载。打开再关闭 PRD 不改变下载参数。</li></ol>"]}};
+ const headings=['背景与目标','用户与使用场景','需求范围','功能需求列表','核心流程与交互说明','异常场景与边界条件','数据口径与埋点需求','风险、依赖与限制','验收标准'];
+ const dialog=$('prdDialog'),nav=$('prdNav'),body=$('prdText');
+ let last=-1;
+ function track(){
+  if(!dialog.open)return;
+  const top=body.getBoundingClientRect().top;
+  let current=0;
+  body.querySelectorAll('section').forEach((el,i)=>{if(el.getBoundingClientRect().top<=top+48)current=i});
+  if(body.scrollHeight-body.clientHeight-body.scrollTop<3)current=headings.length-1;
+  if(current===last)return;
+  last=current;
+  Array.from(nav.children).forEach((link,i)=>{if(i===current)link.setAttribute('aria-current','location');else link.removeAttribute('aria-current')});
+  const link=nav.children[current];
+  if(nav.scrollWidth>nav.clientWidth)nav.scrollLeft=link.offsetLeft-nav.offsetLeft-12;
+  if(nav.scrollHeight>nav.clientHeight)nav.scrollTop=link.offsetTop-nav.offsetTop-58;
+ }
+ function show(key){
+  hideTemplateMenu();const doc=documents[key];
+  text('prdTitle',doc.title+' · 产品开发规则');
+  nav.replaceChildren();body.replaceChildren();last=-1;
+  const intro=document.createElement('p');intro.className='prd-lead';intro.textContent=doc.intro;body.append(intro);
+  headings.forEach((h,i)=>{
+   const section=document.createElement('section'),label=(i+1)+'. '+h;
+   section.id='prdPart'+i;
+   section.innerHTML='<h2>'+label+'</h2>'+doc.sections[i];
+   for(const table of section.querySelectorAll('table')){
+    const wrap=document.createElement('div');wrap.className='prd-grid';wrap.tabIndex=0;wrap.setAttribute('aria-label',h);
+    table.replaceWith(wrap);wrap.append(table);
+   }
+   body.append(section);
+   const link=document.createElement('button');link.type='button';link.textContent=label;
+   link.setAttribute('aria-controls',section.id);
+   link.onclick=()=>{body.scrollTop=i===0?0:section.getBoundingClientRect().top-body.getBoundingClientRect().top+body.scrollTop-18;track()};
+   nav.append(link);
+  });
+  dialog.showModal();body.scrollTop=0;nav.scrollTop=0;nav.scrollLeft=0;track();
+ }
+ const pages={list:'#cardList .detail-title',detail:'#cardDetail .detail-title',download:'#printDialog .detail-title',add:'#drawer .dhead'};
+ for(const [key,selector] of Object.entries(pages)){
+  const el=document.createElement('button');
+  el.className='prd-open';el.type='button';el.title='查看当前页面的产品开发规则';el.dataset.page=key;
+  el.setAttribute('aria-haspopup','dialog');el.setAttribute('aria-controls','prdDialog');
+  el.innerHTML='<svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 3h10l4 4v14H5zM14 3v5h5M9 12h6M9 16h4"/></svg>PRD';
+  el.onclick=()=>show(key);
+  document.querySelector(selector).insertBefore(el,key==='add'?$('closeDrawer'):null);
+ }
+ $('closePrd').onclick=()=>dialog.close();
+ body.addEventListener('scroll',track,{passive:true});
+ dialog.addEventListener('keydown',e=>{if(e.key==='Escape')e.stopPropagation()});
+ dialog.addEventListener('click',e=>{
+  if(e.target!==dialog)return;
+  const r=dialog.getBoundingClientRect();
+  if(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom)dialog.close();
+ });
+})();
+</script>
+</body>
+</html>
