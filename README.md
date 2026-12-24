@@ -2,11 +2,15 @@
 
 [在线演示](https://evaluation-scorecard-school.congcong-wu-3460.chatgpt.site/)　[GitHub Pages](https://jess-0411.github.io/evaluation-scorecard-demo/)
 
-进入积分卡详情，勾选卡片，再点「下载」和「自定义尺寸」。右上角的 PRD 展示当前页面的研发规则及验收标准。
+在积分卡详情勾选卡片并点击「下载」，可选择 4张排版、9张排版、20张排版、自定义尺寸或校内模板。右上角的 PRD 展示当前页面的研发规则及验收标准。
+
+## 预览与下载
+
+在「自定义尺寸」中输入宽高和留白，或在「校内模板」中套用已有规格。点击「成品预览」逐张检查卡面与二维码，点击「A4 排版预览」整页核对方向、裁切边界、留白和分页。切换视图将定位到当前卡所在页。整页预览与下载 PDF 使用同一套排版数据。
 
 ## 校内共享验证
 
-1. 选择演示一校的林老师，新建一份带名称的尺寸模板。
+1. 选择演示一校的林老师，在「自定义尺寸」点击「保存为校内模板」，填写名称后保存。
 2. 在另一个浏览器使用同一演示地址，选择演示一校的周老师。可套用、临时调整、另存，原模板的更新、改名和删除仅对创建者开放。
 3. 选择演示二校的陈老师，第一所学校的模板不可见。切换演示身份仅用于检查模板范围。
 
@@ -18,3 +22,4 @@
 - 在线演示使用 Worker 与 D1 存储模板。正式系统须将 `demoMember` 替换为登录态校籍和业务权限校验。演示角色选择器不用于生产授权。
 - 使用 Node.js 24 运行 `node --test backend/api.test.mjs`。使用 `node backend/build.mjs` 可在本机合成 Worker 入口，数据库绑定名为 `DB`。数据库建表脚本位于 `backend/drizzle/0000_school.sql`。
 - [积分卡管理](docs/list.md) · [积分卡详情](docs/detail.md) · [新增积分卡](docs/add.md) · [积分卡下载](docs/download.md)
+- 安装 Playwright、Chromium 及 pdf-lib 后运行 `node tests/preview.cjs`，核对单张和 A4 预览、横竖排版、末页数量与导出的 PDF。

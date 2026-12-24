@@ -375,7 +375,12 @@ body:has(dialog[open]){overflow:hidden}
 #printFields{flex:none;margin-bottom:16px}
 .download-options,.pdf-sides,.pdf-sides label,.layouts,.template-heading .link{display:flex;align-items:center}
 .download-options{justify-content:space-between;gap:13px;flex-wrap:wrap}
-.layouts{gap:10px}
+.layouts{gap:0}
+.layouts label+label{margin-left:-1px}
+.layouts label:focus-within,.layouts label:hover{z-index:2}
+.layouts label:has(input:checked){z-index:1}
+.layouts label:not(:first-child) span{border-top-left-radius:0;border-bottom-left-radius:0}
+.layouts label:not(:last-child) span{border-top-right-radius:0;border-bottom-right-radius:0}
 .layouts label{display:block;position:relative}
 .layouts label span{display:flex;align-items:center;justify-content:center;gap:8px;border:1px solid #d9dedc;background:white;color:#282e2c;min-width:102px;padding:0 15px;height:36px;border-radius:5px;white-space:nowrap;transition:background .12s,border-color .12s,color .12s}
 .layouts label:hover input:not(:disabled,:checked)+span{border-color:var(--brand);color:var(--deep)}
@@ -431,6 +436,11 @@ body:has(dialog[open]){overflow:hidden}
 #templateDraft .iconbtn{height:28px;width:28px}
 #templateDraft .iconbtn svg{width:16px}
 .dimension-settings{margin-top:18px;padding-top:16px;border-top:1px solid #ebefed}
+#printDialog:not(.school-mode) #templateDraft[hidden]~.dimension-settings{margin-top:0;padding-top:0;border:0}
+#detailPage #saveToSchool{background:#f6fdfa;color:#09785b;border-color:#9fdac7}
+#detailPage #saveToSchool:not(:disabled):hover{background:#e6f9f3;border-color:#0bae83}
+#saveToSchool .i{width:15px;height:15px}
+#libraryState{color:#6c7d76;text-align:center;font-size:13px;padding-top:10px}
 .dimensions{display:grid;align-items:end;grid-template-columns:minmax(0,1fr) 26px minmax(0,1fr);gap:14px 6px;margin-top:12px}
 .dimensions label,.size-label{display:block;min-width:0;font-size:13px;color:#47514f}
 .dimensions .numbox{margin-top:6px;border-radius:4px;gap:4px;font-size:12px;padding-right:9px}
@@ -469,6 +479,11 @@ body:has(dialog[open]){overflow:hidden}
 .proof{display:flex;flex-direction:column;container-type:inline-size}
 .proof-head{padding:10px 16px;min-height:49px;flex:none;gap:4px;flex-wrap:wrap}
 .proof-context{gap:12px;flex-wrap:wrap}
+#previewModes{display:inline-flex;align-items:center;flex:none;background:#f0f4f3;border-radius:6px;padding:3px;gap:2px}
+#previewModes button{height:27px;border-radius:4px;padding:0 12px;font-size:13px;color:#53635e}
+#previewModes button:hover{color:#008766}
+#previewModes button[aria-pressed=true]{background:white;color:#007b5c;box-shadow:0 1px 4px #102d2520;font-weight:600}
+.sheet-view #printMetrics{border:0;padding-left:0}
 #proofMeta,#printMetrics{font-size:12px;color:#687873;white-space:nowrap}
 #printMetrics{padding-left:12px;border-left:1px solid #dfe6e4;line-height:15px}
 .proof-pages{gap:3px;color:#52615d;font-size:13px;margin-left:auto}
@@ -514,12 +529,14 @@ body:has(dialog[open]){overflow:hidden}
 
 #printDialog>.foot{border-color:#e8eaec}
 #detailPage #makePdf{height:34px;min-width:83px}
-@container(max-width:475px){
+@container(max-width:605px){
  .proof-head{padding:8px 12px;min-height:43px}
  .proof-context{column-gap:7px}
  .proof-context h3{font-size:14px}
  #proofMeta,#printMetrics{font-size:11px}
- #printDialog.custom .proof-head{display:grid;grid-template-columns:1fr auto;gap:1px 8px}
+ #printDialog.custom .proof-head{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:5px 4px}
+ #printDialog.custom #previewModes{grid-area:1 / 1;justify-self:start}
+ #previewModes button{padding-inline:8px}
  #printDialog.custom .proof-context{display:contents}
  #printDialog.custom .proof-pages{grid-area:1 / 2}
  #printDialog.custom #proofMeta{grid-area:2 / 1}
@@ -528,6 +545,10 @@ body:has(dialog[open]){overflow:hidden}
  #zoom{bottom:8px;right:8px}
 }
 @container(max-width:340px){
+ #previewModes button{font-size:12px;padding-inline:5px}
+ .proof-pages{gap:0}
+ #proofNumber{min-width:45px;font-size:12px}
+ .proof-pages .iconbtn{width:23px}
  #printDialog:not(.custom) #proofMeta{display:none}
 }
 @media(min-height:890px){#templateList{max-height:272px}}
@@ -557,7 +578,6 @@ body:has(dialog[open]){overflow:hidden}
  #templateList{max-height:118px}
 }
 @media(max-width:1090px){
- .layouts{gap:7px}
  .layouts label span{padding-inline:10px;min-width:0}
  .pdf-sides{gap:12px}
  .print-workarea{gap:12px}
@@ -592,7 +612,7 @@ body:has(dialog[open]){overflow:hidden}
  #exportState{font-size:12px}
 }
 @media(max-width:550px){
- .layouts{width:100%;display:grid;grid-template-columns:1fr 1fr 1.1fr 1.25fr;gap:5px}
+ .layouts{width:100%;display:grid;grid-template-columns:1fr 1fr 1.09fr 1.25fr 1.08fr}
  .layouts label span{height:34px;font-size:13px;padding-inline:2px}
  .layouts .grid-icon,.layouts .i{display:none}
  .pdf-sides{gap:16px}
@@ -607,6 +627,17 @@ body:has(dialog[open]){overflow:hidden}
  #detailPage:has(#printDialog:not([hidden]))~#toast{bottom:65px}
 }
 @media(max-width:400px){#printCount{flex-basis:100%}}
+@media(max-width:760px){
+ #printDialog.custom.sheet-view .proof{min-height:clamp(375px,60dvh,680px)}
+}
+#printDialog.custom.sheet-view #proofScroll{padding:15px 16px 48px}
+#printDialog.custom.sheet-view #pageMount{outline:1px solid #e1e6e4;box-shadow:0 3px 14px #132d221a}
+@container(max-width:285px){
+ #printDialog.custom .proof-head{display:flex;gap:4px}
+ #printDialog.custom #previewModes{flex:1 0 100%;justify-content:space-evenly}
+ #previewModes button{flex:1}
+ #printDialog.custom #proofMeta{display:none}
+}
 @media(max-width:345px){
  .layouts label span{font-size:12px}
  #printBody{padding-inline:9px}
@@ -832,6 +863,7 @@ body:has(#prdDialog[open]){overflow:hidden}
      <label><input type="radio" id="layout9" name="layout" value="9" checked><span><i class="grid-icon grid-nine" aria-hidden="true"></i>9张排版</span></label>
      <label><input type="radio" id="layout20" name="layout" value="20"><span><i class="grid-icon grid-twenty" aria-hidden="true"></i>20张排版</span></label>
      <label><input type="radio" id="layoutCustom" name="layout" value="custom"><span><svg class="i" aria-hidden="true" viewBox="0 0 24 24"><path d="m3 16 13-13 5 5-13 13zM13 6l3 3m-6 0 2 2m-5 1 3 3"/></svg>自定义尺寸</span></label>
+     <label><input type="radio" id="layoutSchool" name="layout" value="school"><span><svg class="i" aria-hidden="true" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 10h18M10 10v10"/></svg>校内模板</span></label>
     </div>
     <div class="pdf-sides" role="group" aria-label="下载选项">
      <span>下载选项</span>
@@ -843,13 +875,14 @@ body:has(#prdDialog[open]){overflow:hidden}
   <div class="print-workarea">
    <fieldset id="sizeConfig" aria-label="自定义尺寸设置" hidden>
     <div class="size-stack">
-     <div id="templateLibrary">
+     <div id="templateLibrary" hidden>
       <div class="between template-heading">
-       <h2>校内共享模板<span id="templateCount"></span></h2>
+       <h2>校内模板<span id="templateCount"></span></h2>
        <button type="button" id="syncSchool" class="iconbtn" title="刷新校内模板" aria-label="刷新校内模板"><svg class="i" aria-hidden="true" viewBox="0 0 24 24"><path d="M20 10a8 8 0 1 0-1.2 6M20 4v6h-6"/></svg></button>
        <button type="button" class="link" id="newTemplate"><svg class="i" aria-hidden="true"><use href="#ic-plus"/></svg>新建模板</button>
       </div>
       <div id="templateList" aria-label="校内共享模板列表"></div>
+      <div id="libraryState" role="status" hidden></div>
      </div>
      <div id="templateDraft" hidden>
       <div class="between template-heading">
@@ -875,6 +908,9 @@ body:has(#prdDialog[open]){overflow:hidden}
      </div>
      <span id="openDimensions"></span>
     </div>
+     <div class="size-actions" id="customActions" hidden>
+      <button type="button" class="btn" id="saveToSchool"><svg class="i" aria-hidden="true"><use href="#ic-plus"/></svg>保存为校内模板</button>
+     </div>
      <div class="size-actions" id="templateActions" hidden>
       <button type="button" class="btn" id="saveAsTemplate">另存为新模板</button>
       <button type="button" class="btn" id="updateTemplate">更新原模板</button>
@@ -887,10 +923,15 @@ body:has(#prdDialog[open]){overflow:hidden}
     </div>
    </div>
    </fieldset>
-  <section class="proof" aria-labelledby="proofTitle">
+  <section class="proof" aria-label="积分卡预览">
    <div class="proof-head between">
     <div class="row proof-context">
-     <h3 id="proofTitle">排版预览</h3><span id="proofMeta"></span>
+     <h3 id="proofTitle">排版预览</h3>
+     <div id="previewModes" role="group" aria-label="预览方式" hidden>
+      <button type="button" id="previewCard" aria-pressed="true" aria-controls="proofPage">成品预览</button>
+      <button type="button" id="previewA4" aria-pressed="false" aria-controls="proofPage">A4 排版预览</button>
+     </div>
+     <span id="proofMeta"></span>
      <span id="printMetrics" hidden><span id="a4Result"></span> · <span id="capacity"></span></span>
     </div>
     <div class="row proof-pages">
@@ -1339,8 +1380,8 @@ function sheetOps(plan,index){
  }
  return ops;
 }
-function proofModel(p,index){
- if(!p.custom)return {width:p.paperW,height:p.paperH,ops:sheetOps(p,index)};
+function proofModel(p,index,asPage=!p.custom){
+ if(asPage)return {width:p.paperW,height:p.paperH,ops:sheetOps(p,index)};
  const {batch,code}=sampleAt(p.selection,index),group=p.layouts.get(batch),ops=[];
  drawGroup(p,batch,code,0,0,ops,false);
  return {width:group.unitW,height:group.unitH,ops};
@@ -1776,13 +1817,16 @@ function printSelection(){
 }
 
 
-// Fixed modes page through sheets. Custom mode pages through individual cards.
+// In either dimensions view keep a card index, even while displaying the containing sheet.
 const printDlg=$('printDialog'),proof=$('proofPage'),scrollProof=$('proofScroll');
 const dims=[$('cardWidth'),$('cardHeight')],zoomSteps=[1,1.5,2,3,4];
 const sideChecks=[$('sideFront'),$('sideBack')];
 const foldInput=$('foldGap');
 const displayMM=n=>String(Number(n.toPrecision(12)));
 let selection=null,job=null,proofIndex=0,zoomIndex=0,drawSeq=0,frame=0,exportJob=null;
+let previewSheet=false;
+function flexibleLayout(){return $('layoutCustom').checked||$('layoutSchool').checked}
+function proofPosition(p){return p.custom&&previewSheet?Math.floor(proofIndex/p.capacity):proofIndex}
 const decoded=new Map();
 function showExportState(s,kind=''){text('exportState',s);$('exportState').className=kind}
 function loadSheetPhoto(face){
@@ -1812,11 +1856,12 @@ async function paintProof(key){
   const boxW=scrollProof.clientWidth-parseFloat(css.paddingLeft)-parseFloat(css.paddingRight);
   const boxH=scrollProof.clientHeight-parseFloat(css.paddingTop)-parseFloat(css.paddingBottom);
   if(boxW<=0||boxH<=0)return;
-  const {width,height,ops}=proofModel(p,proofIndex);
-  const paired=p.custom&&p.both;
+  const cardView=p.custom&&!previewSheet,index=proofPosition(p);
+  const {width,height,ops}=proofModel(p,index,!cardView);
+  const paired=cardView&&p.both;
   // Allow room for the gutter in the working view. PDF dimensions come directly from the layout.
   const viewWidth=paired?Math.max(width,Math.min(widestArea(height),p.w*2.24)):width;
-  const fit=Math.min(boxW/viewWidth,boxH/height)*(p.custom?1:zoomSteps[zoomIndex]);
+  const fit=Math.min(boxW/viewWidth,boxH/height)*(cardView?1:zoomSteps[zoomIndex]);
   const scale=Math.min(4800/Math.max(width,height),fit*Math.max(2,devicePixelRatio));
   const images=new Map();
   for(const op of ops)if(op.kind==='image')images.set(op.face,null);
@@ -1832,6 +1877,7 @@ async function paintProof(key){
   for(const op of ops){
    const x=op.x*scale,y=op.y*scale;
    if(op.kind==='line'){
+    ctx.setLineDash(op.dashed?[1.2*scale,1.2*scale]:[]);
     const g=Math.round(255*op.gray);
     ctx.strokeStyle='rgb('+g+','+g+','+g+')';ctx.lineWidth=Math.max(.85,op.weight*scale);
     ctx.beginPath();ctx.moveTo(x,y);ctx.lineTo(op.x2*scale,op.y2*scale);ctx.stroke();continue;
@@ -1843,7 +1889,7 @@ async function paintProof(key){
    else paintMatrix(ctx,op.matrix,0,0,Math.max(1,Math.round(op.w*scale)));
    ctx.restore();
   }
-  proof.setAttribute('aria-label',(p.custom?'第 '+(proofIndex+1)+' 张成品':'A4 第 '+(proofIndex+1)+' 页')+'，'+(p.both?'左侧正面，右侧反面':names[p.sides[0]])+(paired?'，中间留白 '+displayMM(p.foldGap)+' mm':''));
+  proof.setAttribute('aria-label',(cardView?'第 '+(index+1)+' 张成品':'A4 第 '+(index+1)+' 页')+'，'+(p.both?'左侧正面，右侧反面':names[p.sides[0]])+(paired?'，中间留白 '+displayMM(p.foldGap)+' mm':''));
   $('pageMount').hidden=false;proof.hidden=false;$('proofEmpty').hidden=true;
   $('foldLine').hidden=!paired;
   $('gapBand').hidden=$('gapKey').hidden=!paired||p.foldGap===0;
@@ -1852,7 +1898,7 @@ async function paintProof(key){
    $('faceCaption').style.setProperty('--face-share',100*p.w/width+'%');
    text('gapValue','中间留白 '+displayMM(p.foldGap)+' mm');
   }
-  $('faceCaption').hidden=!p.custom||(paired?cssW*p.w/width:cssW)<36;
+  $('faceCaption').hidden=!cardView||(paired?cssW*p.w/width:cssW)<36;
   Array.from($('faceCaption').children).forEach((el,i)=>el.hidden=!p.sides.includes(i));
   scrollProof.scrollLeft=zoomIndex?cx*scrollProof.scrollWidth-scrollProof.clientWidth/2:0;
   scrollProof.scrollTop=zoomIndex?cy*scrollProof.scrollHeight-scrollProof.clientHeight/2:0;
@@ -1863,25 +1909,43 @@ async function paintProof(key){
  }
 }
 function updateProofTools(){
- const custom=$('layoutCustom').checked,n=job?(custom?selection.count:job.pages):0;
- $('zoom').hidden=custom||!job;
+ const flexible=flexibleLayout(),cardView=flexible&&!previewSheet;
+ const n=job?(cardView?selection.count:job.pages):0,index=job?proofPosition(job):0;
+ printDlg.classList.toggle('sheet-view',flexible&&previewSheet);
+ $('previewModes').hidden=!flexible;$('proofTitle').hidden=flexible;
+ $('previewCard').setAttribute('aria-pressed',String(!previewSheet));
+ $('previewA4').setAttribute('aria-pressed',String(previewSheet));
+ $('zoom').hidden=cardView||!job;
  $('zoomLess').disabled=!job||!zoomIndex;
  $('zoomMore').disabled=!job||zoomIndex>=zoomSteps.length-1;
  text('zoomFit',zoomIndex?zoomSteps[zoomIndex]+' 倍':'适应窗口');
- $('proofPrev').disabled=!job||proofIndex===0;$('proofNext').disabled=!job||proofIndex>=n-1;
- $('proofPrev').setAttribute('aria-label',custom?'上一张':'上一页');
- $('proofNext').setAttribute('aria-label',custom?'下一张':'下一页');
- text('proofNumber',job?(proofIndex+1)+' / '+n+(custom?' 张':' 页'):'—');
- text('proofTitle',custom?'成品预览':'排版预览');
- text('proofMeta',job?(custom?sampleAt(selection,proofIndex).code:'A4 · 每页 '+job.capacity+' 张'):'');
+ $('proofPrev').disabled=!job||index===0;$('proofNext').disabled=!job||index>=n-1;
+ $('proofPrev').setAttribute('aria-label',cardView?'上一张':'上一页');
+ $('proofNext').setAttribute('aria-label',cardView?'下一张':'下一页');
+ text('proofNumber',job?(index+1)+' / '+n+(cardView?' 张':' 页'):'—');
+ text('proofTitle',cardView?'成品预览':flexible?'A4 排版预览':'排版预览');
+ $('proofMeta').hidden=flexible&&previewSheet;
+ text('proofMeta',job?(cardView?sampleAt(selection,proofIndex).code:flexible?'':'A4 · 每页 '+job.capacity+' 张'):'');
  refreshProof();
 }
+function choosePreview(sheet){
+ if(!flexibleLayout()||previewSheet===sheet)return;
+ previewSheet=sheet;zoomIndex=0;updateProofTools();
+}
+$('previewCard').onclick=()=>choosePreview(false);
+$('previewA4').onclick=()=>choosePreview(true);
 function changeZoom(step){zoomIndex=clamp(step,0,zoomSteps.length-1);updateProofTools()}
 $('zoomLess').onclick=()=>changeZoom(zoomIndex-1);
 $('zoomMore').onclick=()=>changeZoom(zoomIndex+1);
 $('zoomFit').onclick=()=>changeZoom(0);
-$('proofPrev').onclick=()=>{proofIndex--;updateProofTools()};
-$('proofNext').onclick=()=>{proofIndex++;updateProofTools()};
+function moveProof(step){
+ if(!job)return;
+ if(job.custom&&previewSheet)proofIndex=clamp(proofPosition(job)+step,0,job.pages-1)*job.capacity;
+ else proofIndex=clamp(proofIndex+step,0,(job.custom?selection.count:job.pages)-1);
+ updateProofTools();
+}
+$('proofPrev').onclick=()=>moveProof(-1);
+$('proofNext').onclick=()=>moveProof(1);
 new ResizeObserver(refreshProof).observe(scrollProof);
 function recalc(){
  if(printDlg.hidden||exportJob)return;
@@ -1890,10 +1954,11 @@ function recalc(){
  if(both&&$('layout20').checked)$('layout9').checked=true;
  $('layout20').disabled=both;
  $('layout20').parentElement.title=both?'同时选择正反面时，20 张排版不可用':'';
- const mode=printDlg.querySelector('input[name=layout]:checked').value,custom=mode==='custom';
- if(!custom||!job?.custom)proofIndex=0;
+ const custom=flexibleLayout(),mode=custom?'custom':printDlg.querySelector('input[name=layout]:checked').value;
+ if(!custom||!printDlg.classList.contains('custom'))proofIndex=0;
  zoomIndex=0;
  printDlg.classList.toggle('custom',custom);
+ printDlg.classList.toggle('school-mode',$('layoutSchool').checked);
  $('sizeConfig').hidden=!custom;
  const editableGap=custom&&both;
  printDlg.classList.toggle('paired',editableGap);
@@ -1942,7 +2007,11 @@ function recalc(){
  updateProofTools();
 }
 [...dims,foldInput].forEach(el=>el.addEventListener('input',recalc));
-[...sideChecks,...printDlg.querySelectorAll('input[name=layout]')].forEach(el=>el.addEventListener('change',recalc));
+sideChecks.forEach(el=>el.addEventListener('change',recalc));
+printDlg.querySelectorAll('input[name=layout]').forEach(el=>el.addEventListener('change',()=>{
+ switchSizePanel();recalc();
+ if($('layoutSchool').checked&&!templateDraft)readTemplates();
+}));
 $('swapSize').onclick=()=>{[dims[0].value,dims[1].value]=[dims[1].value,dims[0].value];recalc()};
 const downloadHash='#card-download',listTitle=document.title;
 let beforeDownloadY=0,returnToList=false;
@@ -1961,7 +2030,7 @@ function openDownload(push){
  dims[0].value=vertical?'54':'85.6';dims[1].value=vertical?'85.6':'54';
  foldInput.value=foldInput.defaultValue;
  $('layout9').checked=true;$('layout20').disabled=false;sideChecks[0].checked=true;sideChecks[1].checked=false;
- proofIndex=zoomIndex=0;
+ proofIndex=zoomIndex=0;previewSheet=false;
  resetTemplatePanel();
  $('printBody').scrollTop=0;recalc();
  $('printTitle').focus({preventScroll:true});
@@ -2022,7 +2091,7 @@ document.addEventListener('keydown',e=>{
  e.preventDefault();
  if(!$('templateMenu').hidden){hideTemplateMenu(true);return}
  if(exportJob){abortExport();return}
- if(templateDraft&&$('layoutCustom').checked){cancelTemplateDraft();return}
+ if(templateDraft&&flexibleLayout()){cancelTemplateDraft();return}
  returnFromDownload();
 });
 async function downloadPrint(){
@@ -2054,6 +2123,25 @@ const schoolApi=(location.hostname==='jess-0411.github.io'?'https://evaluation-s
 const templateBox=$('templateList'),templateMenu=$('templateMenu'),templatePrompt=$('templatePrompt');
 let templates=[],activeTemplateId=null,templateDraft=null,initialSize=null,menuAnchor=null,managedId=null;
 let promptMode='',viewRecord=null,promptRecord=null,requestSerial=0,saving=false,refreshing=false,syncReady=false;
+let sizePanel='custom',panelInputs={};
+function capturePanel(){
+ return {values:[dims[0].value,dims[1].value,foldInput.value],draft:templateDraft,name:$('templateName').value,title:$('draftTitle').textContent};
+}
+function switchSizePanel(){
+ if(!flexibleLayout())return;
+ const next=$('layoutSchool').checked?'school':'custom';
+ if(next===sizePanel)return;
+ panelInputs[sizePanel]=capturePanel();
+ const saved=panelInputs[next];
+ sizePanel=next;
+ if(saved)[dims[0].value,dims[1].value,foldInput.value]=saved.values;
+ else if(next==='custom')setSize(initialSize);
+ templateDraft=saved?.draft||null;
+ $('templateName').value=saved?.name||'';
+ text('draftTitle',saved?.title||'新建模板');
+ clearFieldError('templateName','templateError');text('templateSaveError','');showSyncIssue('');
+ $('sizeConfig').querySelector('.size-stack').scrollTop=0;
+}
 function profile(){return schoolProfiles[demoSelector.value]}
 function localSchoolKey(){return 'scorecard.school.v2.'+profile().school}
 function demoCredential(){
@@ -2069,7 +2157,7 @@ function validSize(s){
  return [s.width,s.height].every(n=>Number.isFinite(n)&&n>=.0001)&&Number.isFinite(s.gap)&&s.gap>=0;
 }
 function equalSize(a,b){return a.width===b.width&&a.height===b.height&&a.gap===b.gap}
-function viewBase(){return viewRecord||initialSize}
+function viewBase(){return sizePanel==='school'&&viewRecord||initialSize}
 function schoolError(message,code){return Object.assign(new Error(message),{code})}
 function localTemplateRequest(method,id,data){
  const key=localSchoolKey(),who=demoSelector.value;
@@ -2110,6 +2198,9 @@ async function templateRequest(method='GET',id='',data){
  return result;
 }
 function syncControls(){
+ const empty=templates.length===0;
+ $('libraryState').hidden=!empty||(!refreshing&&!syncReady);
+ text('libraryState',empty?(refreshing?'正在加载…':'暂无校内模板'):'');
  $('syncSchool').disabled=refreshing||saving;
  $('newTemplate').disabled=!syncReady||saving;
  demoSelector.disabled=saving||!!exportJob||Boolean(templateDraft);
@@ -2192,6 +2283,7 @@ async function commitTemplates(method,record,data,errId){
 }
 function resetTemplatePanel(){
  ++requestSerial;templates=[];syncReady=saving=refreshing=false;
+ sizePanel=$('layoutSchool').checked?'school':'custom';panelInputs={};
  templateDraft=null;activeTemplateId=null;viewRecord=null;initialSize=formSize();
  clearFieldError('templateName','templateError');
  text('templateSaveError','');showSyncIssue('');
@@ -2201,24 +2293,33 @@ function resetTemplatePanel(){
 }
 function refreshTemplateActions(custom){
  if(!custom)return;
- const active=activeTemplate(),draft=Boolean(templateDraft);
+ const library=sizePanel==='school',active=library?activeTemplate():null,draft=Boolean(templateDraft);
  const dirty=!equalSize(formSize(),viewBase());
- $('templateLibrary').hidden=draft;$('templateDraft').hidden=!draft;
+ $('templateLibrary').hidden=draft||!library;$('templateDraft').hidden=!draft;
+ $('customActions').hidden=draft||library;
+ $('saveToSchool').disabled=!job||saving;
+ $('schoolSyncError').hidden=!library&&!draft;
+ text('cancelTemplate',library?'返回模板':'取消');
  $('draftActions').hidden=!draft;$('templateActions').hidden=draft||!active;
  $('restoreSize').hidden=!dirty;
  $('updateTemplate').hidden=!active?.mine;
  $('updateTemplate').disabled=!dirty||!job||!syncReady||saving;
- $('saveTemplate').disabled=!job||!syncReady||saving;
+ $('saveTemplate').disabled=!job||refreshing||saving;
  syncControls();
 }
 $('syncSchool').onclick=()=>readTemplates();
-$('layoutCustom').addEventListener('change',()=>{if(!templateDraft)readTemplates()});
 demoSelector.addEventListener('change',()=>{
  if(saving||templateDraft)return;
- setSize(initialSize);resetTemplatePanel();recalc();if($('layoutCustom').checked)readTemplates();
+ const manual=sizePanel==='custom'?capturePanel():panelInputs.custom;
+ setSize(initialSize);resetTemplatePanel();
+ if(manual&&!manual.draft){
+  if(sizePanel==='custom')[dims[0].value,dims[1].value,foldInput.value]=manual.values;
+  else panelInputs.custom=manual;
+ }
+ recalc();if($('layoutSchool').checked)readTemplates();
 });
 function syncIfOpen(){
- if(!printDlg.hidden&&$('layoutCustom').checked&&!saving&&!refreshing&&!templateDraft&&!exportJob&&!menuAnchor&&!document.querySelector('dialog[open]')&&document.visibilityState==='visible')readTemplates();
+ if(!printDlg.hidden&&$('layoutSchool').checked&&!saving&&!refreshing&&!templateDraft&&!exportJob&&!menuAnchor&&!document.querySelector('dialog[open]')&&document.visibilityState==='visible')readTemplates();
 }
 window.addEventListener('storage',e=>{if(localMode&&e.key===localSchoolKey())syncIfOpen()});
 window.addEventListener('focus',syncIfOpen);
@@ -2290,24 +2391,29 @@ function templateNameValue(field,err,ignoreId){
  clearFieldError(field,err);return name;
 }
 function beginTemplateDraft(copy){
- if(saving||!syncReady)return;
+ if(saving||exportJob)return;
  hideTemplateMenu();text('templateSaveError','');showSyncIssue('');
  templateDraft={before:[dims[0].value,dims[1].value,foldInput.value]};
- text('draftTitle',copy?'另存为新模板':'新建模板');
+ text('draftTitle',copy?'另存为新模板':sizePanel==='custom'?'保存为校内模板':'新建模板');
  $('templateName').value='';
  clearFieldError('templateName','templateError');
  recalc();
  $('sizeConfig').querySelector('.size-stack').scrollTop=0;
  $('templateName').focus();
+ if(!syncReady&&!refreshing)readTemplates();
 }
 function cancelTemplateDraft(){
  if(!templateDraft||saving)return;text('templateSaveError','');
  [dims[0].value,dims[1].value,foldInput.value]=templateDraft.before;
  templateDraft=null;clearFieldError('templateName','templateError');
- recalc();focusActiveTemplate();
+ recalc();if(sizePanel==='custom')$('saveToSchool').focus();else focusActiveTemplate();
 }
 async function saveSize(update){
- if(saving||!syncReady)return;
+ if(saving||refreshing||!flexibleLayout()||(!update&&!templateDraft))return;
+ if(!syncReady){
+  const draft=templateDraft;await readTemplates();
+  if(!syncReady||draft!==templateDraft||!flexibleLayout()||printDlg.hidden)return;
+ }
  if(!job||exportJob)return;
  const active=activeTemplate();
  if(update&&!active?.mine)return;
@@ -2323,10 +2429,16 @@ async function saveSize(update){
  }
  const result=await commitTemplates(update?'PATCH':'POST',update?viewRecord:null,update?{version:viewRecord.version,...size}:{name,...size},'templateSaveError');
  if(!result)return;
+ if(sizePanel==='custom'){
+  templateDraft=null;
+  panelInputs.custom=capturePanel();
+  sizePanel='school';$('layoutSchool').checked=true;
+ }
  selectTemplate(result.id,true);
  toast(update?'已更新校内模板':'已保存为校内模板');
 }
 $('newTemplate').onclick=()=>beginTemplateDraft(false);
+$('saveToSchool').onclick=()=>beginTemplateDraft(false);
 $('saveAsTemplate').onclick=()=>beginTemplateDraft(true);
 $('cancelTemplate').onclick=$('discardTemplate').onclick=cancelTemplateDraft;
 $('templateName').oninput=()=>clearFieldError('templateName','templateError');
@@ -2529,7 +2641,7 @@ document.addEventListener('keydown',e=>{
 renderRows();
 // Editorial content is compiled into the offline file. No application data is interpreted as markup.
 (function setupProductRules(){
- const documents={"list": {"title": "积分卡管理", "intro": "按积分卡名称查看所属卡片总数，并进入对应详情。", "sections": ["<p>学校按评价场景管理多套积分卡，同一套卡可分批新增。列表以卡组为一行，汇总该组所有批次的卡片数量，提供唯一的详情入口。</p>", "<ul><li>校内评价负责人核对卡组名称、使用场景、关联评价类型及卡片数量。</li><li>有查看权限的教师进入目标卡组，核对具体卡片并按操作权限办理新增或下载。</li></ul>", "<h3>In Scope</h3><p>积分资产菜单、卡组列表、数量汇总、详情跳转和当前页 PRD。</p><h3>Out of Scope</h3><p>本页不创建或编辑卡组，不提供批量制卡、选卡或模板维护。校内共享尺寸模板在下载子页维护。</p>", "<table><thead><tr><th>功能模块</th><th>功能点</th><th>需求描述</th><th>优先级（P0 / P1 / P2）</th><th>备注说明</th></tr></thead><tbody><tr><td>导航</td><td>进入列表</td><td>展开「积分资产」并点击「积分卡管理」，显示卡组列表。</td><td>P0</td><td>从详情返回时定位列表标题。</td></tr><tr><td>卡组列表</td><td>展示信息</td><td>按卡组展示积分卡名称、使用场景、关联评价类型、积分卡数量及操作列。</td><td>P0</td><td>名称用于展示，卡组 ID 用于定位。</td></tr><tr><td>数量汇总</td><td>同步总数</td><td>汇总该组已创建的卡片，包含已使用和未使用的卡片，空组显示 0。</td><td>P0</td><td>统计单位为张。</td></tr><tr><td>操作</td><td>查看详情</td><td>点击当前行「详情」，打开该行所属卡组。</td><td>P0</td><td>空组可进入详情。</td></tr><tr><td>操作</td><td>查看规则</td><td>点击右上角「PRD」打开当前页规则，关闭后回到原视图。</td><td>P1</td><td>保留页面状态。</td></tr></tbody></table>", "<ol><li>从详情页点击左上角返回按钮，或从左侧菜单进入「积分卡管理」。</li><li>根据名称、使用场景和关联评价类型定位目标行，点击「详情」。</li><li>在详情页新增一批卡后返回，当前卡组数量增加对应张数。详情页筛选、勾选和下载均不改变该列。</li></ol>", "<ul><li>已有卡组但未创建卡片时保留该行及详情入口。</li><li>【假设】无可查看的卡组时显示「暂无数据」。请求失败时显示加载失败和重试入口，不将失败结果写入数量字段。</li><li>【假设】进入详情时重新校验当前学校和查看权限。卡组不存在或属于其他学校时统一返回 404 并刷新列表，缺少本校查看权限时返回 403。</li></ul>", "<p>卡组数量指所属卡片按唯一卡 ID 去重后的总张数。一张卡的正反面、重复下载和多次使用均只计一张。</p><p>【假设】<code>GET /api/scorecard-groups</code> 由服务端从已验证的会话取得学校及授权范围。每行返回 groupId、name、scene、evaluationType、cardCount，按创建时间和 groupId 降序排列。</p><p>【假设】列表加载完成记录 <code>card_group_view</code> 与可见卡组数。点击详情记录 <code>card_group_open</code> 与目标 groupId。埋点不采集卡图和二维码内容。</p>", "<p>【假设】汇总及详情使用相同的校属和卡组条件。按学校及卡组隔离缓存，新增事务提交后刷新对应汇总。学校切换时清除上一学校的列表、选卡及详情状态。</p><p>原型以单个演示卡组展示页面关系。刷新页面会恢复初始卡片数据。</p>", "<ol><li>进入列表，演示卡组「德育积分卡26112501」初始显示 20 张。点击「详情」后名称与总数一致。</li><li>在详情筛选部分卡片后返回，列表仍显示 20 张。成功新增 3 张后返回，显示 23 张。</li><li>打开并关闭 PRD，当前列表及数量保持不变。</li><li>【假设】为两个学校建立同名卡组，各校仅能查看本校卡组。直接请求其他学校的卡组 ID 不返回名称或数量。</li></ol>"]}, "detail": {"title": "积分卡详情", "intro": "查看卡组信息、筛选卡片、跨页勾选，并进入新增抽屉或下载子页。", "sections": ["<p>同一卡组包含多批不同面值、版式和二维码布局的积分卡。教师需要按卡号或使用记录定位卡片，核对卡面后将指定卡片按列表顺序交给下载页。卡组总量、查询结果和勾选数量分别计算。</p>", "<ul><li>评价负责人核对卡组总量及使用情况，通过「新增」补充卡片。</li><li>教师按积分价值筛选并跨页选择，逐张检查正反面后下载所选卡片。</li><li>【假设】查看、制卡、下载按当前学校单独授权。服务端逐项校验，前端隐藏无权执行的操作。</li></ul>", "<h3>In Scope</h3><p>卡组摘要、条件查询、分页、选择、单卡预览、新增入口、下载子页及返回状态。</p><h3>Out of Scope</h3><p>本页不处理扫码核销、积分入账和模板编辑。尺寸模板在下载子页按学校共享，选卡结果不随模板共享。</p>", "<table><thead><tr><th>功能模块</th><th>功能点</th><th>需求描述</th><th>优先级（P0 / P1 / P2）</th><th>备注说明</th></tr></thead><tbody><tr><td>卡组信息</td><td>查看摘要</td><td>展示名称、场景、关联评价类型、总张数、已使用数、未使用数、创建人和创建时间。</td><td>P0</td><td>不受明细筛选影响。</td></tr><tr><td>查询</td><td>组合筛选</td><td>卡 ID 去首尾空白并转大写后作前缀匹配，积分价值按数值相等匹配。非空条件取交集。</td><td>P0</td><td>支持最新使用人和使用日期。</td></tr><tr><td>明细</td><td>分页展示</td><td>每页 10 张，展示序号、卡 ID、积分价值、状态、使用次数、最新使用时间及人员、部门或班级、操作。</td><td>P0</td><td>序号按查询结果连续编号。</td></tr><tr><td>选择</td><td>跨页勾选</td><td>支持逐张、本页全选、全部匹配、排除单张及清空。表头勾选状态仅根据当前页计算。</td><td>P0</td><td>选择数单独显示。</td></tr><tr><td>预览</td><td>核对卡面</td><td>从该卡默认展示面打开，允许切换正反面。仅在二维码放置面按保存布局叠加该卡二维码。</td><td>P0</td><td>关闭预览保留选择。</td></tr><tr><td>新增</td><td>批量新增</td><td>点击「新增」打开右侧抽屉，成功后新批次置顶，重置筛选与勾选并返回第 1 页。</td><td>P0</td><td>取消不改明细。</td></tr><tr><td>下载</td><td>传递选卡</td><td>选中至少一张后启用「下载」。点击进入下载子页，按当前查询结果顺序传入所选卡片。</td><td>P0</td><td>按钮文案固定为「下载」。</td></tr></tbody></table>", "<ol><li>核对摘要，填写筛选条件，点击「查询」回到第 1 页。点击「重置」清空条件并展示全部卡片。两项操作均清除已选记录。</li><li>勾选当前页部分卡片时表头呈半选。匹配结果超过 10 张且已选数量介于 1 与匹配数减 1 之间时，可选择全部匹配记录。翻页保留已选项。</li><li>点击「预览」核对单卡。点击「下载」进入独立子页，取消下载或从子页返回详情时恢复筛选、页码、勾选及滚动位置。</li><li>【假设】最新使用人按去除首尾空白的姓名子串匹配。按学校时区处理日期，包含起始日和结束日，单边为空则该端不设限。无使用记录的卡不命中使用人或日期条件。</li></ol>", "<ul><li>卡组无卡时显示「暂无数据」，有卡且查询未命中时显示「没有符合条件的积分卡」。空结果隐藏分页，禁用表头勾选及下载。</li><li>开始日期不得晚于结束日期。未使用卡的使用次数为 0，使用人、时间及部门或班级显示「—」。</li><li>【假设】当选卡快照失效、卡片被移除或权限收回时阻止整批导出，提示重新查询并选择。禁止跳过无效卡片后继续导出。</li></ul>", "<p>总张数按卡 ID 去重。已使用数按使用次数大于 0 的卡片计数，未使用数等于总张数减已使用数。匹配数为全部命中记录数。逐张模式按已选 ID 去重计数，全选模式按匹配数减排除数计数。</p><p>【假设】<code>GET /api/scorecard-groups/{groupId}/cards</code> 返回摘要、匹配数、当前页明细与查询快照标识。快照绑定学校、用户、卡组、筛选及排序。按批次创建时间降序、批次 ID 降序、批内序号升序固定顺序。下载传入快照标识、选择模式及包含或排除的卡 ID。</p><p>【假设】查询完成记录 <code>card_search</code> 与匹配数，进入下载页记录 <code>card_download_open</code> 与勾选模式、勾选数。仅记录筛选项类别，不记录姓名、卡号、卡面或码值。</p>", "<p>【假设】卡 ID 是跨页选择和导出的稳定标识，禁止以表格序号作为业务主键。列表、预览及下载均校验校属和卡组归属。切换学校时清空查询快照和所选 ID。</p><p>原型初始 20 张卡全部未使用，使用人或日期筛选结果为空。预览码用于排版验证，正式核销依赖业务系统。</p>", "<ol><li>初始 20 张分 2 页。筛选积分价值 5 时命中 8 张，摘要仍为 20 张。重置后恢复 20 张。</li><li>第 1 页全选后共选 10 张，进入第 2 页再选 1 张，共选 11 张。选择全部后排除 1 张，下载页应接收 19 张。</li><li>从下载页返回，保留 19 张勾选和原页码。清空选择后「下载」禁用。</li><li>预览初始卡 QR0002-000001，先展示正面，切换到反面后显示二维码。</li><li>【假设】跨校请求卡面或提交其他用户的查询快照均被拒绝，不产生导出文件。</li></ol>"]}, "add": {"title": "新增积分卡", "intro": "上传正反面原图，确认选定卡面的二维码布局，再按数量和分值批量制卡。", "sections": ["<p>不同学校提供的卡面图片比例不同，固定二维码位置会遮挡图案或文字。新增时按原图坐标设定二维码，每批共用卡面和布局，每张卡独立编号。实体尺寸在下载时设置。</p>", "<ul><li>教师在已有卡组下选择横版或竖版，上传两张卡面并核对二维码是否遮挡内容。</li><li>同一批卡需要使用相同的积分价值及默认展示面。制卡人员在成功后通过明细预览核对正反面。</li></ul>", "<h3>In Scope</h3><p>新增抽屉、原图上传和查看、二维码位置及大小调整、按面确认、批量新增与结果回填。</p><h3>Out of Scope</h3><p>本页不设置毫米尺寸、中间留白和校内下载模板，不提供图像裁切、实物打印和扫码核销。</p>", "<table><thead><tr><th>功能模块</th><th>功能点</th><th>需求描述</th><th>优先级（P0 / P1 / P2）</th><th>备注说明</th></tr></thead><tbody><tr><td>版式</td><td>横竖切换</td><td>默认横版。横版建议 320 × 180 像素，竖版建议 180 × 320 像素。切换后保留图片及布局。</td><td>P0</td><td>建议尺寸不作为上传限制。</td></tr><tr><td>上传</td><td>正反面必填</td><td>每面一张，支持点击或拖入 PNG、JPG、JPEG、BMP、WebP，单张不超过 2,097,152 字节。</td><td>P0</td><td>校验后缀、文件头和解码结果。</td></tr><tr><td>卡面</td><td>原图管理</td><td>显示原始宽高，等比居中展示原图，支持查看、更换和删除。应用二维码后仍展示原图。</td><td>P0</td><td>正反面比例不一致仅提示。</td></tr><tr><td>放置面</td><td>按面确认</td><td>放置面默认正面。两面均上传完成后启用「调整二维码」。分别记忆两面的布局与应用状态。</td><td>P0</td><td>最终仅选定面叠码。</td></tr><tr><td>调整</td><td>位置和大小</td><td>点击按钮打开大图弹窗。拖动内部平移，拖动任一边或四角等比缩放。触边时自动内移，二维码始终完整。</td><td>P0</td><td>无常驻滑杆。</td></tr><tr><td>展示面</td><td>预览顺序</td><td>默认展示面初始为正面，可独立选择反面。该选项只决定成品预览首面。</td><td>P0</td><td>不改变二维码放置面。</td></tr><tr><td>制卡</td><td>数量和分值</td><td>新增数量为正整数，积分价值为大于零的有限数，允许小数。点击「确认」校验并生成整批卡片。</td><td>P0</td><td>数量按张，积分按分。</td></tr></tbody></table>", "<ol><li>点击详情页「新增」，打开右侧抽屉并重置表单。上传完成后仅展示原图，无独立大图预览区。</li><li>选择放置面，进入「调整二维码」。初次打开使用默认布局，再次打开载入该面上次应用值。方向键移动 1 个显示像素，按住 Shift 移动 10 个，按加减键调整 1 个百分点。</li><li>「重置」只重置弹窗草稿。「取消」、关闭或按 Esc 放弃本次调整。「应用」保存该面草稿并返回，入口改为「重新调整二维码」。使用默认布局也须点击一次「应用」。</li><li>填写展示面、数量与分值，点击「确认」。依次检查图片、当前放置面确认状态、数量与分值，定位首个错误。成功后关闭抽屉，新增批次置顶并同步总数和未使用数。</li></ol>", "<ul><li>图片读取期间禁用调整和提交。无效文件或一次拖入多张时提示错误，保留原图及其确认状态。同一面连续更换时只接受最后一次选择的读取结果。</li><li>更换成功或删除时仅清除该面布局和确认状态。另一面的应用结果保留。再次上传的图片即使尺寸相同，也须重新应用该面布局后才可用于放码。</li><li>正反面宽高交叉乘积不等时提示比例差异，允许继续。抽屉取消或关闭时丢弃全部草稿。仅在未上传、未读取且数量和分值均为空时，点击遮罩关闭。</li><li>数量与新增后总张数均不得超过 9,007,199,254,740,991。此值为原型安全整数上限。【假设】正式环境另按校级剩余额度校验，额度不足时整批拒绝。</li></ul>", "<p>设原图宽高为 W、H，短边 S 取两者较小值。二维码边长 E = S × P ÷ 100。以图片左上角为原点，中心坐标按图宽和图高分别归一化为 x、y。默认 x = 1 − 0.2S/W，y = 1 − 0.2S/H。</p><p>【假设】沿用原型参数，P 默认 32，取 22 至 52 的整数。缩放后将 x 限制在 [E/(2W), 1 − E/(2W)]，y 同理将 W 替换为 H。适配后的预览和 PDF 使用实际图片区域还原坐标。</p><p>【假设】<code>POST /api/scorecard-groups/{groupId}/batches</code> 接收幂等键、版式、正反面资源 ID、放置面、默认展示面、已应用的放置面布局、数量和分值。成功返回批次 ID 与新增张数。</p><p>【假设】应用时记录 <code>card_qr_apply</code> 与面别、尺寸占比。提交完成记录 <code>card_batch_create</code> 与新增张数、结果码。埋点不上传图片、文件名或码值。</p>", "<p>【假设】服务端校验会话中的学校、制卡权限、卡组及图片资源归属，复核图片格式、尺寸和二维码边界。使用定点十进制保存分值。批次、唯一卡号和数量变更在同一事务提交。幂等键按学校和操作者隔离，同键同参返回原结果，同键异参返回 409。</p><p>演示卡面与新增批次仅保留在当前页面。原型中的二维码用于布局核对，业务核销凭证由正式系统签发。</p>", "<ol><li>仅上传正面时调整按钮禁用。上传不同比例的反面后提示差异且可调整。未应用放置面布局时提交失败。</li><li>上传 1000 × 600 像素的正面，默认二维码边长 192 像素，中心在 (880, 480)。拖动至右下角后放大到 52%，二维码边长 312 像素且不越界。</li><li>正面应用后切到反面，反面仍需确认。两面均应用后更换正面，仅正面需要重新确认。调整后取消，重新打开恢复上次应用值。</li><li>放置面选反面，默认展示面选正面，新增 3 张各 2.5 分的卡。详情增加 3 个不同卡号，预览先展示正面，切到反面显示各自二维码。</li><li>【假设】相同幂等键重复提交同一批次只生成一次。引用其他学校的图片或卡组时整批拒绝，卡组数量保持不变。</li></ol>"]}, "download": {"title": "积分卡下载", "intro": "同校教师共用尺寸模板。每次下载单独选择卡片和卡面，临时调整只有主动保存时才写入模板。", "sections": ["<p>学校使用不同规格的实体卡。同一学校内，教师可复用已校准的单面宽度、高度和中间留白。图片按原比例展示，下载环节确定毫米尺寸和 A4 排版。更换卡组不改变学校模板库。</p>", "<ul><li>制卡教师在自定义尺寸下新建常用规格，核对预览并下载 PDF。</li><li>同校教师套用现有规格，按本次需求选择正面、反面或双面。临时修改后可直接下载或另存为新模板。</li><li>【假设】有本校积分卡下载权限的账号均可查看、选用、新建和另存。仅创建人可覆盖、重命名及删除自己的模板。跨校任职按当前所属学校分别授权。</li></ul>", "<h3>In Scope</h3><p>勾选快照、下载子页、固定排版、自定义单面尺寸、校内模板维护、成品预览、自动分页和本地 PDF 下载。</p><h3>Out of Scope</h3><p>不调用系统打印机，不设置打印机驱动，不改变原图、二维码位置或核销逻辑。模板不含卡组、卡号、卡图、二维码、下载面、纸张方向或下载记录。不将旧个人模板自动公开。</p>", "<table><thead><tr><th>功能模块</th><th>功能点</th><th>需求描述</th><th>优先级（P0 / P1 / P2）</th><th>备注说明</th></tr></thead><tbody><tr><td>下载入口</td><td>进入子页</td><td>勾选至少一张积分卡后点击「下载」。以当前查询顺序固定卡片集合，返回详情保留查询、页码和勾选。</td><td>P0</td><td>不弹出打印窗口。</td></tr><tr><td>排版方式</td><td>固定排版</td><td>默认每页 9 张、仅正面。支持 4、9、20 张排版及自定义尺寸。双面禁用 20 张，已选 20 张时改为 9 张。</td><td>P0</td><td>正反面算一组。</td></tr><tr><td>校内模板</td><td>查看与套用</td><td>自定义尺寸下按创建顺序倒序展示本校模板名、创建人、单面尺寸和留白。点击套用，保留已选卡面，重算预览与总页数。</td><td>P0</td><td>只读成员看不到管理菜单和更新按钮。</td></tr><tr><td>校内模板</td><td>新建与另存</td><td>新建时沿用当前参数。另存时复制当前临时参数。校验通过后保存为本校新模板并选中，版本从 1 开始。取消恢复进入编辑前的输入值。</td><td>P0</td><td>名称校内唯一。另存不修改来源。</td></tr><tr><td>校内模板</td><td>临时调整</td><td>套用后可以修改宽、高和留白，交换宽高或还原所选模板值。直接下载只读取当前输入，不写回模板。</td><td>P0</td><td>单面排版忽略留白。新建和另存允许录入留白。</td></tr><tr><td>校内模板</td><td>更新与维护</td><td>【假设】仅创建人可更新原模板、重命名、删除。参数未改变时禁用更新。删除须二次确认，成功后全校不可再选。</td><td>P0</td><td>删除当前模板保留输入值，解除选中。</td></tr><tr><td>预览与导出</td><td>尺寸校验</td><td>显示完整居中卡图、正反面之间的留白区、A4 方向、每页容量、总张数、卡面数及 PDF 页数。超限时保持输入并禁用下载。</td><td>P0</td><td>留白额外占宽，禁止压缩卡面。</td></tr><tr><td>预览与导出</td><td>生成 PDF</td><td>按当前快照生成 A4 文件。生成期间锁定参数和重复下载，取消终止本次生成，失败保留配置。</td><td>P0</td><td>导出不改变卡片使用状态。</td></tr><tr><td>页面说明</td><td>PRD</td><td>右上角打开当前页规则。关闭后保留预览位置、所选模板及未保存参数。</td><td>P1</td><td>支持目录跳转与 Esc 关闭。</td></tr></tbody></table>", "<h3>进入与套用</h3><ol><li>点击详情页「下载」进入子页面。自定义初始值取所选首张卡的版式，横版为 85.6 × 54 mm，竖版交换宽高，留白 2 mm。每次进入均独立初始化。</li><li>切换到「自定义尺寸」加载本校模板。可手动刷新。页面恢复焦点及可见状态下每 30 秒重新读取，编辑草稿、管理弹窗及导出期间暂停自动刷新。套用时只带入宽、高、留白。改选其他模板替换当前参数。临时调整可还原。新建、另存均须主动点击「保存并使用」。</li><li>【假设】模板名去首尾空白并按 NFC 规范化，长度 1 至 30 个 Unicode 码点，禁用控制字符和双向控制符，区分大小写。校内重名阻止保存，每校保留上限 100 个。新建和另存按当前有效排版校验。</li></ol><h3>自定义尺寸与分页</h3><p>W、H 是单面宽高，G 是两面之间的总留白，单位 mm。正面在左、反面在右。单面组宽 U = W，双面组宽 U = 2W + G。组高均为 H，按中线对折后的纸宽为 W + G ÷ 2。每张卡按一组计数，正反面不跨页。</p><p>分别按 A4 竖向 210 × 297 和横向 297 × 210 计算。四边各留 10 mm，组间距 3 mm。设纸宽 P、纸高 Q、选卡数 N。</p><ul><li>列数 C = ⌊(P − 20 + 3) ÷ (U + 3)⌋，行数 R = ⌊(Q − 20 + 3) ÷ (H + 3)⌋。</li><li>每页容量 K = C × R。剔除 K 为 0 的方向。页数 = ⌈N ÷ K⌉。优先页数少，再取容量大，仍相同用竖向。计算前不对尺寸取整。</li><li>按行从左至右填充，整组居中，末页沿用同一网格。自定义按卡预览，留白仅在预览中标示，导出为白底及折线标记。两面分别按原比例完整居中，空白不裁切，二维码按适配后图片坐标等比映射，仅叠加在实际放码面。</li></ul><h3>固定排版与生成</h3><p>固定排版沿用竖向 A4。4、9、20 张分别采用 2 × 2、3 × 3、5 × 4 网格，容量直接取排版数。双面间距 1.6 mm。按页预览，缩放不影响文件。卡面总数 = N × 已勾选面数，双面仍按 N 组分页。</p><p>固定网格左上角为 (10, 19) mm。格宽 D = 190 ÷ 列数，格高 E = 266 ÷ 行数，组合居中。单面可用宽为 (D − 6 − 双面间距) ÷ 面数，高为 E − 6。单面排版间距取 0。横卡在双面或 20 张排版时顺时针旋转 90°，旋转前交换可用宽高，按横卡 16∶9 或竖卡 9∶16 等比内接。9 张排版双面采用固定规格，旋转前横卡 47.8 × 27 mm，竖卡 27 × 47.8 mm。</p><p>点击「下载pdf」冻结本次排版与卡片快照，不受并发改名或删除影响。</p>", "<ul><li>未选卡面时禁用下载。宽、高为有限数且各不小于 0.0001 mm，留白不小于 0。双向容量均为 0 时提示超出 A4，隐藏页数并禁用下载，不回写尺寸。单面可用的模板切到双面后重新计算。</li><li>【假设】模板数值最多 4 位小数，留白上限 277 mm，单面须能放入 190 × 277 mm 或 277 × 190 mm。单面保存的留白不参与本次排版。</li><li>【假设】未登录返回 401，本校无权限返回 403，跨校或已删除返回 404。字段或尺寸错误返回 400，重名、超上限、版本冲突分别返回 409 和业务码 DUPLICATE、LIMIT、CONFLICT。请求体超过 4 KB 返回 413，非 JSON 写入返回 415，存储服务不可用返回 503。</li><li>【假设】模板刷新时发现当前版本已变更，解除选中并保留当前输入。冲突不得自动覆盖。列表失败可重试，允许继续临时排版。写入超过 12 秒或服务异常时先只读回查，核对目标与版本，未确认时保留输入并提示重试，禁止自动重复提交。</li></ul>", "<h3>模板模型与接口【假设】</h3><p>逻辑字段为 id、schoolId、creatorId、name、width、height、gap、version。尺寸对外用毫米，入库用万分之一毫米的整数。校内规范化名称设唯一约束。ID 不复用，删除后允许重建同名模板。</p><ul><li><code>GET /api/templates</code> 按校返回 templates 数组，每项含 id、name、width、height、gap、creator、mine、version。mine 由服务端计算。</li><li><code>POST /api/templates</code> 仅接收 name、width、height、gap。另存走同一接口。校内数量检查与插入在同一原子操作内完成。</li><li><code>PATCH /api/templates/{id}</code> 接收 version 加 name，或 version 加 width、height、gap。更新按学校、模板 ID、创建者、版本同时匹配，每次成功版本加一。</li><li><code>DELETE /api/templates/{id}</code> 接收 version，按相同条件执行删除。创建成功返回 201，更新和删除成功返回 200，均返回 id 和本校最新列表。异常返回 code 和 error。</li></ul><h3>导出与埋点【假设】</h3><p>服务端按学校、账号、卡组及查询快照校验包含或排除的卡片 ID。导出读取本次有效参数、卡面及勾选快照，不按模板 ID 再读参数。快照失效时要求重新勾选。</p><p>套用成功记录 template_apply。每次模板写操作完成记录 template_write，含操作类型、结果、错误码。生成结束记录 card_pdf_export，含排版、面数、张数、页数、耗时及结果。以操作 ID 去重，取消单列。导出成功指文件生成并发起下载。禁止记录图片、码值、模板名和登录凭证。</p>", "<p>【假设】正式服务从登录态校验当前校籍和操作权限，拒绝客户端指定学校或创建人。切校清空旧校缓存与选卡，丢弃迟到响应。模板共享不授予查看其他卡组的权限。创建人离校后本校仍可套用或另存，离校账号失去读写权限。正式系统通过离校交接流程将维护权移交指定在校账号并留审计记录。</p><p>在线原型使用虚构学校。演示一校设林老师、周老师，演示二校设陈老师。演示身份仅作用于模板库，浏览器凭证与所选角色共同标识创建人。不同浏览器可共享本校模板，清除浏览器数据后不再持有原创建人权限。演示站仅用于虚构数据，未接入真实校籍、核销及业务埋点。本地文件用浏览器存储演示同校关系。</p>", "<ol><li>林老师新建「标准卡」85.6 × 54 mm、留白 2 mm。另一浏览器的周老师刷新后可用，切换至陈老师不可见，陈老师可新建同名模板。</li><li>周老师选择仅反面再套用「标准卡」，仍为仅反面。改宽后直接下载，林老师的模板不变。另存后同校可见两个模板。周老师不能覆盖、改名或删除林老师的原件。</li><li>10 张标准卡双面展开宽 173.2 mm，竖向每页 4 组，生成 3 页。仅正面时横向每页 9 张，生成 2 页。</li><li>同样的 10 张卡双面留白调至 105.8 mm，可横排每页 3 组，共 4 页。调至 105.9 mm 提示超出 A4，下载禁用，单面宽高仍为 85.6 × 54 mm。</li><li>同一创建人用同一版本并发更新，只有一次成功，另一请求返回 409。并发同名新建只保留一条。跨校读写目标 ID 不泄露模板内容。</li><li>取消删除不变更数据。删除后同校刷新不可选，已输入的临时参数仍可下载。打开再关闭 PRD 不改变下载参数。</li></ol>"]}};
+ const documents={"list": {"title": "积分卡管理", "intro": "按积分卡名称查看所属卡片总数，并进入对应详情。", "sections": ["<p>学校按评价场景管理多套积分卡，同一套卡可分批新增。列表以卡组为一行，汇总该组所有批次的卡片数量，提供唯一的详情入口。</p>", "<ul><li>校内评价负责人核对卡组名称、使用场景、关联评价类型及卡片数量。</li><li>有查看权限的教师进入目标卡组，核对具体卡片并按操作权限办理新增或下载。</li></ul>", "<h3>In Scope</h3><p>积分资产菜单、卡组列表、数量汇总、详情跳转和当前页 PRD。</p><h3>Out of Scope</h3><p>本页不创建或编辑卡组，不提供批量制卡、选卡或模板维护。校内共享尺寸模板在下载子页维护。</p>", "<table><thead><tr><th>功能模块</th><th>功能点</th><th>需求描述</th><th>优先级（P0 / P1 / P2）</th><th>备注说明</th></tr></thead><tbody><tr><td>导航</td><td>进入列表</td><td>展开「积分资产」并点击「积分卡管理」，显示卡组列表。</td><td>P0</td><td>从详情返回时定位列表标题。</td></tr><tr><td>卡组列表</td><td>展示信息</td><td>按卡组展示积分卡名称、使用场景、关联评价类型、积分卡数量及操作列。</td><td>P0</td><td>名称用于展示，卡组 ID 用于定位。</td></tr><tr><td>数量汇总</td><td>同步总数</td><td>汇总该组已创建的卡片，包含已使用和未使用的卡片，空组显示 0。</td><td>P0</td><td>统计单位为张。</td></tr><tr><td>操作</td><td>查看详情</td><td>点击当前行「详情」，打开该行所属卡组。</td><td>P0</td><td>空组可进入详情。</td></tr><tr><td>操作</td><td>查看规则</td><td>点击右上角「PRD」打开当前页规则，关闭后回到原视图。</td><td>P1</td><td>保留页面状态。</td></tr></tbody></table>", "<ol><li>从详情页点击左上角返回按钮，或从左侧菜单进入「积分卡管理」。</li><li>根据名称、使用场景和关联评价类型定位目标行，点击「详情」。</li><li>在详情页新增一批卡后返回，当前卡组数量增加对应张数。详情页筛选、勾选和下载均不改变该列。</li></ol>", "<ul><li>已有卡组但未创建卡片时保留该行及详情入口。</li><li>【假设】无可查看的卡组时显示「暂无数据」。请求失败时显示加载失败和重试入口，不将失败结果写入数量字段。</li><li>【假设】进入详情时重新校验当前学校和查看权限。卡组不存在或属于其他学校时统一返回 404 并刷新列表，缺少本校查看权限时返回 403。</li></ul>", "<p>卡组数量指所属卡片按唯一卡 ID 去重后的总张数。一张卡的正反面、重复下载和多次使用均只计一张。</p><p>【假设】<code>GET /api/scorecard-groups</code> 由服务端从已验证的会话取得学校及授权范围。每行返回 groupId、name、scene、evaluationType、cardCount，按创建时间和 groupId 降序排列。</p><p>【假设】列表加载完成记录 <code>card_group_view</code> 与可见卡组数。点击详情记录 <code>card_group_open</code> 与目标 groupId。埋点不采集卡图和二维码内容。</p>", "<p>【假设】汇总及详情使用相同的校属和卡组条件。按学校及卡组隔离缓存，新增事务提交后刷新对应汇总。学校切换时清除上一学校的列表、选卡及详情状态。</p><p>原型以单个演示卡组展示页面关系。刷新页面会恢复初始卡片数据。</p>", "<ol><li>进入列表，演示卡组「德育积分卡26112501」初始显示 20 张。点击「详情」后名称与总数一致。</li><li>在详情筛选部分卡片后返回，列表仍显示 20 张。成功新增 3 张后返回，显示 23 张。</li><li>打开并关闭 PRD，当前列表及数量保持不变。</li><li>【假设】为两个学校建立同名卡组，各校仅能查看本校卡组。直接请求其他学校的卡组 ID 不返回名称或数量。</li></ol>"]}, "detail": {"title": "积分卡详情", "intro": "查看卡组信息、筛选卡片、跨页勾选，并进入新增抽屉或下载子页。", "sections": ["<p>同一卡组包含多批不同面值、版式和二维码布局的积分卡。教师需要按卡号或使用记录定位卡片，核对卡面后将指定卡片按列表顺序交给下载页。卡组总量、查询结果和勾选数量分别计算。</p>", "<ul><li>评价负责人核对卡组总量及使用情况，通过「新增」补充卡片。</li><li>教师按积分价值筛选并跨页选择，逐张检查正反面后下载所选卡片。</li><li>【假设】查看、制卡、下载按当前学校单独授权。服务端逐项校验，前端隐藏无权执行的操作。</li></ul>", "<h3>In Scope</h3><p>卡组摘要、条件查询、分页、选择、单卡预览、新增入口、下载子页及返回状态。</p><h3>Out of Scope</h3><p>本页不处理扫码核销、积分入账和模板编辑。尺寸模板在下载子页按学校共享，选卡结果不随模板共享。</p>", "<table><thead><tr><th>功能模块</th><th>功能点</th><th>需求描述</th><th>优先级（P0 / P1 / P2）</th><th>备注说明</th></tr></thead><tbody><tr><td>卡组信息</td><td>查看摘要</td><td>展示名称、场景、关联评价类型、总张数、已使用数、未使用数、创建人和创建时间。</td><td>P0</td><td>不受明细筛选影响。</td></tr><tr><td>查询</td><td>组合筛选</td><td>卡 ID 去首尾空白并转大写后作前缀匹配，积分价值按数值相等匹配。非空条件取交集。</td><td>P0</td><td>支持最新使用人和使用日期。</td></tr><tr><td>明细</td><td>分页展示</td><td>每页 10 张，展示序号、卡 ID、积分价值、状态、使用次数、最新使用时间及人员、部门或班级、操作。</td><td>P0</td><td>序号按查询结果连续编号。</td></tr><tr><td>选择</td><td>跨页勾选</td><td>支持逐张、本页全选、全部匹配、排除单张及清空。表头勾选状态仅根据当前页计算。</td><td>P0</td><td>选择数单独显示。</td></tr><tr><td>预览</td><td>核对卡面</td><td>从该卡默认展示面打开，允许切换正反面。仅在二维码放置面按保存布局叠加该卡二维码。</td><td>P0</td><td>关闭预览保留选择。</td></tr><tr><td>新增</td><td>批量新增</td><td>点击「新增」打开右侧抽屉，成功后新批次置顶，重置筛选与勾选并返回第 1 页。</td><td>P0</td><td>取消不改明细。</td></tr><tr><td>下载</td><td>传递选卡</td><td>选中至少一张后启用「下载」。点击进入下载子页，按当前查询结果顺序传入所选卡片。</td><td>P0</td><td>按钮文案固定为「下载」。</td></tr></tbody></table>", "<ol><li>核对摘要，填写筛选条件，点击「查询」回到第 1 页。点击「重置」清空条件并展示全部卡片。两项操作均清除已选记录。</li><li>勾选当前页部分卡片时表头呈半选。匹配结果超过 10 张且已选数量介于 1 与匹配数减 1 之间时，可选择全部匹配记录。翻页保留已选项。</li><li>点击「预览」核对单卡。点击「下载」进入独立子页，取消下载或从子页返回详情时恢复筛选、页码、勾选及滚动位置。</li><li>【假设】最新使用人按去除首尾空白的姓名子串匹配。按学校时区处理日期，包含起始日和结束日，单边为空则该端不设限。无使用记录的卡不命中使用人或日期条件。</li></ol>", "<ul><li>卡组无卡时显示「暂无数据」，有卡且查询未命中时显示「没有符合条件的积分卡」。空结果隐藏分页，禁用表头勾选及下载。</li><li>开始日期不得晚于结束日期。未使用卡的使用次数为 0，使用人、时间及部门或班级显示「—」。</li><li>【假设】当选卡快照失效、卡片被移除或权限收回时阻止整批导出，提示重新查询并选择。禁止跳过无效卡片后继续导出。</li></ul>", "<p>总张数按卡 ID 去重。已使用数按使用次数大于 0 的卡片计数，未使用数等于总张数减已使用数。匹配数为全部命中记录数。逐张模式按已选 ID 去重计数，全选模式按匹配数减排除数计数。</p><p>【假设】<code>GET /api/scorecard-groups/{groupId}/cards</code> 返回摘要、匹配数、当前页明细与查询快照标识。快照绑定学校、用户、卡组、筛选及排序。按批次创建时间降序、批次 ID 降序、批内序号升序固定顺序。下载传入快照标识、选择模式及包含或排除的卡 ID。</p><p>【假设】查询完成记录 <code>card_search</code> 与匹配数，进入下载页记录 <code>card_download_open</code> 与勾选模式、勾选数。仅记录筛选项类别，不记录姓名、卡号、卡面或码值。</p>", "<p>【假设】卡 ID 是跨页选择和导出的稳定标识，禁止以表格序号作为业务主键。列表、预览及下载均校验校属和卡组归属。切换学校时清空查询快照和所选 ID。</p><p>原型初始 20 张卡全部未使用，使用人或日期筛选结果为空。预览码用于排版验证，正式核销依赖业务系统。</p>", "<ol><li>初始 20 张分 2 页。筛选积分价值 5 时命中 8 张，摘要仍为 20 张。重置后恢复 20 张。</li><li>第 1 页全选后共选 10 张，进入第 2 页再选 1 张，共选 11 张。选择全部后排除 1 张，下载页应接收 19 张。</li><li>从下载页返回，保留 19 张勾选和原页码。清空选择后「下载」禁用。</li><li>预览初始卡 QR0002-000001，先展示正面，切换到反面后显示二维码。</li><li>【假设】跨校请求卡面或提交其他用户的查询快照均被拒绝，不产生导出文件。</li></ol>"]}, "add": {"title": "新增积分卡", "intro": "上传正反面原图，确认选定卡面的二维码布局，再按数量和分值批量制卡。", "sections": ["<p>不同学校提供的卡面图片比例不同，固定二维码位置会遮挡图案或文字。新增时按原图坐标设定二维码，每批共用卡面和布局，每张卡独立编号。实体尺寸在下载时设置。</p>", "<ul><li>教师在已有卡组下选择横版或竖版，上传两张卡面并核对二维码是否遮挡内容。</li><li>同一批卡需要使用相同的积分价值及默认展示面。制卡人员在成功后通过明细预览核对正反面。</li></ul>", "<h3>In Scope</h3><p>新增抽屉、原图上传和查看、二维码位置及大小调整、按面确认、批量新增与结果回填。</p><h3>Out of Scope</h3><p>本页不设置毫米尺寸、中间留白和校内下载模板，不提供图像裁切、实物打印和扫码核销。</p>", "<table><thead><tr><th>功能模块</th><th>功能点</th><th>需求描述</th><th>优先级（P0 / P1 / P2）</th><th>备注说明</th></tr></thead><tbody><tr><td>版式</td><td>横竖切换</td><td>默认横版。横版建议 320 × 180 像素，竖版建议 180 × 320 像素。切换后保留图片及布局。</td><td>P0</td><td>建议尺寸不作为上传限制。</td></tr><tr><td>上传</td><td>正反面必填</td><td>每面一张，支持点击或拖入 PNG、JPG、JPEG、BMP、WebP，单张不超过 2,097,152 字节。</td><td>P0</td><td>校验后缀、文件头和解码结果。</td></tr><tr><td>卡面</td><td>原图管理</td><td>显示原始宽高，等比居中展示原图，支持查看、更换和删除。应用二维码后仍展示原图。</td><td>P0</td><td>正反面比例不一致仅提示。</td></tr><tr><td>放置面</td><td>按面确认</td><td>放置面默认正面。两面均上传完成后启用「调整二维码」。分别记忆两面的布局与应用状态。</td><td>P0</td><td>最终仅选定面叠码。</td></tr><tr><td>调整</td><td>位置和大小</td><td>点击按钮打开大图弹窗。拖动内部平移，拖动任一边或四角等比缩放。触边时自动内移，二维码始终完整。</td><td>P0</td><td>无常驻滑杆。</td></tr><tr><td>展示面</td><td>预览顺序</td><td>默认展示面初始为正面，可独立选择反面。该选项只决定成品预览首面。</td><td>P0</td><td>不改变二维码放置面。</td></tr><tr><td>制卡</td><td>数量和分值</td><td>新增数量为正整数，积分价值为大于零的有限数，允许小数。点击「确认」校验并生成整批卡片。</td><td>P0</td><td>数量按张，积分按分。</td></tr></tbody></table>", "<ol><li>点击详情页「新增」，打开右侧抽屉并重置表单。上传完成后仅展示原图，无独立大图预览区。</li><li>选择放置面，进入「调整二维码」。初次打开使用默认布局，再次打开载入该面上次应用值。方向键移动 1 个显示像素，按住 Shift 移动 10 个，按加减键调整 1 个百分点。</li><li>「重置」只重置弹窗草稿。「取消」、关闭或按 Esc 放弃本次调整。「应用」保存该面草稿并返回，入口改为「重新调整二维码」。使用默认布局也须点击一次「应用」。</li><li>填写展示面、数量与分值，点击「确认」。依次检查图片、当前放置面确认状态、数量与分值，定位首个错误。成功后关闭抽屉，新增批次置顶并同步总数和未使用数。</li></ol>", "<ul><li>图片读取期间禁用调整和提交。无效文件或一次拖入多张时提示错误，保留原图及其确认状态。同一面连续更换时只接受最后一次选择的读取结果。</li><li>更换成功或删除时仅清除该面布局和确认状态。另一面的应用结果保留。再次上传的图片即使尺寸相同，也须重新应用该面布局后才可用于放码。</li><li>正反面宽高交叉乘积不等时提示比例差异，允许继续。抽屉取消或关闭时丢弃全部草稿。仅在未上传、未读取且数量和分值均为空时，点击遮罩关闭。</li><li>数量与新增后总张数均不得超过 9,007,199,254,740,991。此值为原型安全整数上限。【假设】正式环境另按校级剩余额度校验，额度不足时整批拒绝。</li></ul>", "<p>设原图宽高为 W、H，短边 S 取两者较小值。二维码边长 E = S × P ÷ 100。以图片左上角为原点，中心坐标按图宽和图高分别归一化为 x、y。默认 x = 1 − 0.2S/W，y = 1 − 0.2S/H。</p><p>【假设】沿用原型参数，P 默认 32，取 22 至 52 的整数。缩放后将 x 限制在 [E/(2W), 1 − E/(2W)]，y 同理将 W 替换为 H。适配后的预览和 PDF 使用实际图片区域还原坐标。</p><p>【假设】<code>POST /api/scorecard-groups/{groupId}/batches</code> 接收幂等键、版式、正反面资源 ID、放置面、默认展示面、已应用的放置面布局、数量和分值。成功返回批次 ID 与新增张数。</p><p>【假设】应用时记录 <code>card_qr_apply</code> 与面别、尺寸占比。提交完成记录 <code>card_batch_create</code> 与新增张数、结果码。埋点不上传图片、文件名或码值。</p>", "<p>【假设】服务端校验会话中的学校、制卡权限、卡组及图片资源归属，复核图片格式、尺寸和二维码边界。使用定点十进制保存分值。批次、唯一卡号和数量变更在同一事务提交。幂等键按学校和操作者隔离，同键同参返回原结果，同键异参返回 409。</p><p>演示卡面与新增批次仅保留在当前页面。原型中的二维码用于布局核对，业务核销凭证由正式系统签发。</p>", "<ol><li>仅上传正面时调整按钮禁用。上传不同比例的反面后提示差异且可调整。未应用放置面布局时提交失败。</li><li>上传 1000 × 600 像素的正面，默认二维码边长 192 像素，中心在 (880, 480)。拖动至右下角后放大到 52%，二维码边长 312 像素且不越界。</li><li>正面应用后切到反面，反面仍需确认。两面均应用后更换正面，仅正面需要重新确认。调整后取消，重新打开恢复上次应用值。</li><li>放置面选反面，默认展示面选正面，新增 3 张各 2.5 分的卡。详情增加 3 个不同卡号，预览先展示正面，切到反面显示各自二维码。</li><li>【假设】相同幂等键重复提交同一批次只生成一次。引用其他学校的图片或卡组时整批拒绝，卡组数量保持不变。</li></ol>"]}, "download": {"title": "积分卡下载", "intro": "自定义尺寸可保存为校内模板，其他教师在「校内模板」中选用。成品预览按张核对，A4 排版预览按页核对。", "sections": ["<p>学校使用不同规格的实体卡。同一学校内，教师可复用已校准的单面宽度、高度和中间留白。图片按原比例展示，下载环节确定毫米尺寸和 A4 排版。更换卡组不改变学校模板库。</p>", "<ul><li>制卡教师在「自定义尺寸」中设置常用规格，可直接下载或保存为校内模板。</li><li>同校教师点击「校内模板」套用现有规格，按本次需求选择正面、反面或双面。临时修改后可直接下载或另存为新模板。</li><li>【假设】有本校积分卡下载权限的账号均可查看、选用、新建和另存。仅创建人可覆盖、重命名及删除自己的模板。跨校任职按当前所属学校分别授权。</li></ul>", "<h3>In Scope</h3><p>勾选快照、下载子页、固定排版、自定义单面尺寸、校内模板维护、成品预览、A4 排版预览、自动分页和本地 PDF 下载。</p><h3>Out of Scope</h3><p>不调用系统打印机，不设置打印机驱动，不改变原图、二维码位置或核销逻辑。模板不含卡组、卡号、卡图、二维码、下载面、纸张方向或下载记录。不将旧个人模板自动公开。</p>", "<table><thead><tr><th>功能模块</th><th>功能点</th><th>需求描述</th><th>优先级（P0 / P1 / P2）</th><th>备注说明</th></tr></thead><tbody><tr><td>下载入口</td><td>进入子页</td><td>勾选至少一张积分卡后点击「下载」。以当前查询顺序固定卡片集合，返回详情保留查询、页码和勾选。</td><td>P0</td><td>不弹出打印窗口。</td></tr><tr><td>排版方式</td><td>固定排版</td><td>默认每页 9 张、仅正面。从左至右依次为「4张排版」「9张排版」「20张排版」「自定义尺寸」「校内模板」。双面禁用 20 张，已选 20 张时改为 9 张。</td><td>P0</td><td>正反面算一组。</td></tr><tr><td>校内模板</td><td>查看与套用</td><td>点击「校内模板」，按创建顺序倒序展示本校模板名、创建人、单面尺寸和留白。点击套用，保留已选卡面，重算预览与总页数。</td><td>P0</td><td>只读成员看不到管理菜单和更新按钮。</td></tr><tr><td>校内模板</td><td>新建与另存</td><td>在「自定义尺寸」点击「保存为校内模板」，或在「校内模板」点击「新建模板」。新建时沿用当前参数。另存时复制当前临时参数。校验通过后保存并进入「校内模板」，选中该模板，版本从 1 开始。取消恢复进入编辑前的输入值。</td><td>P0</td><td>名称校内唯一。另存不修改来源。</td></tr><tr><td>校内模板</td><td>临时调整</td><td>套用后可以修改宽、高和留白，交换宽高或还原所选模板值。直接下载只读取当前输入，不写回模板。</td><td>P0</td><td>单面排版忽略留白。新建和另存允许录入留白。</td></tr><tr><td>校内模板</td><td>更新与维护</td><td>【假设】仅创建人可更新原模板、重命名、删除。参数未改变时禁用更新。删除须二次确认，成功后全校不可再选。</td><td>P0</td><td>删除当前模板保留输入值，解除选中。</td></tr><tr><td>预览与导出</td><td>预览切换</td><td>自定义尺寸与校内模板均支持「成品预览」和「A4 排版预览」。前者按张查看，后者按实际纸张方向和页码查看，支持翻页、缩放和适应窗口。</td><td>P0</td><td>固定排版保留整页预览。</td></tr><tr><td>预览与导出</td><td>尺寸校验</td><td>显示完整居中卡图、正反面之间的留白区、A4 方向、每页容量、总张数、卡面数及 PDF 页数。超限时保持输入并禁用下载。</td><td>P0</td><td>留白额外占宽，禁止压缩卡面。</td></tr><tr><td>预览与导出</td><td>生成 PDF</td><td>按当前快照生成 A4 文件。生成期间锁定参数和重复下载，取消终止本次生成，失败保留配置。</td><td>P0</td><td>导出不改变卡片使用状态。</td></tr><tr><td>页面说明</td><td>PRD</td><td>右上角打开当前页规则。关闭后保留预览位置、所选模板及未保存参数。</td><td>P1</td><td>支持目录跳转与 Esc 关闭。</td></tr></tbody></table>", "<h3>进入与套用</h3><ol><li>点击详情页「下载」进入子页面。自定义初始值取所选首张卡的版式，横版为 85.6 × 54 mm，竖版交换宽高，留白 2 mm。每次进入均独立初始化。</li><li>「自定义尺寸」仅显示尺寸设置及「保存为校内模板」，不展示模板列表。点击「校内模板」加载当前学校模板，未选择时不自动套用列表首项。没有模板时展示「暂无校内模板」与新建入口。可手动刷新。页面恢复焦点及可见状态下每 30 秒重新读取，编辑草稿、管理弹窗及导出期间暂停自动刷新。本次下载内分别保留两个入口的输入。套用时只带入宽、高、留白。改选其他模板替换当前参数。临时调整可还原。新建、另存均须主动点击「保存并使用」。</li><li>【假设】模板名去首尾空白并按 NFC 规范化，长度 1 至 30 个 Unicode 码点，禁用控制字符和双向控制符，区分大小写。校内重名阻止保存，每校保留上限 100 个。新建和另存按当前有效排版校验。</li></ol><h3>预览切换</h3><ol><li>首次进入自定义尺寸或校内模板默认显示成品预览。展示当前卡 ID、所选卡面与二维码布局。上一张、下一张按选卡顺序移动。</li><li>切换至 A4 排版预览，定位到当前卡所在页。当前页码 = ⌊(当前卡序号 − 1) ÷ 每页容量⌋ + 1。整页包含实际卡面、留白、裁切边界与折线标记，不显示成品预览的彩色留白标识和卡面文字标签。</li><li>整页未翻页时切回成品预览保留原卡。翻页后切回展示目标页首张卡。第一页禁用上一页，末页禁用下一页。调整尺寸、留白或卡面后重算容量及页数，不保留过期画面。</li><li>A4 排版预览可在适应窗口、1.5 倍、2 倍、3 倍、4 倍之间切换。缩放、切换预览与翻页不写入模板，不改变下载内容和文件尺寸。</li></ol><h3>自定义尺寸与分页</h3><p>W、H 是单面宽高，G 是两面之间的总留白，单位 mm。正面在左、反面在右。单面组宽 U = W，双面组宽 U = 2W + G。组高均为 H，按中线对折后的纸宽为 W + G ÷ 2。每张卡按一组计数，正反面不跨页。</p><p>分别按 A4 竖向 210 × 297 和横向 297 × 210 计算。四边各留 10 mm，组间距 3 mm。设纸宽 P、纸高 Q、选卡数 N。</p><ul><li>列数 C = ⌊(P − 20 + 3) ÷ (U + 3)⌋，行数 R = ⌊(Q − 20 + 3) ÷ (H + 3)⌋。</li><li>每页容量 K = C × R。剔除 K 为 0 的方向。页数 = ⌈N ÷ K⌉。优先页数少，再取容量大，仍相同用竖向。计算前不对尺寸取整。</li><li>按行从左至右填充，整组居中，末页沿用同一网格。成品预览按卡展示，留白色带仅在成品预览中标示，导出为白底及折线标记。两面分别按原比例完整居中，空白不裁切，二维码按适配后图片坐标等比映射，仅叠加在实际放码面。</li></ul><h3>固定排版与生成</h3><p>固定排版沿用竖向 A4。4、9、20 张分别采用 2 × 2、3 × 3、5 × 4 网格，容量直接取排版数。双面间距 1.6 mm。按页预览，缩放不影响文件。卡面总数 = N × 已勾选面数，双面仍按 N 组分页。</p><p>固定网格左上角为 (10, 19) mm。格宽 D = 190 ÷ 列数，格高 E = 266 ÷ 行数，组合居中。单面可用宽为 (D − 6 − 双面间距) ÷ 面数，高为 E − 6。单面排版间距取 0。横卡在双面或 20 张排版时顺时针旋转 90°，旋转前交换可用宽高，按横卡 16∶9 或竖卡 9∶16 等比内接。9 张排版双面采用固定规格，旋转前横卡 47.8 × 27 mm，竖卡 27 × 47.8 mm。</p><p>点击「下载pdf」冻结本次排版与卡片快照，不受并发改名或删除影响。</p>", "<ul><li>未选卡面时禁用下载。宽、高为有限数且各不小于 0.0001 mm，留白不小于 0。双向容量均为 0 时两种预览均停止绘制，禁用翻页与缩放，提示超出 A4，隐藏页数并禁用下载，不回写尺寸。单面可用的模板切到双面后重新计算。</li><li>【假设】模板数值最多 4 位小数，留白上限 277 mm，单面须能放入 190 × 277 mm 或 277 × 190 mm。单面保存的留白不参与本次排版。</li><li>【假设】未登录返回 401，本校无权限返回 403，跨校或已删除返回 404。字段或尺寸错误返回 400，重名、超上限、版本冲突分别返回 409 和业务码 DUPLICATE、LIMIT、CONFLICT。请求体超过 4 KB 返回 413，非 JSON 写入返回 415，存储服务不可用返回 503。</li><li>【假设】模板刷新时发现当前版本已变更，解除选中并保留当前输入。冲突不得自动覆盖。列表失败可重试，允许继续临时排版。写入超过 12 秒或服务异常时先只读回查，核对目标与版本，未确认时保留输入并提示重试，禁止自动重复提交。</li></ul>", "<h3>模板模型与接口【假设】</h3><p>逻辑字段为 id、schoolId、creatorId、name、width、height、gap、version。尺寸对外用毫米，入库用万分之一毫米的整数。校内规范化名称设唯一约束。ID 不复用，删除后允许重建同名模板。</p><ul><li><code>GET /api/templates</code> 按校返回 templates 数组，每项含 id、name、width、height、gap、creator、mine、version。mine 由服务端计算。</li><li><code>POST /api/templates</code> 仅接收 name、width、height、gap。另存走同一接口。校内数量检查与插入在同一原子操作内完成。</li><li><code>PATCH /api/templates/{id}</code> 接收 version 加 name，或 version 加 width、height、gap。更新按学校、模板 ID、创建者、版本同时匹配，每次成功版本加一。</li><li><code>DELETE /api/templates/{id}</code> 接收 version，按相同条件执行删除。创建成功返回 201，更新和删除成功返回 200，均返回 id 和本校最新列表。异常返回 code 和 error。</li></ul><h3>导出与埋点【假设】</h3><p>服务端按学校、账号、卡组及查询快照校验包含或排除的卡片 ID。导出读取本次有效参数、卡面及勾选快照，不按模板 ID 再读参数。快照失效时要求重新勾选。</p><p>切换预览时记录 card_preview_switch，仅采集排版入口、预览类型和总页数。套用成功记录 template_apply。每次模板写操作完成记录 template_write，含操作类型、结果、错误码。生成结束记录 card_pdf_export，含排版、面数、张数、页数、耗时及结果。以操作 ID 去重，取消单列。导出成功指文件生成并发起下载。禁止记录图片、码值、模板名和登录凭证。</p>", "<p>【假设】正式服务从登录态校验当前校籍和操作权限，拒绝客户端指定学校或创建人。切校清空旧校缓存与选卡，丢弃迟到响应。模板共享不授予查看其他卡组的权限。创建人离校后本校仍可套用或另存，离校账号失去读写权限。正式系统通过离校交接流程将维护权移交指定在校账号并留审计记录。</p><p>在线原型使用虚构学校。演示一校设林老师、周老师，演示二校设陈老师。演示身份仅作用于模板库，浏览器凭证与所选角色共同标识创建人。不同浏览器可共享本校模板，清除浏览器数据后不再持有原创建人权限。演示站仅用于虚构数据，未接入真实校籍、核销及业务埋点。本地文件用浏览器存储演示同校关系。</p>", "<ol><li>按 4 张、9 张、20 张、自定义尺寸、校内模板的顺序展示五个独立入口。自定义尺寸中填写参数，保存成功后进入校内模板并选中新记录，切回自定义尺寸保留原输入。</li><li>林老师新建「标准卡」85.6 × 54 mm、留白 2 mm。另一浏览器的周老师刷新后可用，切换至陈老师不可见，陈老师可新建同名模板。</li><li>周老师选择仅反面再套用「标准卡」，仍为仅反面。改宽后直接下载，林老师的模板不变。另存后同校可见两个模板。周老师不能覆盖、改名或删除林老师的原件。</li><li>10 张标准卡双面展开宽 173.2 mm，竖向每页 4 组，生成 3 页。第 6 张切换到 A4 预览定位第 2 页，翻至第 3 页可见 2 组，切回成品定位第 9 张。校内模板与手动输入相同参数时，预览和下载的每页组数一致。仅正面时横向每页 9 张，生成 2 页。</li><li>同样的 10 张卡双面留白调至 105.8 mm，可横排每页 3 组，共 4 页。调至 105.9 mm 提示超出 A4，下载禁用，单面宽高仍为 85.6 × 54 mm。</li><li>同一创建人用同一版本并发更新，只有一次成功，另一请求返回 409。并发同名新建只保留一条。跨校读写目标 ID 不泄露模板内容。</li><li>取消删除不变更数据。删除后同校刷新不可选，已输入的临时参数仍可下载。打开再关闭 PRD 不改变下载参数。</li></ol>"]}};
  const headings=['背景与目标','用户与使用场景','需求范围','功能需求列表','核心流程与交互说明','异常场景与边界条件','数据口径与埋点需求','风险、依赖与限制','验收标准'];
  const dialog=$('prdDialog'),nav=$('prdNav'),body=$('prdText');
  let last=-1;
