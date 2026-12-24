@@ -2203,6 +2203,10 @@ function syncControls(){
  text('libraryState',empty?(refreshing?'正在加载…':'暂无校内模板'):'');
  $('syncSchool').disabled=refreshing||saving;
  $('newTemplate').disabled=!syncReady||saving;
+ $('saveTemplate').disabled=!job||refreshing||saving;
+ text('saveTemplate',refreshing?'正在加载…':saving?'保存中…':'保存并使用');
+ $('saveTemplate').setAttribute('aria-busy',String(refreshing||saving));
+ $('updateTemplate').disabled=!viewRecord?.mine||!job||!syncReady||saving||refreshing||equalSize(formSize(),viewRecord);
  demoSelector.disabled=saving||!!exportJob||Boolean(templateDraft);
  $('templateList').inert=saving;
  $('promptSubmit').disabled=$('promptClose').disabled=$('promptCancel').disabled=saving;
@@ -2303,8 +2307,6 @@ function refreshTemplateActions(custom){
  $('draftActions').hidden=!draft;$('templateActions').hidden=draft||!active;
  $('restoreSize').hidden=!dirty;
  $('updateTemplate').hidden=!active?.mine;
- $('updateTemplate').disabled=!dirty||!job||!syncReady||saving;
- $('saveTemplate').disabled=!job||refreshing||saving;
  syncControls();
 }
 $('syncSchool').onclick=()=>readTemplates();
